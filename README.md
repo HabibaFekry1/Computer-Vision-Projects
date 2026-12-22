@@ -9,8 +9,8 @@ The portfolio demonstrates classical computer vision, image processing, machine 
 
 ## Academic Information
 
-- **Student:** Jana M. Badry
-- **Student ID:** 247035
+- **Student:** Habiba Fekry
+- **Student ID:** 248773
 - **Department:** Computer and Systems Engineering
 - **Course:** CSE381 – Computer Vision
 - **Instructor:** Prof. Ghada Abdelhady
