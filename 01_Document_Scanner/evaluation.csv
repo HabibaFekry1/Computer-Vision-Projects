@@ -1,0 +1,89 @@
+system,document,condition,detector,used,corner_error,iou,success,confidence,warned,ms
+"A baseline (contour, 50/150)",notebook_cover,original,contour,contour,16.7994,0.5354,False,0.1178,True,154.0329
+"A baseline (contour, 50/150)",notes_tricks,original,contour,contour,2.6717,0.893,False,0.0838,True,70.7457
+"A baseline (contour, 50/150)",notes_pipeline,original,contour,contour,1.6153,0.9356,True,0.2122,True,64.073
+"A baseline (contour, 50/150)",assignment_page,original,contour,contour,29.8617,0.1422,False,0.3405,True,65.2208
+"A baseline (contour, 50/150)",notebook_cover,shadow,contour,none,,0.0,False,0.0,True,155.685
+"A baseline (contour, 50/150)",notebook_cover,dim_noise,contour,none,,0.0,False,0.0,True,27.6616
+"A baseline (contour, 50/150)",notebook_cover,defocus,contour,none,,0.0,False,0.0,True,24.3999
+"A baseline (contour, 50/150)",notebook_cover,rotate,contour,none,,0.0,False,0.0,True,35.9032
+"A baseline (contour, 50/150)",notebook_cover,tilt,contour,none,,0.0,False,0.0,True,28.3007
+"A baseline (contour, 50/150)",notes_tricks,shadow,contour,none,,0.0,False,0.0,True,24.9329
+"A baseline (contour, 50/150)",notes_tricks,dim_noise,contour,contour,5.8875,0.7721,False,0.1917,True,26.0857
+"A baseline (contour, 50/150)",notes_tricks,defocus,contour,none,,0.0,False,0.0,True,31.2089
+"A baseline (contour, 50/150)",notes_tricks,rotate,contour,contour,0.3014,0.9838,True,0.6735,False,31.1782
+"A baseline (contour, 50/150)",notes_tricks,tilt,contour,contour,0.4205,0.9783,True,0.5786,True,27.6772
+"A baseline (contour, 50/150)",notes_pipeline,shadow,contour,contour,3.4945,0.9052,True,0.1622,True,30.2053
+"A baseline (contour, 50/150)",notes_pipeline,dim_noise,contour,contour,28.1278,0.2397,False,0.4034,True,29.4898
+"A baseline (contour, 50/150)",notes_pipeline,defocus,contour,none,,0.0,False,0.0,True,23.3307
+"A baseline (contour, 50/150)",notes_pipeline,rotate,contour,none,,0.0,False,0.0,True,27.2883
+"A baseline (contour, 50/150)",notes_pipeline,tilt,contour,none,,0.0,False,0.0,True,27.5389
+"A baseline (contour, 50/150)",assignment_page,shadow,contour,contour,48.7133,0.1653,False,0.0,True,31.4521
+"A baseline (contour, 50/150)",assignment_page,dim_noise,contour,none,,0.0,False,0.0,True,23.9682
+"A baseline (contour, 50/150)",assignment_page,defocus,contour,none,,0.0,False,0.0,True,23.7254
+"B tuned values, contour only",notebook_cover,original,contour,none,,0.0,False,0.0,True,31.851
+"B tuned values, contour only",notes_tricks,original,contour,contour,3.1356,0.8914,False,0.2201,True,74.7327
+"B tuned values, contour only",notes_pipeline,original,contour,contour,1.8451,0.9317,True,0.3037,True,78.2337
+"B tuned values, contour only",assignment_page,original,contour,contour,29.8685,0.1419,False,0.3999,True,70.9924
+"B tuned values, contour only",notebook_cover,shadow,contour,none,,0.0,False,0.0,True,30.8375
+"B tuned values, contour only",notebook_cover,dim_noise,contour,none,,0.0,False,0.0,True,27.4391
+"B tuned values, contour only",notebook_cover,defocus,contour,contour,48.9998,0.1306,False,0.0,True,31.7307
+"B tuned values, contour only",notebook_cover,rotate,contour,none,,0.0,False,0.0,True,29.8098
+"B tuned values, contour only",notebook_cover,tilt,contour,none,,0.0,False,0.0,True,28.3442
+"B tuned values, contour only",notes_tricks,shadow,contour,contour,2.0867,0.9362,True,0.3058,True,30.8971
+"B tuned values, contour only",notes_tricks,dim_noise,contour,contour,12.7316,0.6514,False,0.1178,True,31.5763
+"B tuned values, contour only",notes_tricks,defocus,contour,contour,26.1435,0.2902,False,0.2151,True,27.7756
+"B tuned values, contour only",notes_tricks,rotate,contour,contour,0.6586,0.9695,True,0.6649,False,32.045
+"B tuned values, contour only",notes_tricks,tilt,contour,contour,7.3118,0.68,False,0.2247,True,27.8022
+"B tuned values, contour only",notes_pipeline,shadow,contour,contour,25.0779,0.3408,False,0.3038,True,31.3601
+"B tuned values, contour only",notes_pipeline,dim_noise,contour,contour,30.9535,0.172,False,0.0876,True,29.9823
+"B tuned values, contour only",notes_pipeline,defocus,contour,contour,24.5093,0.342,False,0.0,True,30.1248
+"B tuned values, contour only",notes_pipeline,rotate,contour,none,,0.0,False,0.0,True,30.7007
+"B tuned values, contour only",notes_pipeline,tilt,contour,none,,0.0,False,0.0,True,27.404
+"B tuned values, contour only",assignment_page,shadow,contour,contour,29.8679,0.1419,False,0.3734,True,29.5894
+"B tuned values, contour only",assignment_page,dim_noise,contour,contour,1.518,0.9331,True,0.1637,True,28.8205
+"B tuned values, contour only",assignment_page,defocus,contour,contour,50.8257,0.1547,False,0.0,True,29.2624
+"C Hough stage, untuned values",notebook_cover,original,auto,hough,0.6477,0.981,True,0.7231,False,481.2328
+"C Hough stage, untuned values",notes_tricks,original,auto,hough,1.1207,0.9759,True,0.8137,False,516.108
+"C Hough stage, untuned values",notes_pipeline,original,auto,hough,1.1208,0.9738,True,0.8011,False,518.1757
+"C Hough stage, untuned values",assignment_page,original,auto,hough,1.1158,0.9638,True,0.4553,True,500.9959
+"C Hough stage, untuned values",notebook_cover,shadow,auto,hough,2.7967,0.8935,False,0.318,True,444.4514
+"C Hough stage, untuned values",notebook_cover,dim_noise,auto,hough,3.2099,0.8879,False,0.2513,True,140.4568
+"C Hough stage, untuned values",notebook_cover,defocus,auto,hough,11.69,0.6678,False,0.2719,True,26.8848
+"C Hough stage, untuned values",notebook_cover,rotate,auto,hough,2.829,0.8872,False,0.616,False,495.9828
+"C Hough stage, untuned values",notebook_cover,tilt,auto,hough,1.9949,0.9369,True,0.5016,True,507.8996
+"C Hough stage, untuned values",notes_tricks,shadow,auto,hough,1.104,0.9757,True,0.5974,True,182.5663
+"C Hough stage, untuned values",notes_tricks,dim_noise,auto,hough,1.8858,0.9409,True,0.4079,True,33.82
+"C Hough stage, untuned values",notes_tricks,defocus,auto,hough,1.8858,0.9409,True,0.4058,True,31.4065
+"C Hough stage, untuned values",notes_tricks,rotate,auto,hough,0.636,0.9781,True,0.9311,False,331.6684
+"C Hough stage, untuned values",notes_tricks,tilt,auto,hough,0.6066,0.9787,True,0.5686,True,439.1252
+"C Hough stage, untuned values",notes_pipeline,shadow,auto,hough,1.1202,0.9738,True,0.6984,False,578.5332
+"C Hough stage, untuned values",notes_pipeline,dim_noise,auto,hough,2.0695,0.9304,True,0.4297,True,94.6095
+"C Hough stage, untuned values",notes_pipeline,defocus,auto,hough,1.1677,0.9648,True,0.446,True,32.7242
+"C Hough stage, untuned values",notes_pipeline,rotate,auto,hough,0.8878,0.9692,True,0.8332,False,419.5763
+"C Hough stage, untuned values",notes_pipeline,tilt,auto,hough,1.2235,0.9585,True,0.6711,False,417.77
+"C Hough stage, untuned values",assignment_page,shadow,auto,hough,4.6638,0.875,False,0.4211,True,497.4798
+"C Hough stage, untuned values",assignment_page,dim_noise,auto,hough,5.4867,0.8221,False,0.2905,True,66.1636
+"C Hough stage, untuned values",assignment_page,defocus,auto,hough,5.4867,0.8221,False,0.2905,True,28.8563
+D final (Hough stage + tuned),notebook_cover,original,auto,hough,0.4909,0.9838,True,0.8838,False,570.2712
+D final (Hough stage + tuned),notes_tricks,original,auto,hough,1.3546,0.969,True,0.825,False,635.29
+D final (Hough stage + tuned),notes_pipeline,original,auto,hough,1.1673,0.9721,True,0.8329,False,547.7823
+D final (Hough stage + tuned),assignment_page,original,auto,hough,1.5027,0.9506,True,0.7165,True,535.2478
+D final (Hough stage + tuned),notebook_cover,shadow,auto,hough,0.9469,0.9768,True,0.6089,False,459.5686
+D final (Hough stage + tuned),notebook_cover,dim_noise,auto,hough,1.8636,0.9332,True,0.3667,True,447.9944
+D final (Hough stage + tuned),notebook_cover,defocus,auto,hough,1.0196,0.9715,True,0.8024,False,515.4293
+D final (Hough stage + tuned),notebook_cover,rotate,auto,hough,2.7283,0.892,False,0.618,False,476.3657
+D final (Hough stage + tuned),notebook_cover,tilt,auto,hough,1.9524,0.9355,True,0.498,True,496.1953
+D final (Hough stage + tuned),notes_tricks,shadow,auto,hough,1.104,0.9757,True,0.8426,False,479.4067
+D final (Hough stage + tuned),notes_tricks,dim_noise,auto,hough,1.104,0.9757,True,0.8034,False,251.8069
+D final (Hough stage + tuned),notes_tricks,defocus,auto,hough,1.104,0.9757,True,0.7931,False,80.297
+D final (Hough stage + tuned),notes_tricks,rotate,auto,hough,0.636,0.9781,True,0.9517,False,340.4586
+D final (Hough stage + tuned),notes_tricks,tilt,auto,hough,0.6268,0.9757,True,0.7696,False,435.0043
+D final (Hough stage + tuned),notes_pipeline,shadow,auto,hough,1.1202,0.9738,True,0.8172,False,449.9708
+D final (Hough stage + tuned),notes_pipeline,dim_noise,auto,hough,1.1202,0.9738,True,0.7165,False,386.5369
+D final (Hough stage + tuned),notes_pipeline,defocus,auto,hough,1.1202,0.9738,True,0.7668,False,357.7974
+D final (Hough stage + tuned),notes_pipeline,rotate,auto,hough,0.8434,0.972,True,0.8655,False,421.8765
+D final (Hough stage + tuned),notes_pipeline,tilt,auto,hough,1.1462,0.959,True,0.7431,False,407.7879
+D final (Hough stage + tuned),assignment_page,shadow,auto,hough,1.502,0.9507,True,0.7129,True,451.6807
+D final (Hough stage + tuned),assignment_page,dim_noise,auto,hough,1.502,0.9507,True,0.6682,True,397.1399
+D final (Hough stage + tuned),assignment_page,defocus,auto,hough,1.502,0.9507,True,0.7065,True,456.3982

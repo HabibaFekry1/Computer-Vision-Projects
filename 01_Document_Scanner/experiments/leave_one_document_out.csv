@@ -1,0 +1,5 @@
+held_out,blur,canny_low,canny_high,images,success_rate,mean_iou,median_corner_error
+notebook_cover,9,20,60,6,0.6667,0.9359,1.8478
+notes_tricks,9,10,30,6,0.8333,0.9497,1.104
+notes_pipeline,5,20,60,6,0.8333,0.908,1.1938
+assignment_page,7,20,60,4,1.0,0.9506,1.502
