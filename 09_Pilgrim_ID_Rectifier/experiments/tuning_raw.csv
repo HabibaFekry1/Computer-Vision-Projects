@@ -1,0 +1,253 @@
+experiment,value,image,light,cer,color_error
+E1 white balance,none,card1_even.jpg,even,0.0,0.9361
+E1 white balance,none,card1_shadow.jpg,shadow,0.1875,18.7705
+E1 white balance,none,card1_warm.jpg,warm,0.0,27.7379
+E1 white balance,none,card1_mixed.jpg,mixed,0.6667,37.6479
+E1 white balance,none,card2_even.jpg,even,0.0,1.0865
+E1 white balance,none,card2_shadow.jpg,shadow,0.6667,31.8983
+E1 white balance,none,card2_warm.jpg,warm,0.0,26.109
+E1 white balance,none,card2_mixed.jpg,mixed,0.3333,35.528
+E1 white balance,none,card3_even.jpg,even,0.0208,0.9258
+E1 white balance,none,card3_shadow.jpg,shadow,0.6458,28.9599
+E1 white balance,none,card3_warm.jpg,warm,0.0208,27.6518
+E1 white balance,none,card3_mixed.jpg,mixed,0.6458,39.9361
+E1 white balance,gray_world,card1_even.jpg,even,0.0,6.1433
+E1 white balance,gray_world,card1_shadow.jpg,shadow,0.1875,22.3201
+E1 white balance,gray_world,card1_warm.jpg,warm,0.0,13.614
+E1 white balance,gray_world,card1_mixed.jpg,mixed,0.7083,34.0711
+E1 white balance,gray_world,card2_even.jpg,even,0.0,7.9126
+E1 white balance,gray_world,card2_shadow.jpg,shadow,0.6667,32.2409
+E1 white balance,gray_world,card2_warm.jpg,warm,0.0,12.7044
+E1 white balance,gray_world,card2_mixed.jpg,mixed,0.3333,31.3326
+E1 white balance,gray_world,card3_even.jpg,even,0.0208,6.1218
+E1 white balance,gray_world,card3_shadow.jpg,shadow,0.6458,31.8958
+E1 white balance,gray_world,card3_warm.jpg,warm,0.0208,13.6139
+E1 white balance,gray_world,card3_mixed.jpg,mixed,0.6458,35.063
+E1 white balance,white_patch,card1_even.jpg,even,0.0,2.1391
+E1 white balance,white_patch,card1_shadow.jpg,shadow,0.1875,19.5263
+E1 white balance,white_patch,card1_warm.jpg,warm,0.0,2.984
+E1 white balance,white_patch,card1_mixed.jpg,mixed,0.7083,31.8017
+E1 white balance,white_patch,card2_even.jpg,even,0.0,2.131
+E1 white balance,white_patch,card2_shadow.jpg,shadow,0.6667,32.4268
+E1 white balance,white_patch,card2_warm.jpg,warm,0.0,3.2718
+E1 white balance,white_patch,card2_mixed.jpg,mixed,0.3333,30.5792
+E1 white balance,white_patch,card3_even.jpg,even,0.0208,2.1265
+E1 white balance,white_patch,card3_shadow.jpg,shadow,0.6458,29.5896
+E1 white balance,white_patch,card3_warm.jpg,warm,0.0208,2.8664
+E1 white balance,white_patch,card3_mixed.jpg,mixed,0.6458,31.8067
+E2 white percentile,80,card1_even.jpg,even,0.0,1.8905
+E2 white percentile,80,card1_shadow.jpg,shadow,0.1875,19.5654
+E2 white percentile,80,card1_warm.jpg,warm,0.0,4.0023
+E2 white percentile,80,card1_mixed.jpg,mixed,0.6875,30.1911
+E2 white percentile,80,card2_even.jpg,even,0.0,1.8799
+E2 white percentile,80,card2_shadow.jpg,shadow,0.6667,32.4268
+E2 white percentile,80,card2_warm.jpg,warm,0.0,4.0389
+E2 white percentile,80,card2_mixed.jpg,mixed,0.3333,29.7873
+E2 white percentile,80,card3_even.jpg,even,0.0208,1.8779
+E2 white percentile,80,card3_shadow.jpg,shadow,0.6458,29.5897
+E2 white percentile,80,card3_warm.jpg,warm,0.0208,4.0052
+E2 white percentile,80,card3_mixed.jpg,mixed,0.625,30.7025
+E2 white percentile,90,card1_even.jpg,even,0.0,1.8905
+E2 white percentile,90,card1_shadow.jpg,shadow,0.1875,19.5654
+E2 white percentile,90,card1_warm.jpg,warm,0.0,4.0023
+E2 white percentile,90,card1_mixed.jpg,mixed,0.6875,30.7687
+E2 white percentile,90,card2_even.jpg,even,0.0,1.8799
+E2 white percentile,90,card2_shadow.jpg,shadow,0.6667,32.4268
+E2 white percentile,90,card2_warm.jpg,warm,0.0,4.0389
+E2 white percentile,90,card2_mixed.jpg,mixed,0.3333,30.3153
+E2 white percentile,90,card3_even.jpg,even,0.0208,1.8779
+E2 white percentile,90,card3_shadow.jpg,shadow,0.6458,29.5896
+E2 white percentile,90,card3_warm.jpg,warm,0.0208,4.0052
+E2 white percentile,90,card3_mixed.jpg,mixed,0.6458,31.2861
+E2 white percentile,95,card1_even.jpg,even,0.0,2.1391
+E2 white percentile,95,card1_shadow.jpg,shadow,0.1875,19.5263
+E2 white percentile,95,card1_warm.jpg,warm,0.0,2.984
+E2 white percentile,95,card1_mixed.jpg,mixed,0.7083,31.8017
+E2 white percentile,95,card2_even.jpg,even,0.0,2.131
+E2 white percentile,95,card2_shadow.jpg,shadow,0.6667,32.4268
+E2 white percentile,95,card2_warm.jpg,warm,0.0,3.2718
+E2 white percentile,95,card2_mixed.jpg,mixed,0.3333,30.5792
+E2 white percentile,95,card3_even.jpg,even,0.0208,2.1265
+E2 white percentile,95,card3_shadow.jpg,shadow,0.6458,29.5896
+E2 white percentile,95,card3_warm.jpg,warm,0.0208,2.8664
+E2 white percentile,95,card3_mixed.jpg,mixed,0.6458,31.8067
+E2 white percentile,99,card1_even.jpg,even,0.0,1.1683
+E2 white percentile,99,card1_shadow.jpg,shadow,0.1875,18.9831
+E2 white percentile,99,card1_warm.jpg,warm,0.0,3.5232
+E2 white percentile,99,card1_mixed.jpg,mixed,0.6875,32.9286
+E2 white percentile,99,card2_even.jpg,even,0.0,1.5177
+E2 white percentile,99,card2_shadow.jpg,shadow,0.6667,32.4138
+E2 white percentile,99,card2_warm.jpg,warm,0.0,3.4342
+E2 white percentile,99,card2_mixed.jpg,mixed,0.3333,30.6279
+E2 white percentile,99,card3_even.jpg,even,0.0208,1.2856
+E2 white percentile,99,card3_shadow.jpg,shadow,0.6458,29.0669
+E2 white percentile,99,card3_warm.jpg,warm,0.0208,3.5131
+E2 white percentile,99,card3_mixed.jpg,mixed,0.6458,32.9803
+E3 CLAHE clip (no shadow removal),0,card1_even.jpg,even,0.0,2.1391
+E3 CLAHE clip (no shadow removal),0,card1_shadow.jpg,shadow,0.1875,19.5263
+E3 CLAHE clip (no shadow removal),0,card1_warm.jpg,warm,0.0,2.984
+E3 CLAHE clip (no shadow removal),0,card1_mixed.jpg,mixed,0.7083,31.8017
+E3 CLAHE clip (no shadow removal),0,card2_even.jpg,even,0.0,2.131
+E3 CLAHE clip (no shadow removal),0,card2_shadow.jpg,shadow,0.6667,32.4268
+E3 CLAHE clip (no shadow removal),0,card2_warm.jpg,warm,0.0,3.2718
+E3 CLAHE clip (no shadow removal),0,card2_mixed.jpg,mixed,0.3333,30.5792
+E3 CLAHE clip (no shadow removal),0,card3_even.jpg,even,0.0208,2.1265
+E3 CLAHE clip (no shadow removal),0,card3_shadow.jpg,shadow,0.6458,29.5896
+E3 CLAHE clip (no shadow removal),0,card3_warm.jpg,warm,0.0208,2.8664
+E3 CLAHE clip (no shadow removal),0,card3_mixed.jpg,mixed,0.6458,31.8067
+E3 CLAHE clip (no shadow removal),1,card1_even.jpg,even,0.0,2.5573
+E3 CLAHE clip (no shadow removal),1,card1_shadow.jpg,shadow,0.2083,19.1789
+E3 CLAHE clip (no shadow removal),1,card1_warm.jpg,warm,0.0,3.1342
+E3 CLAHE clip (no shadow removal),1,card1_mixed.jpg,mixed,0.7292,30.5486
+E3 CLAHE clip (no shadow removal),1,card2_even.jpg,even,0.0,2.8835
+E3 CLAHE clip (no shadow removal),1,card2_shadow.jpg,shadow,0.6667,30.1328
+E3 CLAHE clip (no shadow removal),1,card2_warm.jpg,warm,0.0,3.0477
+E3 CLAHE clip (no shadow removal),1,card2_mixed.jpg,mixed,0.3333,28.6214
+E3 CLAHE clip (no shadow removal),1,card3_even.jpg,even,0.0208,2.5446
+E3 CLAHE clip (no shadow removal),1,card3_shadow.jpg,shadow,0.6667,27.6579
+E3 CLAHE clip (no shadow removal),1,card3_warm.jpg,warm,0.0208,2.8409
+E3 CLAHE clip (no shadow removal),1,card3_mixed.jpg,mixed,0.625,29.2908
+E3 CLAHE clip (no shadow removal),2,card1_even.jpg,even,0.0,2.8314
+E3 CLAHE clip (no shadow removal),2,card1_shadow.jpg,shadow,0.1875,19.2405
+E3 CLAHE clip (no shadow removal),2,card1_warm.jpg,warm,0.0,3.1866
+E3 CLAHE clip (no shadow removal),2,card1_mixed.jpg,mixed,0.6875,30.299
+E3 CLAHE clip (no shadow removal),2,card2_even.jpg,even,0.0,3.0762
+E3 CLAHE clip (no shadow removal),2,card2_shadow.jpg,shadow,0.6875,29.3615
+E3 CLAHE clip (no shadow removal),2,card2_warm.jpg,warm,0.0,2.8212
+E3 CLAHE clip (no shadow removal),2,card2_mixed.jpg,mixed,0.3542,28.3689
+E3 CLAHE clip (no shadow removal),2,card3_even.jpg,even,0.0,2.798
+E3 CLAHE clip (no shadow removal),2,card3_shadow.jpg,shadow,0.625,27.1676
+E3 CLAHE clip (no shadow removal),2,card3_warm.jpg,warm,0.0208,2.7565
+E3 CLAHE clip (no shadow removal),2,card3_mixed.jpg,mixed,0.5833,28.6027
+E3 CLAHE clip (no shadow removal),4,card1_even.jpg,even,0.0,3.2141
+E3 CLAHE clip (no shadow removal),4,card1_shadow.jpg,shadow,0.2083,19.2032
+E3 CLAHE clip (no shadow removal),4,card1_warm.jpg,warm,0.0,3.3887
+E3 CLAHE clip (no shadow removal),4,card1_mixed.jpg,mixed,0.4792,30.2586
+E3 CLAHE clip (no shadow removal),4,card2_even.jpg,even,0.0,3.5192
+E3 CLAHE clip (no shadow removal),4,card2_shadow.jpg,shadow,0.4583,28.5159
+E3 CLAHE clip (no shadow removal),4,card2_warm.jpg,warm,0.0,2.619
+E3 CLAHE clip (no shadow removal),4,card2_mixed.jpg,mixed,0.375,28.3222
+E3 CLAHE clip (no shadow removal),4,card3_even.jpg,even,0.0208,3.2106
+E3 CLAHE clip (no shadow removal),4,card3_shadow.jpg,shadow,0.625,26.6189
+E3 CLAHE clip (no shadow removal),4,card3_warm.jpg,warm,0.0208,2.7158
+E3 CLAHE clip (no shadow removal),4,card3_mixed.jpg,mixed,0.6458,28.2978
+E3 CLAHE clip (no shadow removal),8,card1_even.jpg,even,0.0,3.5587
+E3 CLAHE clip (no shadow removal),8,card1_shadow.jpg,shadow,0.2083,19.0085
+E3 CLAHE clip (no shadow removal),8,card1_warm.jpg,warm,0.0,3.761
+E3 CLAHE clip (no shadow removal),8,card1_mixed.jpg,mixed,0.125,30.5457
+E3 CLAHE clip (no shadow removal),8,card2_even.jpg,even,0.0,4.2679
+E3 CLAHE clip (no shadow removal),8,card2_shadow.jpg,shadow,0.4375,27.4715
+E3 CLAHE clip (no shadow removal),8,card2_warm.jpg,warm,0.0,2.5671
+E3 CLAHE clip (no shadow removal),8,card2_mixed.jpg,mixed,0.3333,28.5174
+E3 CLAHE clip (no shadow removal),8,card3_even.jpg,even,0.0208,3.454
+E3 CLAHE clip (no shadow removal),8,card3_shadow.jpg,shadow,0.4583,25.7783
+E3 CLAHE clip (no shadow removal),8,card3_warm.jpg,warm,0.0208,3.1279
+E3 CLAHE clip (no shadow removal),8,card3_mixed.jpg,mixed,0.6667,28.7875
+E4 CLAHE tiles (no shadow removal),2,card1_even.jpg,even,0.0,2.8407
+E4 CLAHE tiles (no shadow removal),2,card1_shadow.jpg,shadow,0.1875,20.0449
+E4 CLAHE tiles (no shadow removal),2,card1_warm.jpg,warm,0.0,2.8632
+E4 CLAHE tiles (no shadow removal),2,card1_mixed.jpg,mixed,0.5417,34.093
+E4 CLAHE tiles (no shadow removal),2,card2_even.jpg,even,0.0,2.8077
+E4 CLAHE tiles (no shadow removal),2,card2_shadow.jpg,shadow,0.4375,29.2286
+E4 CLAHE tiles (no shadow removal),2,card2_warm.jpg,warm,0.0,2.5533
+E4 CLAHE tiles (no shadow removal),2,card2_mixed.jpg,mixed,0.3333,32.3887
+E4 CLAHE tiles (no shadow removal),2,card3_even.jpg,even,0.0208,2.8547
+E4 CLAHE tiles (no shadow removal),2,card3_shadow.jpg,shadow,0.6458,27.6532
+E4 CLAHE tiles (no shadow removal),2,card3_warm.jpg,warm,0.0208,2.5423
+E4 CLAHE tiles (no shadow removal),2,card3_mixed.jpg,mixed,0.625,29.7025
+E4 CLAHE tiles (no shadow removal),4,card1_even.jpg,even,0.0,2.9501
+E4 CLAHE tiles (no shadow removal),4,card1_shadow.jpg,shadow,0.2083,19.5932
+E4 CLAHE tiles (no shadow removal),4,card1_warm.jpg,warm,0.0,3.114
+E4 CLAHE tiles (no shadow removal),4,card1_mixed.jpg,mixed,0.5,31.8067
+E4 CLAHE tiles (no shadow removal),4,card2_even.jpg,even,0.0,3.1086
+E4 CLAHE tiles (no shadow removal),4,card2_shadow.jpg,shadow,0.6667,29.6091
+E4 CLAHE tiles (no shadow removal),4,card2_warm.jpg,warm,0.0,2.6624
+E4 CLAHE tiles (no shadow removal),4,card2_mixed.jpg,mixed,0.3333,29.8697
+E4 CLAHE tiles (no shadow removal),4,card3_even.jpg,even,0.0208,2.9911
+E4 CLAHE tiles (no shadow removal),4,card3_shadow.jpg,shadow,0.625,27.6192
+E4 CLAHE tiles (no shadow removal),4,card3_warm.jpg,warm,0.0208,2.6817
+E4 CLAHE tiles (no shadow removal),4,card3_mixed.jpg,mixed,0.5833,29.3942
+E4 CLAHE tiles (no shadow removal),8,card1_even.jpg,even,0.0,2.8314
+E4 CLAHE tiles (no shadow removal),8,card1_shadow.jpg,shadow,0.1875,19.2405
+E4 CLAHE tiles (no shadow removal),8,card1_warm.jpg,warm,0.0,3.1866
+E4 CLAHE tiles (no shadow removal),8,card1_mixed.jpg,mixed,0.6875,30.299
+E4 CLAHE tiles (no shadow removal),8,card2_even.jpg,even,0.0,3.0762
+E4 CLAHE tiles (no shadow removal),8,card2_shadow.jpg,shadow,0.6875,29.3615
+E4 CLAHE tiles (no shadow removal),8,card2_warm.jpg,warm,0.0,2.8212
+E4 CLAHE tiles (no shadow removal),8,card2_mixed.jpg,mixed,0.3542,28.3689
+E4 CLAHE tiles (no shadow removal),8,card3_even.jpg,even,0.0,2.798
+E4 CLAHE tiles (no shadow removal),8,card3_shadow.jpg,shadow,0.625,27.1676
+E4 CLAHE tiles (no shadow removal),8,card3_warm.jpg,warm,0.0208,2.7565
+E4 CLAHE tiles (no shadow removal),8,card3_mixed.jpg,mixed,0.5833,28.6027
+E4 CLAHE tiles (no shadow removal),16,card1_even.jpg,even,0.0,2.6043
+E4 CLAHE tiles (no shadow removal),16,card1_shadow.jpg,shadow,0.1875,19.051
+E4 CLAHE tiles (no shadow removal),16,card1_warm.jpg,warm,0.0,3.2762
+E4 CLAHE tiles (no shadow removal),16,card1_mixed.jpg,mixed,0.8125,30.2032
+E4 CLAHE tiles (no shadow removal),16,card2_even.jpg,even,0.0,3.0297
+E4 CLAHE tiles (no shadow removal),16,card2_shadow.jpg,shadow,0.625,29.7467
+E4 CLAHE tiles (no shadow removal),16,card2_warm.jpg,warm,0.0,3.0385
+E4 CLAHE tiles (no shadow removal),16,card2_mixed.jpg,mixed,0.3958,28.4812
+E4 CLAHE tiles (no shadow removal),16,card3_even.jpg,even,0.0208,2.555
+E4 CLAHE tiles (no shadow removal),16,card3_shadow.jpg,shadow,0.6875,27.3532
+E4 CLAHE tiles (no shadow removal),16,card3_warm.jpg,warm,0.0208,2.871
+E4 CLAHE tiles (no shadow removal),16,card3_mixed.jpg,mixed,0.5208,28.9908
+E5 CLAHE clip after shadow removal,0,card1_even.jpg,even,0.0,9.9075
+E5 CLAHE clip after shadow removal,0,card1_shadow.jpg,shadow,0.0,9.8128
+E5 CLAHE clip after shadow removal,0,card1_warm.jpg,warm,0.0,9.5159
+E5 CLAHE clip after shadow removal,0,card1_mixed.jpg,mixed,0.125,12.3905
+E5 CLAHE clip after shadow removal,0,card2_even.jpg,even,0.0,9.7587
+E5 CLAHE clip after shadow removal,0,card2_shadow.jpg,shadow,0.0,8.4774
+E5 CLAHE clip after shadow removal,0,card2_warm.jpg,warm,0.0,9.1748
+E5 CLAHE clip after shadow removal,0,card2_mixed.jpg,mixed,0.0,13.9144
+E5 CLAHE clip after shadow removal,0,card3_even.jpg,even,0.0208,9.9326
+E5 CLAHE clip after shadow removal,0,card3_shadow.jpg,shadow,0.0,9.6687
+E5 CLAHE clip after shadow removal,0,card3_warm.jpg,warm,0.0,9.5554
+E5 CLAHE clip after shadow removal,0,card3_mixed.jpg,mixed,0.0208,9.0223
+E5 CLAHE clip after shadow removal,1,card1_even.jpg,even,0.0,9.3178
+E5 CLAHE clip after shadow removal,1,card1_shadow.jpg,shadow,0.0,9.2651
+E5 CLAHE clip after shadow removal,1,card1_warm.jpg,warm,0.0,8.896
+E5 CLAHE clip after shadow removal,1,card1_mixed.jpg,mixed,0.0208,11.4593
+E5 CLAHE clip after shadow removal,1,card2_even.jpg,even,0.0,9.568
+E5 CLAHE clip after shadow removal,1,card2_shadow.jpg,shadow,0.0,8.3476
+E5 CLAHE clip after shadow removal,1,card2_warm.jpg,warm,0.0,8.8719
+E5 CLAHE clip after shadow removal,1,card2_mixed.jpg,mixed,0.0,12.8321
+E5 CLAHE clip after shadow removal,1,card3_even.jpg,even,0.0208,9.3234
+E5 CLAHE clip after shadow removal,1,card3_shadow.jpg,shadow,0.0,9.2255
+E5 CLAHE clip after shadow removal,1,card3_warm.jpg,warm,0.0208,8.9223
+E5 CLAHE clip after shadow removal,1,card3_mixed.jpg,mixed,0.0208,8.4096
+E5 CLAHE clip after shadow removal,2,card1_even.jpg,even,0.0,8.9478
+E5 CLAHE clip after shadow removal,2,card1_shadow.jpg,shadow,0.0208,9.1332
+E5 CLAHE clip after shadow removal,2,card1_warm.jpg,warm,0.0,8.4773
+E5 CLAHE clip after shadow removal,2,card1_mixed.jpg,mixed,0.0208,11.1162
+E5 CLAHE clip after shadow removal,2,card2_even.jpg,even,0.0,9.4826
+E5 CLAHE clip after shadow removal,2,card2_shadow.jpg,shadow,0.0,8.8304
+E5 CLAHE clip after shadow removal,2,card2_warm.jpg,warm,0.0,8.7306
+E5 CLAHE clip after shadow removal,2,card2_mixed.jpg,mixed,0.0,12.7356
+E5 CLAHE clip after shadow removal,2,card3_even.jpg,even,0.0208,8.9224
+E5 CLAHE clip after shadow removal,2,card3_shadow.jpg,shadow,0.0,9.3864
+E5 CLAHE clip after shadow removal,2,card3_warm.jpg,warm,0.0208,8.567
+E5 CLAHE clip after shadow removal,2,card3_mixed.jpg,mixed,0.0208,8.4978
+E5 CLAHE clip after shadow removal,4,card1_even.jpg,even,0.0,8.679
+E5 CLAHE clip after shadow removal,4,card1_shadow.jpg,shadow,0.0,9.4088
+E5 CLAHE clip after shadow removal,4,card1_warm.jpg,warm,0.0,8.0126
+E5 CLAHE clip after shadow removal,4,card1_mixed.jpg,mixed,0.0625,11.2309
+E5 CLAHE clip after shadow removal,4,card2_even.jpg,even,0.0,9.5007
+E5 CLAHE clip after shadow removal,4,card2_shadow.jpg,shadow,0.0,10.0325
+E5 CLAHE clip after shadow removal,4,card2_warm.jpg,warm,0.0,8.6284
+E5 CLAHE clip after shadow removal,4,card2_mixed.jpg,mixed,0.0,13.0758
+E5 CLAHE clip after shadow removal,4,card3_even.jpg,even,0.0,8.6376
+E5 CLAHE clip after shadow removal,4,card3_shadow.jpg,shadow,0.0208,10.1305
+E5 CLAHE clip after shadow removal,4,card3_warm.jpg,warm,0.0208,8.1671
+E5 CLAHE clip after shadow removal,4,card3_mixed.jpg,mixed,0.0208,9.1585
+E5 CLAHE clip after shadow removal,8,card1_even.jpg,even,0.0,8.7602
+E5 CLAHE clip after shadow removal,8,card1_shadow.jpg,shadow,0.0,10.6794
+E5 CLAHE clip after shadow removal,8,card1_warm.jpg,warm,0.0,7.6515
+E5 CLAHE clip after shadow removal,8,card1_mixed.jpg,mixed,0.1042,12.3898
+E5 CLAHE clip after shadow removal,8,card2_even.jpg,even,0.0,9.8848
+E5 CLAHE clip after shadow removal,8,card2_shadow.jpg,shadow,0.0,12.0652
+E5 CLAHE clip after shadow removal,8,card2_warm.jpg,warm,0.0,8.6754
+E5 CLAHE clip after shadow removal,8,card2_mixed.jpg,mixed,0.0833,14.1077
+E5 CLAHE clip after shadow removal,8,card3_even.jpg,even,0.0,8.7144
+E5 CLAHE clip after shadow removal,8,card3_shadow.jpg,shadow,0.0208,11.8231
+E5 CLAHE clip after shadow removal,8,card3_warm.jpg,warm,0.0208,7.9375
+E5 CLAHE clip after shadow removal,8,card3_mixed.jpg,mixed,0.0208,10.6013

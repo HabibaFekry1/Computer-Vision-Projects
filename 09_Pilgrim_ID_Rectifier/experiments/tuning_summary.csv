@@ -1,0 +1,22 @@
+experiment,value,cer,color_error
+E1 white balance,none,0.2656,23.099
+E1 white balance,gray_world,0.2691,20.5861
+E1 white balance,white_patch,0.2691,15.9374
+E2 white percentile,80,0.2656,15.8298
+E2 white percentile,90,0.2674,15.9705
+E2 white percentile,95,0.2691,15.9374
+E2 white percentile,99,0.2674,15.9536
+E3 CLAHE clip (no shadow removal),0,0.2691,15.9374
+E3 CLAHE clip (no shadow removal),1,0.2726,15.2032
+E3 CLAHE clip (no shadow removal),2,0.2622,15.0425
+E3 CLAHE clip (no shadow removal),4,0.2361,14.9903
+E3 CLAHE clip (no shadow removal),8,0.1892,15.0705
+E4 CLAHE tiles (no shadow removal),2,0.2344,15.7977
+E4 CLAHE tiles (no shadow removal),4,0.2465,15.45
+E4 CLAHE tiles (no shadow removal),8,0.2622,15.0425
+E4 CLAHE tiles (no shadow removal),16,0.2726,15.1001
+E5 CLAHE clip after shadow removal,0,0.0139,10.0942
+E5 CLAHE clip after shadow removal,1,0.0069,9.5365
+E5 CLAHE clip after shadow removal,2,0.0087,9.4023
+E5 CLAHE clip after shadow removal,4,0.0104,9.5552
+E5 CLAHE clip after shadow removal,8,0.0208,10.2742
