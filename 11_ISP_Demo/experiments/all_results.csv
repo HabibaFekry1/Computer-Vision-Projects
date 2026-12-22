@@ -1,0 +1,245 @@
+experiment,value,photo,light,psnr,ssim,edge_color_error,light_angle_deg
+E1 black level (true 64),0,fabric,daylight,18.7315,0.8937,9.5923,0.0
+E1 black level (true 64),0,notebook_cover,daylight,17.3096,0.8643,10.1834,0.0
+E1 black level (true 64),0,notes_pipeline,daylight,19.4304,0.8837,11.8201,0.0
+E1 black level (true 64),0,notes_tricks,daylight,20.3415,0.8999,10.0717,0.0
+E1 black level (true 64),32,fabric,daylight,23.024,0.9188,6.8712,0.0
+E1 black level (true 64),32,notebook_cover,daylight,21.4037,0.9035,7.4592,0.0
+E1 black level (true 64),32,notes_pipeline,daylight,22.6592,0.8967,11.3915,0.0
+E1 black level (true 64),32,notes_tricks,daylight,24.1121,0.913,9.1732,0.0
+E1 black level (true 64),64,fabric,daylight,29.9191,0.9044,5.885,0.0
+E1 black level (true 64),64,notebook_cover,daylight,30.5237,0.9237,6.6898,0.0
+E1 black level (true 64),64,notes_pipeline,daylight,26.6748,0.9068,11.5429,0.0
+E1 black level (true 64),64,notes_tricks,daylight,29.1728,0.9176,9.088,0.0
+E1 black level (true 64),96,fabric,daylight,21.8248,0.8178,9.2811,0.0
+E1 black level (true 64),96,notebook_cover,daylight,19.0885,0.6958,11.6206,0.0
+E1 black level (true 64),96,notes_pipeline,daylight,22.1412,0.8347,13.0695,0.0
+E1 black level (true 64),96,notes_tricks,daylight,22.3684,0.8408,11.1811,0.0
+E2 demosaicing,nearest,fabric,daylight,28.47,0.8043,9.4319,0.0
+E2 demosaicing,nearest,notebook_cover,daylight,27.4476,0.8689,9.9508,0.0
+E2 demosaicing,nearest,notes_pipeline,daylight,22.8786,0.7961,14.4561,0.0
+E2 demosaicing,nearest,notes_tricks,daylight,25.3915,0.8168,11.4551,0.0
+E2 demosaicing,bilinear,fabric,daylight,33.4758,0.9027,5.9413,0.0
+E2 demosaicing,bilinear,notebook_cover,daylight,32.9935,0.944,6.1145,0.0
+E2 demosaicing,bilinear,notes_pipeline,daylight,26.1254,0.879,12.1867,0.0
+E2 demosaicing,bilinear,notes_tricks,daylight,28.8788,0.8943,9.4652,0.0
+E2 demosaicing,malvar,fabric,daylight,29.9191,0.9044,5.885,0.0
+E2 demosaicing,malvar,notebook_cover,daylight,30.5237,0.9237,6.6898,0.0
+E2 demosaicing,malvar,notes_pipeline,daylight,26.6748,0.9068,11.5429,0.0
+E2 demosaicing,malvar,notes_tricks,daylight,29.1728,0.9176,9.088,0.0
+E3 white balance,none,fabric,daylight,18.8958,0.9058,19.5251,16.7829
+E3 white balance,none,fabric,lamp,16.8006,0.8943,31.721,21.6266
+E3 white balance,none,fabric,shade,18.2753,0.8902,15.2323,19.5514
+E3 white balance,none,notebook_cover,daylight,20.1121,0.9167,20.0153,16.7829
+E3 white balance,none,notebook_cover,lamp,19.5074,0.8853,25.5986,21.6266
+E3 white balance,none,notebook_cover,shade,18.8474,0.9081,19.6489,19.5514
+E3 white balance,none,notes_pipeline,daylight,18.0574,0.9054,24.1342,16.7829
+E3 white balance,none,notes_pipeline,lamp,16.4909,0.8799,32.3999,21.6266
+E3 white balance,none,notes_pipeline,shade,17.2684,0.8942,22.0955,19.5514
+E3 white balance,none,notes_tricks,daylight,18.2001,0.9145,23.5089,16.7829
+E3 white balance,none,notes_tricks,lamp,16.5046,0.8873,32.7004,21.6266
+E3 white balance,none,notes_tricks,shade,17.3712,0.9022,21.4463,19.5514
+E3 white balance,gray_world,fabric,daylight,28.7778,0.9035,7.2597,2.8786
+E3 white balance,gray_world,fabric,lamp,28.7233,0.8999,10.7213,2.1718
+E3 white balance,gray_world,fabric,shade,27.2793,0.8808,8.0208,3.0208
+E3 white balance,gray_world,notebook_cover,daylight,25.3958,0.9173,12.0807,9.1369
+E3 white balance,gray_world,notebook_cover,lamp,24.2085,0.8683,16.1377,8.5192
+E3 white balance,gray_world,notebook_cover,shade,25.0723,0.9167,11.8196,8.9909
+E3 white balance,gray_world,notes_pipeline,daylight,26.5949,0.9065,11.6829,0.995
+E3 white balance,gray_world,notes_pipeline,lamp,24.8885,0.8761,16.8836,0.4858
+E3 white balance,gray_world,notes_pipeline,shade,25.9241,0.8961,11.671,1.1856
+E3 white balance,gray_world,notes_tricks,daylight,29.1268,0.9172,9.1765,0.4824
+E3 white balance,gray_world,notes_tricks,lamp,26.8455,0.8825,13.7964,0.142
+E3 white balance,gray_world,notes_tricks,shade,27.8818,0.9032,9.5823,0.6072
+E3 white balance,white_patch,fabric,daylight,29.4602,0.9063,6.4053,1.6261
+E3 white balance,white_patch,fabric,lamp,28.7705,0.902,10.6719,1.6147
+E3 white balance,white_patch,fabric,shade,27.8074,0.8852,7.07,1.7038
+E3 white balance,white_patch,notebook_cover,daylight,29.9644,0.9266,7.1948,2.3048
+E3 white balance,white_patch,notebook_cover,lamp,27.2754,0.8883,11.7739,2.1083
+E3 white balance,white_patch,notebook_cover,shade,28.7101,0.9216,7.3476,2.4686
+E3 white balance,white_patch,notes_pipeline,daylight,26.476,0.9096,11.3854,1.5953
+E3 white balance,white_patch,notes_pipeline,lamp,23.8995,0.886,16.274,3.622
+E3 white balance,white_patch,notes_pipeline,shade,25.2421,0.9015,11.4782,2.6643
+E3 white balance,white_patch,notes_tricks,daylight,29.1561,0.9174,9.1211,0.2011
+E3 white balance,white_patch,notes_tricks,lamp,26.7652,0.8856,13.3478,1.2165
+E3 white balance,white_patch,notes_tricks,shade,27.9153,0.904,9.4538,0.3905
+E3 white balance,shades_of_gray,fabric,daylight,29.4491,0.9064,6.4106,1.6422
+E3 white balance,shades_of_gray,fabric,lamp,29.0776,0.9013,10.4723,1.3843
+E3 white balance,shades_of_gray,fabric,shade,27.8128,0.8847,7.1326,1.7491
+E3 white balance,shades_of_gray,notebook_cover,daylight,28.9372,0.9273,7.7156,3.1423
+E3 white balance,shades_of_gray,notebook_cover,lamp,26.5614,0.8895,12.4569,3.8419
+E3 white balance,shades_of_gray,notebook_cover,shade,27.7638,0.9229,7.8027,2.9752
+E3 white balance,shades_of_gray,notes_pipeline,daylight,26.6671,0.9081,11.3754,0.717
+E3 white balance,shades_of_gray,notes_pipeline,lamp,24.708,0.8823,15.9315,1.8933
+E3 white balance,shades_of_gray,notes_pipeline,shade,25.8525,0.8987,11.3529,1.3703
+E3 white balance,shades_of_gray,notes_tricks,daylight,29.1786,0.9179,9.0423,0.1772
+E3 white balance,shades_of_gray,notes_tricks,lamp,26.7487,0.8861,13.2967,1.1747
+E3 white balance,shades_of_gray,notes_tricks,shade,27.8885,0.9045,9.3948,0.5899
+E4 norm p,1,fabric,daylight,28.7801,0.9035,7.2553,2.875
+E4 norm p,1,fabric,lamp,28.7247,0.8999,10.7208,2.1714
+E4 norm p,1,fabric,shade,27.2804,0.8808,8.0179,3.0176
+E4 norm p,1,notebook_cover,daylight,25.3971,0.9173,12.0807,9.1347
+E4 norm p,1,notebook_cover,lamp,24.2117,0.8683,16.1372,8.5078
+E4 norm p,1,notebook_cover,shade,25.0741,0.9166,11.8194,8.9904
+E4 norm p,1,notes_pipeline,daylight,26.5956,0.9065,11.6808,0.9937
+E4 norm p,1,notes_pipeline,lamp,24.8888,0.8761,16.8823,0.4898
+E4 norm p,1,notes_pipeline,shade,25.9247,0.8961,11.6673,1.1804
+E4 norm p,1,notes_tricks,daylight,29.1278,0.9173,9.1744,0.4791
+E4 norm p,1,notes_tricks,lamp,26.8461,0.8825,13.7937,0.1394
+E4 norm p,1,notes_tricks,shade,27.8839,0.9032,9.5779,0.5928
+E4 norm p,2,fabric,daylight,29.3972,0.9061,6.5335,1.7738
+E4 norm p,2,fabric,lamp,29.1594,0.901,10.4335,1.2427
+E4 norm p,2,fabric,shade,27.772,0.8841,7.2791,1.9459
+E4 norm p,2,notebook_cover,daylight,26.4684,0.9221,10.3011,7.3411
+E4 norm p,2,notebook_cover,lamp,25.2613,0.8767,14.3085,7.3859
+E4 norm p,2,notebook_cover,shade,25.8914,0.9202,10.1396,6.9068
+E4 norm p,2,notes_pipeline,daylight,26.6661,0.907,11.5233,0.5431
+E4 norm p,2,notes_pipeline,lamp,24.9708,0.8778,16.4677,0.3483
+E4 norm p,2,notes_pipeline,shade,25.9689,0.8967,11.5475,0.8681
+E4 norm p,2,notes_tricks,daylight,29.1665,0.9175,9.1097,0.0748
+E4 norm p,2,notes_tricks,lamp,26.8852,0.8837,13.5606,0.4178
+E4 norm p,2,notes_tricks,shade,27.9127,0.9034,9.5287,0.2677
+E4 norm p,4,fabric,daylight,29.4559,0.9064,6.4101,1.6351
+E4 norm p,4,fabric,lamp,29.1559,0.9011,10.4286,1.3123
+E4 norm p,4,fabric,shade,27.8175,0.8846,7.1427,1.7512
+E4 norm p,4,notebook_cover,daylight,28.1101,0.9264,8.3488,4.3933
+E4 norm p,4,notebook_cover,lamp,26.2924,0.8859,12.7917,5.019
+E4 norm p,4,notebook_cover,shade,27.2032,0.9227,8.2661,3.9033
+E4 norm p,4,notes_pipeline,daylight,26.6833,0.9075,11.4388,0.4694
+E4 norm p,4,notes_pipeline,lamp,24.9385,0.8798,16.1353,0.9964
+E4 norm p,4,notes_pipeline,shade,25.9578,0.8975,11.4434,0.9547
+E4 norm p,4,notes_tricks,daylight,29.1748,0.9176,9.0777,0.0596
+E4 norm p,4,notes_tricks,lamp,26.86,0.8848,13.4129,0.7555
+E4 norm p,4,notes_tricks,shade,27.9172,0.9039,9.4658,0.3478
+E4 norm p,6,fabric,daylight,29.4491,0.9064,6.4106,1.6422
+E4 norm p,6,fabric,lamp,29.0776,0.9013,10.4723,1.3843
+E4 norm p,6,fabric,shade,27.8128,0.8847,7.1326,1.7491
+E4 norm p,6,notebook_cover,daylight,28.9372,0.9273,7.7156,3.1423
+E4 norm p,6,notebook_cover,lamp,26.5614,0.8895,12.4569,3.8419
+E4 norm p,6,notebook_cover,shade,27.7638,0.9229,7.8027,2.9752
+E4 norm p,6,notes_pipeline,daylight,26.6671,0.9081,11.3754,0.717
+E4 norm p,6,notes_pipeline,lamp,24.708,0.8823,15.9315,1.8933
+E4 norm p,6,notes_pipeline,shade,25.8525,0.8987,11.3529,1.3703
+E4 norm p,6,notes_tricks,daylight,29.1786,0.9179,9.0423,0.1772
+E4 norm p,6,notes_tricks,lamp,26.7487,0.8861,13.2967,1.1747
+E4 norm p,6,notes_tricks,shade,27.8885,0.9045,9.3948,0.5899
+E4 norm p,10,fabric,daylight,29.4217,0.9065,6.4386,1.6862
+E4 norm p,10,fabric,lamp,28.7727,0.9021,10.6647,1.6393
+E4 norm p,10,fabric,shade,27.7826,0.8851,7.1231,1.7871
+E4 norm p,10,notebook_cover,daylight,29.6494,0.9271,7.2788,2.3455
+E4 norm p,10,notebook_cover,lamp,26.4531,0.892,12.593,3.808
+E4 norm p,10,notebook_cover,shade,27.9868,0.9228,7.6693,2.7397
+E4 norm p,10,notes_pipeline,daylight,26.3579,0.9102,11.4592,1.9462
+E4 norm p,10,notes_pipeline,lamp,23.3742,0.8876,16.7983,4.5379
+E4 norm p,10,notes_pipeline,shade,25.0232,0.9021,11.586,3.0254
+E4 norm p,10,notes_tricks,daylight,29.1073,0.9188,8.9805,0.7047
+E4 norm p,10,notes_tricks,lamp,25.4965,0.8912,13.951,3.1795
+E4 norm p,10,notes_tricks,shade,27.4313,0.907,9.3643,1.6302
+E4 norm p,20,fabric,daylight,29.2872,0.9068,6.5605,1.8958
+E4 norm p,20,fabric,lamp,27.1292,0.9049,11.9913,2.9824
+E4 norm p,20,fabric,shade,27.5005,0.8869,7.1437,2.1457
+E4 norm p,20,notebook_cover,daylight,29.5466,0.9273,7.3972,2.5493
+E4 norm p,20,notebook_cover,lamp,25.6588,0.8943,13.6631,5.5522
+E4 norm p,20,notebook_cover,shade,27.2804,0.9234,8.1862,3.5173
+E4 norm p,20,notes_pipeline,daylight,23.1006,0.9146,15.2463,7.2954
+E4 norm p,20,notes_pipeline,lamp,20.5951,0.8918,21.5249,9.5003
+E4 norm p,20,notes_pipeline,shade,21.7863,0.9062,15.0842,7.7507
+E4 norm p,20,notes_tricks,daylight,25.5346,0.9239,12.004,5.3502
+E4 norm p,20,notes_tricks,lamp,21.2925,0.8981,20.3823,9.2194
+E4 norm p,20,notes_tricks,shade,23.6818,0.913,12.0283,5.9811
+E5 gamma (true 2.2),1.0,fabric,daylight,13.0367,0.641,7.2166,0.0
+E5 gamma (true 2.2),1.0,notebook_cover,daylight,12.7744,0.5663,6.6767,0.0
+E5 gamma (true 2.2),1.0,notes_pipeline,daylight,12.6008,0.7119,11.0468,0.0
+E5 gamma (true 2.2),1.0,notes_tricks,daylight,12.413,0.7157,8.9486,0.0
+E5 gamma (true 2.2),1.8,fabric,daylight,23.7554,0.895,5.4967,0.0
+E5 gamma (true 2.2),1.8,notebook_cover,daylight,23.2042,0.9078,6.1538,0.0
+E5 gamma (true 2.2),1.8,notes_pipeline,daylight,22.9334,0.897,11.024,0.0
+E5 gamma (true 2.2),1.8,notes_tricks,daylight,23.5388,0.9039,8.8219,0.0
+E5 gamma (true 2.2),2.2,fabric,daylight,29.9191,0.9044,5.885,0.0
+E5 gamma (true 2.2),2.2,notebook_cover,daylight,30.5237,0.9237,6.6898,0.0
+E5 gamma (true 2.2),2.2,notes_pipeline,daylight,26.6748,0.9068,11.5429,0.0
+E5 gamma (true 2.2),2.2,notes_tricks,daylight,29.1728,0.9176,9.088,0.0
+E5 gamma (true 2.2),2.6,fabric,daylight,24.8442,0.8918,6.3363,0.0
+E5 gamma (true 2.2),2.6,notebook_cover,daylight,24.5833,0.9016,7.3573,0.0
+E5 gamma (true 2.2),2.6,notes_pipeline,daylight,23.8307,0.8963,12.0412,0.0
+E5 gamma (true 2.2),2.6,notes_tricks,daylight,24.9792,0.9118,9.3202,0.0
+E6 noise level,"0, bilinear",fabric,daylight,33.8979,0.9201,5.7869,0.0
+E6 noise level,"0, bilinear",notebook_cover,daylight,33.5199,0.9684,5.8819,0.0
+E6 noise level,"0, bilinear",notes_pipeline,daylight,26.2139,0.8972,12.0464,0.0
+E6 noise level,"0, bilinear",notes_tricks,daylight,29.0145,0.911,9.3022,0.0
+E6 noise level,"0, malvar",fabric,daylight,30.3089,0.9287,5.7284,0.0
+E6 noise level,"0, malvar",notebook_cover,daylight,31.1256,0.9643,6.4647,0.0
+E6 noise level,"0, malvar",notes_pipeline,daylight,26.8468,0.9358,11.4592,0.0
+E6 noise level,"0, malvar",notes_tricks,daylight,29.4443,0.9454,8.9721,0.0
+E6 noise level,"1, bilinear",fabric,daylight,33.4758,0.9027,5.9413,0.0
+E6 noise level,"1, bilinear",notebook_cover,daylight,32.9935,0.944,6.1145,0.0
+E6 noise level,"1, bilinear",notes_pipeline,daylight,26.1254,0.879,12.1867,0.0
+E6 noise level,"1, bilinear",notes_tricks,daylight,28.8788,0.8943,9.4652,0.0
+E6 noise level,"1, malvar",fabric,daylight,29.9191,0.9044,5.885,0.0
+E6 noise level,"1, malvar",notebook_cover,daylight,30.5237,0.9237,6.6898,0.0
+E6 noise level,"1, malvar",notes_pipeline,daylight,26.6748,0.9068,11.5429,0.0
+E6 noise level,"1, malvar",notes_tricks,daylight,29.1728,0.9176,9.088,0.0
+E6 noise level,"3, bilinear",fabric,daylight,31.0178,0.7949,6.9961,0.0
+E6 noise level,"3, bilinear",notebook_cover,daylight,30.464,0.8264,7.4035,0.0
+E6 noise level,"3, bilinear",notes_pipeline,daylight,25.6137,0.7908,12.957,0.0
+E6 noise level,"3, bilinear",notes_tricks,daylight,28.0323,0.8001,10.3908,0.0
+E6 noise level,"3, malvar",fabric,daylight,27.9155,0.7667,6.7652,0.0
+E6 noise level,"3, malvar",notebook_cover,daylight,27.788,0.7609,7.8229,0.0
+E6 noise level,"3, malvar",notes_pipeline,daylight,25.7478,0.7793,12.0466,0.0
+E6 noise level,"3, malvar",notes_tricks,daylight,27.6465,0.7765,9.7426,0.0
+E6 noise level,"6, bilinear",fabric,daylight,27.4416,0.6013,9.5324,0.0
+E6 noise level,"6, bilinear",notebook_cover,daylight,26.839,0.642,10.1821,0.0
+E6 noise level,"6, bilinear",notes_pipeline,daylight,24.3885,0.6358,14.6955,0.0
+E6 noise level,"6, bilinear",notes_tricks,daylight,26.1155,0.6231,12.4201,0.0
+E6 noise level,"6, malvar",fabric,daylight,24.7433,0.5485,8.8822,0.0
+E6 noise level,"6, malvar",notebook_cover,daylight,24.0946,0.556,10.1461,0.0
+E6 noise level,"6, malvar",notes_pipeline,daylight,23.7737,0.5984,13.3104,0.0
+E6 noise level,"6, malvar",notes_tricks,daylight,24.8024,0.567,11.3153,0.0
+E7 order,"demosaic, then balance, bilinear",fabric,daylight,33.4758,0.9027,5.9413,0.0
+E7 order,"demosaic, then balance, bilinear",fabric,lamp,33.4957,0.9023,5.9846,0.0
+E7 order,"demosaic, then balance, bilinear",fabric,shade,33.3604,0.8996,5.9487,0.0
+E7 order,"demosaic, then balance, bilinear",notebook_cover,daylight,32.9935,0.944,6.1145,0.0
+E7 order,"demosaic, then balance, bilinear",notebook_cover,lamp,32.8217,0.9372,6.2167,0.0
+E7 order,"demosaic, then balance, bilinear",notebook_cover,shade,32.934,0.9423,6.1133,0.0
+E7 order,"demosaic, then balance, bilinear",notes_pipeline,daylight,26.1254,0.879,12.1867,0.0
+E7 order,"demosaic, then balance, bilinear",notes_pipeline,lamp,26.0933,0.8749,12.2456,0.0
+E7 order,"demosaic, then balance, bilinear",notes_pipeline,shade,26.1205,0.8785,12.183,0.0
+E7 order,"demosaic, then balance, bilinear",notes_tricks,daylight,28.8788,0.8943,9.4652,0.0
+E7 order,"demosaic, then balance, bilinear",notes_tricks,lamp,28.8215,0.8897,9.5309,0.0
+E7 order,"demosaic, then balance, bilinear",notes_tricks,shade,28.875,0.8939,9.4625,0.0
+E7 order,"demosaic, then balance, malvar",fabric,daylight,29.9191,0.9044,5.885,0.0
+E7 order,"demosaic, then balance, malvar",fabric,lamp,29.7348,0.8969,10.1944,0.0
+E7 order,"demosaic, then balance, malvar",fabric,shade,28.0715,0.8826,6.7302,0.0
+E7 order,"demosaic, then balance, malvar",notebook_cover,daylight,30.5237,0.9237,6.6898,0.0
+E7 order,"demosaic, then balance, malvar",notebook_cover,lamp,27.573,0.8818,11.8594,0.0
+E7 order,"demosaic, then balance, malvar",notebook_cover,shade,29.3967,0.918,6.7005,0.0
+E7 order,"demosaic, then balance, malvar",notes_pipeline,daylight,26.6748,0.9068,11.5429,0.0
+E7 order,"demosaic, then balance, malvar",notes_pipeline,lamp,24.9294,0.8766,16.7311,0.0
+E7 order,"demosaic, then balance, malvar",notes_pipeline,shade,25.9674,0.8955,11.7171,0.0
+E7 order,"demosaic, then balance, malvar",notes_tricks,daylight,29.1728,0.9176,9.088,0.0
+E7 order,"demosaic, then balance, malvar",notes_tricks,lamp,26.8705,0.8829,13.7036,0.0
+E7 order,"demosaic, then balance, malvar",notes_tricks,shade,27.9064,0.9031,9.568,0.0
+E7 order,"balance, then demosaic, bilinear",fabric,daylight,33.4758,0.9027,5.9413,0.0
+E7 order,"balance, then demosaic, bilinear",fabric,lamp,33.4957,0.9023,5.9846,0.0
+E7 order,"balance, then demosaic, bilinear",fabric,shade,33.3604,0.8996,5.9487,0.0
+E7 order,"balance, then demosaic, bilinear",notebook_cover,daylight,32.9935,0.944,6.1145,0.0
+E7 order,"balance, then demosaic, bilinear",notebook_cover,lamp,32.8217,0.9372,6.2167,0.0
+E7 order,"balance, then demosaic, bilinear",notebook_cover,shade,32.934,0.9423,6.1133,0.0
+E7 order,"balance, then demosaic, bilinear",notes_pipeline,daylight,26.1254,0.879,12.1867,0.0
+E7 order,"balance, then demosaic, bilinear",notes_pipeline,lamp,26.0933,0.8749,12.2456,0.0
+E7 order,"balance, then demosaic, bilinear",notes_pipeline,shade,26.1205,0.8785,12.183,0.0
+E7 order,"balance, then demosaic, bilinear",notes_tricks,daylight,28.8788,0.8943,9.4652,0.0
+E7 order,"balance, then demosaic, bilinear",notes_tricks,lamp,28.8215,0.8897,9.5309,0.0
+E7 order,"balance, then demosaic, bilinear",notes_tricks,shade,28.875,0.8939,9.4625,0.0
+E7 order,"balance, then demosaic, malvar",fabric,daylight,33.1933,0.9327,3.9697,0.0
+E7 order,"balance, then demosaic, malvar",fabric,lamp,33.1191,0.9285,4.0266,0.0
+E7 order,"balance, then demosaic, malvar",fabric,shade,33.0849,0.9311,3.9717,0.0
+E7 order,"balance, then demosaic, malvar",notebook_cover,daylight,33.8234,0.9403,4.197,0.0
+E7 order,"balance, then demosaic, malvar",notebook_cover,lamp,33.5544,0.9326,4.3053,0.0
+E7 order,"balance, then demosaic, malvar",notebook_cover,shade,33.7111,0.9368,4.1956,0.0
+E7 order,"balance, then demosaic, malvar",notes_pipeline,daylight,28.9102,0.9281,8.8789,0.0
+E7 order,"balance, then demosaic, malvar",notes_pipeline,lamp,28.8507,0.9239,8.9142,0.0
+E7 order,"balance, then demosaic, malvar",notes_pipeline,shade,28.8909,0.9264,8.8771,0.0
+E7 order,"balance, then demosaic, malvar",notes_tricks,daylight,31.6417,0.939,6.801,0.0
+E7 order,"balance, then demosaic, malvar",notes_tricks,lamp,31.5397,0.9348,6.8449,0.0
+E7 order,"balance, then demosaic, malvar",notes_tricks,shade,31.6146,0.9375,6.7988,0.0

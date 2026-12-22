@@ -6,3 +6,4 @@
 -r 05_Bubble_Sheet_Grader/requirements.txt
 -r 02_Lane_Detector/requirements.txt
 -r 06_Sports_Court_Detector/requirements.txt
+-r 11_ISP_Demo/requirements.txt

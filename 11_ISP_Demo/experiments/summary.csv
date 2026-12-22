@@ -1,0 +1,34 @@
+experiment,value,psnr,ssim,edge_color_error,light_angle_deg
+E1 black level (true 64),0,18.953,0.885,10.417,0.0
+E1 black level (true 64),32,22.8,0.908,8.724,0.0
+E1 black level (true 64),64,29.073,0.913,8.301,0.0
+E1 black level (true 64),96,21.356,0.797,11.288,0.0
+E2 demosaicing,nearest,26.047,0.822,11.323,0.0
+E2 demosaicing,bilinear,30.368,0.905,8.427,0.0
+E2 demosaicing,malvar,29.073,0.913,8.301,0.0
+E3 white balance,none,18.028,0.899,24.002,19.32
+E3 white balance,gray_world,26.727,0.897,11.569,3.218
+E3 white balance,white_patch,27.62,0.903,10.127,1.793
+E3 white balance,shades_of_gray,27.554,0.902,10.199,1.721
+E4 norm p,1,26.728,0.897,11.567,3.214
+E4 norm p,2,27.127,0.9,10.894,2.426
+E4 norm p,4,27.464,0.902,10.363,1.8
+E4 norm p,6,27.554,0.902,10.199,1.721
+E4 norm p,10,27.238,0.904,10.326,2.419
+E4 norm p,20,25.199,0.908,12.601,5.312
+E5 gamma (true 2.2),1.0,12.706,0.659,8.472,0.0
+E5 gamma (true 2.2),1.8,23.358,0.901,7.874,0.0
+E5 gamma (true 2.2),2.2,29.073,0.913,8.301,0.0
+E5 gamma (true 2.2),2.6,24.559,0.9,8.764,0.0
+E6 noise level,"0, bilinear",30.662,0.924,8.254,0.0
+E6 noise level,"0, malvar",29.431,0.944,8.156,0.0
+E6 noise level,"1, bilinear",30.368,0.905,8.427,0.0
+E6 noise level,"1, malvar",29.073,0.913,8.301,0.0
+E6 noise level,"3, bilinear",28.782,0.803,9.437,0.0
+E6 noise level,"3, malvar",27.274,0.771,9.094,0.0
+E6 noise level,"6, bilinear",26.196,0.626,11.708,0.0
+E6 noise level,"6, malvar",24.353,0.567,10.914,0.0
+E7 order,"demosaic, then balance, bilinear",30.333,0.903,8.449,0.0
+E7 order,"demosaic, then balance, malvar",28.062,0.899,10.034,0.0
+E7 order,"balance, then demosaic, bilinear",30.333,0.903,8.449,0.0
+E7 order,"balance, then demosaic, malvar",31.828,0.933,5.982,0.0
