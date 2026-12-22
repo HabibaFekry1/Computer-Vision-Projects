@@ -40,19 +40,19 @@ Marking quizzes by hand is slow, and special scanners are expensive. A phone pho
 
 | Exp. | Value | Answer accuracy | Review |
 |---|---|---|---|
-| E1 constant C | 10 | 91.9 % | 60.3 % |
+| E1 constant C | 10 | 91.9 % | 62.5 % |
 | | 25 | 95.0 % | 15.3 % |
 | | 40 | 98.4 % | 12.2 % |
 | | **55** | **100 %** | **8.4 %** |
-| | 70 | 100 % | 11.9 % |
-| | 110 | 88.1 % | 23.1 % |
-| E2 fill limit | 0.15 | 98.4 % | 20.9 % |
+| | 70 | 100 % | 11.6 % |
+| | 110 | 87.8 % | 22.8 % |
+| E2 fill limit | 0.15 | 98.8 % | 12.8 % |
 | | 0.35 / **0.45** / 0.55 | 100 % | 9.1 / **8.4** / 12.2 % |
-| | 0.80 | 95.0 % | 17.5 % |
+| | 0.80 | 95.6 % | 19.4 % |
 | E3 block size | 15 | 4.1 % | 100 % |
-| | 31 | 73.8 % | 44.4 % |
-| | 61 / **101** / 151 | 100 % | 10.0 / **8.4** / 8.4 % |
-| E4 measured radius | 0.40 / **0.75** / 1.10 | 98.8 / **100** / 99.7 % | 11.3 / **8.4** / 15.0 % |
+| | 31 | 73.1 % | 44.1 % |
+| | 61 / **101** / 151 | 100 % | 10.6 / **8.4** / 8.8 % |
+| E4 measured radius | 0.40 / **0.75** / 1.10 | 98.4 / **100** / 99.7 % | 10.9 / **8.4** / 15.0 % |
 
 - **C separates erased marks from real ones.** With small C, a badly erased bubble looks filled. With large C, light pencil disappears.
 - **The block must be much larger than a bubble (30 px).** With block 15 the neighbourhood is all ink, so only the outline of a filled bubble remains.

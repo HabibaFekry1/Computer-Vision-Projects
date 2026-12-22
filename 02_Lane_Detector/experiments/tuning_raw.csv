@@ -1,0 +1,106 @@
+experiment,value,video,points,correct,wrong,missed,error_sum,errors,frames,both,jump_sum,jumps,ms
+E0 input,gray,solidWhiteRight,16,16,0,0,36.275,16,98,98,251.737,194,3.559
+E0 input,gray,solidYellowLeft,14,14,0,0,34.148,14,302,302,720.092,602,4.98
+E0 input,gray,challenge,13,13,0,0,36.68,13,111,111,212.364,220,5.413
+E0 input,paint,solidWhiteRight,16,16,0,0,24.477,16,98,98,237.166,194,7.883
+E0 input,paint,solidYellowLeft,14,14,0,0,34.184,14,302,302,859.244,602,8.482
+E0 input,paint,challenge,13,13,0,0,35.704,13,111,111,335.236,220,11.374
+E1 Canny,20/60,solidWhiteRight,16,16,0,0,23.909,16,98,98,283.928,194,11.834
+E1 Canny,20/60,solidYellowLeft,14,14,0,0,46.774,14,302,302,793.457,602,11.26
+E1 Canny,20/60,challenge,13,13,0,0,54.151,13,111,111,365.108,220,15.568
+E1 Canny,30/90,solidWhiteRight,16,16,0,0,29.379,16,98,98,256.505,194,11.563
+E1 Canny,30/90,solidYellowLeft,14,14,0,0,50.746,14,302,302,821.508,602,10.351
+E1 Canny,30/90,challenge,13,13,0,0,47.214,13,111,111,376.754,220,14.403
+E1 Canny,50/150,solidWhiteRight,16,16,0,0,24.477,16,98,98,237.166,194,8.493
+E1 Canny,50/150,solidYellowLeft,14,14,0,0,34.184,14,302,302,859.244,602,11.154
+E1 Canny,50/150,challenge,13,13,0,0,35.704,13,111,111,335.236,220,10.451
+E1 Canny,100/200,solidWhiteRight,16,16,0,0,36.873,16,98,98,237.081,194,7.335
+E1 Canny,100/200,solidYellowLeft,14,14,0,0,37.153,14,302,302,798.518,602,7.458
+E1 Canny,100/200,challenge,13,13,0,0,32.215,13,111,111,254.121,220,13.165
+E1 Canny,150/300,solidWhiteRight,16,16,0,0,26.655,16,98,98,249.851,194,7.732
+E1 Canny,150/300,solidYellowLeft,14,14,0,0,26.528,14,302,302,768.748,602,11.403
+E1 Canny,150/300,challenge,13,13,0,0,34.58,13,111,111,260.792,220,11.005
+E2 Gaussian kernel,3,solidWhiteRight,16,16,0,0,33.313,16,98,98,258.797,194,11.066
+E2 Gaussian kernel,3,solidYellowLeft,14,14,0,0,42.522,14,302,302,905.822,602,12.796
+E2 Gaussian kernel,3,challenge,13,13,0,0,38.988,13,111,111,369.611,220,9.658
+E2 Gaussian kernel,5,solidWhiteRight,16,16,0,0,24.477,16,98,98,237.166,194,9.046
+E2 Gaussian kernel,5,solidYellowLeft,14,14,0,0,34.184,14,302,302,859.244,602,11.791
+E2 Gaussian kernel,5,challenge,13,13,0,0,35.704,13,111,111,335.236,220,14.566
+E2 Gaussian kernel,9,solidWhiteRight,16,16,0,0,29.25,16,98,98,223.165,194,12.982
+E2 Gaussian kernel,9,solidYellowLeft,14,14,0,0,37.86,14,302,302,739.352,602,12.058
+E2 Gaussian kernel,9,challenge,13,13,0,0,26.013,13,111,111,251.339,220,14.042
+E2 Gaussian kernel,15,solidWhiteRight,16,16,0,0,25.855,16,98,98,163.165,194,8.624
+E2 Gaussian kernel,15,solidYellowLeft,14,14,0,0,35.298,14,302,302,561.714,602,12.114
+E2 Gaussian kernel,15,challenge,13,13,0,0,30.374,13,111,111,211.106,220,12.645
+E3 top of the trapezoid,0.55,solidWhiteRight,16,16,0,0,28.554,16,98,98,272.057,194,8.213
+E3 top of the trapezoid,0.55,solidYellowLeft,14,14,0,0,27.982,14,302,302,928.119,602,12.469
+E3 top of the trapezoid,0.55,challenge,13,13,0,0,38.675,13,111,111,408.809,220,10.892
+E3 top of the trapezoid,0.58,solidWhiteRight,16,16,0,0,38.494,16,98,98,301.319,194,9.525
+E3 top of the trapezoid,0.58,solidYellowLeft,14,14,0,0,34.678,14,302,302,919.227,602,9.644
+E3 top of the trapezoid,0.58,challenge,13,13,0,0,30.821,13,111,111,341.151,220,10.666
+E3 top of the trapezoid,0.61,solidWhiteRight,16,16,0,0,24.477,16,98,98,237.166,194,8.34
+E3 top of the trapezoid,0.61,solidYellowLeft,14,14,0,0,34.184,14,302,302,859.244,602,9.823
+E3 top of the trapezoid,0.61,challenge,13,13,0,0,35.704,13,111,111,335.236,220,10.93
+E3 top of the trapezoid,0.65,solidWhiteRight,16,16,0,0,24.849,16,98,98,195.506,194,9.985
+E3 top of the trapezoid,0.65,solidYellowLeft,14,14,0,0,40.11,14,302,302,730.275,602,8.51
+E3 top of the trapezoid,0.65,challenge,13,13,0,0,51.357,13,111,111,284.057,220,12.744
+E3 top of the trapezoid,0.7,solidWhiteRight,16,16,0,0,43.67,16,98,98,145.502,194,7.7
+E3 top of the trapezoid,0.7,solidYellowLeft,14,14,0,0,40.968,14,302,302,539.455,602,10.297
+E3 top of the trapezoid,0.7,challenge,13,13,0,0,38.522,13,111,111,216.427,220,9.259
+E4 Hough votes,10,solidWhiteRight,16,16,0,0,43.13,16,98,98,270.207,194,8.811
+E4 Hough votes,10,solidYellowLeft,14,14,0,0,45.538,14,302,302,918.031,602,9.814
+E4 Hough votes,10,challenge,13,13,0,0,62.528,13,111,111,539.174,220,11.343
+E4 Hough votes,20,solidWhiteRight,16,16,0,0,33.392,16,98,98,257.006,194,8.227
+E4 Hough votes,20,solidYellowLeft,14,14,0,0,39.135,14,302,302,900.888,602,8.066
+E4 Hough votes,20,challenge,13,13,0,0,47.098,13,111,111,536.016,220,9.727
+E4 Hough votes,40,solidWhiteRight,16,16,0,0,28.864,16,98,98,254.453,194,7.641
+E4 Hough votes,40,solidYellowLeft,14,14,0,0,47.275,14,302,302,952.736,602,8.123
+E4 Hough votes,40,challenge,13,13,0,0,45.952,13,111,111,410.593,220,9.607
+E4 Hough votes,60,solidWhiteRight,16,16,0,0,24.477,16,98,98,237.166,194,7.698
+E4 Hough votes,60,solidYellowLeft,14,14,0,0,34.184,14,302,302,859.244,602,11.577
+E4 Hough votes,60,challenge,13,13,0,0,35.704,13,111,111,335.236,220,9.644
+E4 Hough votes,90,solidWhiteRight,16,16,0,0,30.753,16,98,98,214.823,194,8.08
+E4 Hough votes,90,solidYellowLeft,14,14,0,0,41.93,14,302,302,675.462,602,8.329
+E4 Hough votes,90,challenge,13,13,0,0,30.061,13,111,111,222.314,220,12.032
+E5 maximum gap,5,solidWhiteRight,16,16,0,0,30.579,16,98,98,225.98,194,7.942
+E5 maximum gap,5,solidYellowLeft,14,14,0,0,47.68,14,302,302,853.572,602,8.315
+E5 maximum gap,5,challenge,13,13,0,0,35.244,13,111,111,294.169,220,9.326
+E5 maximum gap,20,solidWhiteRight,16,16,0,0,23.324,16,98,98,250.769,194,7.779
+E5 maximum gap,20,solidYellowLeft,14,14,0,0,38.068,14,302,302,894.545,602,8.302
+E5 maximum gap,20,challenge,13,13,0,0,34.153,13,111,111,340.919,220,10.071
+E5 maximum gap,40,solidWhiteRight,16,16,0,0,24.477,16,98,98,237.166,194,11.929
+E5 maximum gap,40,solidYellowLeft,14,14,0,0,34.184,14,302,302,859.244,602,8.195
+E5 maximum gap,40,challenge,13,13,0,0,35.704,13,111,111,335.236,220,13.793
+E5 maximum gap,80,solidWhiteRight,16,16,0,0,27.441,16,98,98,246.355,194,7.781
+E5 maximum gap,80,solidYellowLeft,14,14,0,0,41.741,14,302,302,888.843,602,10.446
+E5 maximum gap,80,challenge,13,13,0,0,30.882,13,111,111,333.133,220,9.588
+E5 maximum gap,150,solidWhiteRight,16,16,0,0,28.167,16,98,98,249.532,194,8.447
+E5 maximum gap,150,solidYellowLeft,14,14,0,0,33.453,14,302,302,937.128,602,11.478
+E5 maximum gap,150,challenge,13,13,0,0,28.588,13,111,111,348.298,220,11.342
+E6 smoothing alpha,0.05,solidWhiteRight,16,16,0,0,48.683,16,98,98,65.886,194,8.946
+E6 smoothing alpha,0.05,solidYellowLeft,14,14,0,0,56.747,14,302,302,230.961,602,11.391
+E6 smoothing alpha,0.05,challenge,13,13,0,0,70.139,13,111,111,83.705,220,11.96
+E6 smoothing alpha,0.1,solidWhiteRight,16,16,0,0,27.98,16,98,98,105.938,194,7.701
+E6 smoothing alpha,0.1,solidYellowLeft,14,14,0,0,41.779,14,302,302,387.814,602,10.764
+E6 smoothing alpha,0.1,challenge,13,13,0,0,56.028,13,111,111,148.312,220,9.252
+E6 smoothing alpha,0.25,solidWhiteRight,16,16,0,0,24.477,16,98,98,237.166,194,7.629
+E6 smoothing alpha,0.25,solidYellowLeft,14,14,0,0,34.184,14,302,302,859.244,602,11.161
+E6 smoothing alpha,0.25,challenge,13,13,0,0,35.704,13,111,111,335.236,220,10.286
+E6 smoothing alpha,0.5,solidWhiteRight,16,16,0,0,32.778,16,98,98,491.972,194,10.653
+E6 smoothing alpha,0.5,solidYellowLeft,14,14,0,0,33.475,14,302,302,1761.692,602,11.332
+E6 smoothing alpha,0.5,challenge,13,13,0,0,37.765,13,111,111,634.408,220,13.1
+E6 smoothing alpha,1.0,solidWhiteRight,16,16,0,0,38.599,16,98,98,1069.191,194,11.025
+E6 smoothing alpha,1.0,solidYellowLeft,14,14,0,0,48.966,14,302,302,4033.483,602,8.703
+E6 smoothing alpha,1.0,challenge,13,13,0,0,40.404,13,111,111,1273.527,220,13.014
+E7 hold frames,0,solidWhiteRight,16,14,0,2,23.085,14,98,82,231.206,170,11.446
+E7 hold frames,0,solidYellowLeft,14,13,0,1,31.805,13,302,282,848.635,567,11.237
+E7 hold frames,0,challenge,13,12,0,1,36.705,12,111,92,321.943,192,13.365
+E7 hold frames,5,solidWhiteRight,16,16,0,0,24.477,16,98,98,237.166,194,10.282
+E7 hold frames,5,solidYellowLeft,14,14,0,0,34.184,14,302,302,859.244,602,11.232
+E7 hold frames,5,challenge,13,13,0,0,35.704,13,111,111,335.236,220,10.035
+E7 hold frames,12,solidWhiteRight,16,16,0,0,24.477,16,98,98,237.166,194,7.7
+E7 hold frames,12,solidYellowLeft,14,14,0,0,34.184,14,302,302,859.244,602,11.33
+E7 hold frames,12,challenge,13,13,0,0,35.704,13,111,111,335.236,220,10.69
+E7 hold frames,25,solidWhiteRight,16,16,0,0,24.477,16,98,98,237.166,194,11.456
+E7 hold frames,25,solidYellowLeft,14,14,0,0,34.184,14,302,302,859.244,602,10.6
+E7 hold frames,25,challenge,13,13,0,0,35.704,13,111,111,335.236,220,10.544

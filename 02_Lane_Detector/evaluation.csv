@@ -1,0 +1,16 @@
+system,video,recall,precision,mean_error_px,frames_with_both_lines,jitter_px,ms_per_frame
+"A gray Canny, no smoothing",solidWhiteRight,1.0,1.0,2.669,0.739,6.001,3.443
+"A gray Canny, no smoothing",solidYellowLeft,1.0,1.0,3.71,0.864,6.074,3.652
+"A gray Canny, no smoothing",challenge,0.933,1.0,3.25,0.553,5.474,6.52
+B gray Canny + smoothing,solidWhiteRight,1.0,1.0,3.086,1.0,1.235,3.686
+B gray Canny + smoothing,solidYellowLeft,1.0,1.0,2.625,1.0,1.236,3.661
+B gray Canny + smoothing,challenge,1.0,1.0,3.06,0.939,1.174,6.962
+C paint channel + smoothing,solidWhiteRight,1.0,1.0,3.208,1.0,1.338,7.743
+C paint channel + smoothing,solidYellowLeft,1.0,1.0,2.381,1.0,1.37,11.077
+C paint channel + smoothing,challenge,1.0,1.0,3.172,0.962,1.398,10.671
+"D gray Canny + smoothing, night",solidWhiteRight,0.0,0.0,0.0,0.0,0.0,1.917
+"D gray Canny + smoothing, night",solidYellowLeft,0.0,0.0,0.0,0.0,0.0,2.546
+"D gray Canny + smoothing, night",challenge,0.0,0.0,0.0,0.0,0.0,2.01
+"E paint channel + smoothing, night",solidWhiteRight,1.0,1.0,3.244,1.0,1.126,7.47
+"E paint channel + smoothing, night",solidYellowLeft,1.0,1.0,2.814,1.0,1.062,7.214
+"E paint channel + smoothing, night",challenge,0.867,1.0,3.852,0.735,1.161,10.001

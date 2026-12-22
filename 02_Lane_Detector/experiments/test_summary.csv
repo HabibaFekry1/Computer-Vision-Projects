@@ -1,0 +1,6 @@
+value,recall,precision,mean_error_px,frames_with_both_lines,jitter_px,ms_per_frame
+"A gray Canny, no smoothing",0.978,1.0,3.209,0.767,5.946,3.652
+B gray Canny + smoothing,1.0,1.0,2.924,0.986,1.222,3.686
+C paint channel + smoothing,1.0,1.0,2.92,0.991,1.37,10.671
+"D gray Canny + smoothing, night",0.0,0.0,0.0,0.0,0.0,2.01
+"E paint channel + smoothing, night",0.956,1.0,3.278,0.939,1.096,7.47
