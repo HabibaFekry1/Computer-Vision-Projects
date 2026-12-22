@@ -1,0 +1,2 @@
+# Installs the requirements of every finished project
+-r 01_Document_Scanner/requirements.txt
