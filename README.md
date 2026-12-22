@@ -20,7 +20,7 @@ The portfolio demonstrates classical computer vision, image processing, machine 
 
 | No. | Project | Tier | Status |
 |---|---|---|---|
-| 01 | Automatic Document & ID Scanner | Tier 1 | Pending |
+| 01 | [Automatic Document & ID Scanner](01_Document_Scanner) | Tier 1 | In review |
 | 02 | Ring-Road Lane & Vehicle-Edge Detector | Tier 1 | Pending |
 | 03 | Landmark & Campus Panorama Stitcher | Tier 1 | Pending |
 | 04 | Egyptian Currency Coin Counter & Sorter | Tier 1 | Pending |
@@ -30,6 +30,14 @@ The portfolio demonstrates classical computer vision, image processing, machine 
 | 09 | Pilgrim ID & Luggage-Tag Rectifier | Tier 2 | Pending |
 | 11 | Build-Your-Own-ISP Demo | Tier 2 | Pending |
 | 13 | Egyptian Crop Leaf-Disease Classifier | Tier 3 | Pending |
+
+## Highlights
+
+### 01 – Automatic Document & ID Scanner
+
+[![Document scanner pipeline](01_Document_Scanner/screenshots/pipeline_stages.jpg)](01_Document_Scanner)
+
+Finds the page in an angled phone photo, flattens it and produces a clean scan. A Hough-line stage with a two-sided colour test raised the success rate from 18 % (contours only) to 95 % on 22 test images made from 4 original photos; 82 % when each document is held out from tuning. The app warns when a result looks unreliable.
 
 ## Project Distribution
 
@@ -64,6 +72,6 @@ Each project will include:
 
 ## Development Progress
 
-**Completed: 0/10 projects**
+**Completed: 0/10 projects** | In review: Project 01
 
 This repository is actively maintained throughout the development of the Computer Vision portfolio.
