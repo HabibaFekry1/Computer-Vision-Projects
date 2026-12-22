@@ -1,0 +1,25 @@
+experiment,value,sheets,markers_found,answer_accuracy,student_number_accuracy,exact_scores,wrong_without_warning,review_share
+E1 constant C,10,8,1.0,0.9188,1.0,0.25,0,0.625
+E1 constant C,25,8,1.0,0.95,1.0,0.375,0,0.1531
+E1 constant C,40,8,1.0,0.9844,1.0,0.5,0,0.1219
+E1 constant C,55,8,1.0,1.0,1.0,1.0,0,0.0844
+E1 constant C,70,8,1.0,1.0,1.0,1.0,0,0.1156
+E1 constant C,90,8,1.0,0.9906,0.875,0.75,0,0.1375
+E1 constant C,110,8,1.0,0.8781,0.625,0.5,0,0.2281
+E2 fill limit,0.15,8,1.0,0.9875,1.0,0.5,0,0.1281
+E2 fill limit,0.25,8,1.0,0.9969,1.0,0.875,0,0.1062
+E2 fill limit,0.35,8,1.0,1.0,1.0,1.0,0,0.0906
+E2 fill limit,0.45,8,1.0,1.0,1.0,1.0,0,0.0844
+E2 fill limit,0.55,8,1.0,1.0,1.0,1.0,0,0.1219
+E2 fill limit,0.65,8,1.0,0.9688,1.0,0.75,0,0.125
+E2 fill limit,0.8,8,1.0,0.9562,1.0,0.375,0,0.1938
+E3 block size,15,8,1.0,0.0406,0.0,0.0,0,1.0
+E3 block size,31,8,1.0,0.7312,0.625,0.25,2,0.4406
+E3 block size,61,8,1.0,1.0,1.0,1.0,0,0.1062
+E3 block size,101,8,1.0,1.0,1.0,1.0,0,0.0844
+E3 block size,151,8,1.0,1.0,1.0,1.0,0,0.0875
+E4 measured radius,0.4,8,1.0,0.9844,1.0,0.5,0,0.1094
+E4 measured radius,0.6,8,1.0,1.0,1.0,1.0,0,0.0906
+E4 measured radius,0.75,8,1.0,1.0,1.0,1.0,0,0.0844
+E4 measured radius,0.9,8,1.0,1.0,1.0,1.0,0,0.1219
+E4 measured radius,1.1,8,1.0,0.9969,1.0,0.875,0,0.15

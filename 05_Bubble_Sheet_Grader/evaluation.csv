@@ -1,0 +1,17 @@
+image,style,light,questions,read,correct,number_ok,wrong_unflagged,flagged,true_score,score,score_error
+test_09_pen_shadow.jpg,pen,shadow,40,True,40,True,0,5,28,28,0
+test_10_pencil_shadow.jpg,pencil,shadow,40,True,40,True,0,5,12,12,0
+test_11_partial_shadow.jpg,partial,shadow,40,True,40,True,0,1,13,13,0
+test_12_mixed_shadow.jpg,mixed,shadow,40,True,40,True,0,2,21,21,0
+test_13_pen_dark.jpg,pen,dark,40,True,40,True,0,0,35,35,0
+test_14_pencil_dark.jpg,pencil,dark,40,True,40,True,0,2,32,32,0
+test_15_partial_dark.jpg,partial,dark,40,True,40,True,0,2,31,31,0
+test_16_mixed_dark.jpg,mixed,dark,40,True,40,True,0,3,26,26,0
+test_17_pen_flat.jpg,pen,flat,40,True,40,True,0,3,18,18,0
+test_18_pencil_flat.jpg,pencil,flat,40,True,40,True,0,2,25,25,0
+test_19_partial_flat.jpg,partial,flat,40,True,40,True,0,6,19,19,0
+test_20_mixed_flat.jpg,mixed,flat,40,True,40,True,0,4,22,22,0
+test_21_pen_tilted.jpg,pen,tilted,40,True,40,True,0,1,25,25,0
+test_22_pencil_tilted.jpg,pencil,tilted,40,True,40,True,0,2,22,22,0
+test_23_partial_tilted.jpg,partial,tilted,40,True,40,True,0,5,24,24,0
+test_24_mixed_tilted.jpg,mixed,tilted,40,True,40,True,0,3,31,31,0

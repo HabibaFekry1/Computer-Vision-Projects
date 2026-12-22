@@ -1,0 +1,74 @@
+file,student,question,reason
+test_09_pen_shadow.jpg,316973,6,blank
+test_09_pen_shadow.jpg,316973,10,blank
+test_09_pen_shadow.jpg,316973,26,blank
+test_09_pen_shadow.jpg,316973,36,several marks
+test_09_pen_shadow.jpg,316973,37,blank
+test_10_pencil_shadow.jpg,696932,7,several marks
+test_10_pencil_shadow.jpg,696932,9,blank
+test_10_pencil_shadow.jpg,696932,14,several marks
+test_10_pencil_shadow.jpg,696932,27,blank
+test_10_pencil_shadow.jpg,696932,37,several marks
+test_11_partial_shadow.jpg,367898,3,several marks
+test_12_mixed_shadow.jpg,635234,11,blank
+test_12_mixed_shadow.jpg,635234,19,several marks
+test_14_pencil_dark.jpg,240471,9,blank
+test_14_pencil_dark.jpg,240471,34,several marks
+test_15_partial_dark.jpg,538725,13,blank
+test_15_partial_dark.jpg,538725,21,several marks
+test_16_mixed_dark.jpg,120559,1,several marks
+test_16_mixed_dark.jpg,120559,15,several marks
+test_16_mixed_dark.jpg,120559,34,blank
+test_17_pen_flat.jpg,869979,2,blank
+test_17_pen_flat.jpg,869979,12,several marks
+test_17_pen_flat.jpg,869979,23,blank
+test_18_pencil_flat.jpg,796174,2,blank
+test_18_pencil_flat.jpg,796174,6,blank
+test_19_partial_flat.jpg,704017,2,several marks
+test_19_partial_flat.jpg,704017,6,blank
+test_19_partial_flat.jpg,704017,8,several marks
+test_19_partial_flat.jpg,704017,12,blank
+test_19_partial_flat.jpg,704017,29,several marks
+test_19_partial_flat.jpg,704017,39,blank
+test_20_mixed_flat.jpg,638739,7,blank
+test_20_mixed_flat.jpg,638739,23,several marks
+test_20_mixed_flat.jpg,638739,24,blank
+test_20_mixed_flat.jpg,638739,39,blank
+test_21_pen_tilted.jpg,036501,22,several marks
+test_22_pencil_tilted.jpg,345818,15,blank
+test_22_pencil_tilted.jpg,345818,32,blank
+test_23_partial_tilted.jpg,291813,5,blank
+test_23_partial_tilted.jpg,291813,13,blank
+test_23_partial_tilted.jpg,291813,25,blank
+test_23_partial_tilted.jpg,291813,27,several marks
+test_23_partial_tilted.jpg,291813,33,blank
+test_24_mixed_tilted.jpg,884590,5,several marks
+test_24_mixed_tilted.jpg,884590,14,several marks
+test_24_mixed_tilted.jpg,884590,35,blank
+tune_01_pen_flat.jpg,874406,11,several marks
+tune_01_pen_flat.jpg,874406,13,blank
+tune_01_pen_flat.jpg,874406,28,several marks
+tune_02_pencil_flat.jpg,790764,7,blank
+tune_02_pencil_flat.jpg,790764,16,unclear mark
+tune_02_pencil_flat.jpg,790764,25,blank
+tune_02_pencil_flat.jpg,790764,29,blank
+tune_03_partial_flat.jpg,089251,2,blank
+tune_03_partial_flat.jpg,089251,6,several marks
+tune_03_partial_flat.jpg,089251,16,blank
+tune_03_partial_flat.jpg,089251,32,several marks
+tune_04_mixed_flat.jpg,216417,9,blank
+tune_04_mixed_flat.jpg,216417,25,blank
+tune_04_mixed_flat.jpg,216417,35,several marks
+tune_04_mixed_flat.jpg,216417,37,blank
+tune_05_pen_tilted.jpg,572588,3,several marks
+tune_05_pen_tilted.jpg,572588,16,several marks
+tune_05_pen_tilted.jpg,572588,20,several marks
+tune_06_pencil_tilted.jpg,701785,6,blank
+tune_06_pencil_tilted.jpg,701785,11,blank
+tune_06_pencil_tilted.jpg,701785,40,several marks
+tune_07_partial_tilted.jpg,950392,3,blank
+tune_07_partial_tilted.jpg,950392,10,several marks
+tune_08_mixed_tilted.jpg,899578,2,several marks
+tune_08_mixed_tilted.jpg,899578,14,blank
+tune_08_mixed_tilted.jpg,899578,29,several marks
+tune_08_mixed_tilted.jpg,899578,37,several marks

@@ -1,2 +1,6 @@
-# Installs the requirements of every finished project
+# Installs the requirements of every project
 -r 01_Document_Scanner/requirements.txt
+-r 09_Pilgrim_ID_Rectifier/requirements.txt
+-r 04_Coin_Counter/requirements.txt
+-r 08_Fruit_Produce_Sizer/requirements.txt
+-r 05_Bubble_Sheet_Grader/requirements.txt

@@ -1,0 +1,5 @@
+light,sheets,markers_found,answer_accuracy,student_number_accuracy,exact_scores,wrong_without_warning,review_share
+shadow,4,1.0,1.0,1.0,1.0,0,0.0812
+dark,4,1.0,1.0,1.0,1.0,0,0.0438
+flat,4,1.0,1.0,1.0,1.0,0,0.0938
+tilted,4,1.0,1.0,1.0,1.0,0,0.0688
