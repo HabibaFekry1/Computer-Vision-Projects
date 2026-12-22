@@ -1,0 +1,4 @@
+value,photos,success_rate,median_error_px,median_error_m,mean_error_m_when_solved,seconds
+"A straight lines, no refinement",16,0.625,1.4334,0.0598,0.0532,0.8448
+B + curves,16,0.75,1.4087,0.0598,0.0745,0.9492
+C + curves + refinement,16,0.8125,0.436,0.0228,0.024,1.394

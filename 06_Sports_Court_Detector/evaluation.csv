@@ -1,0 +1,49 @@
+method,image,view,condition,found,confidence,lines,seconds,error_px,error_m,worst_m,success
+"A straight lines, no refinement",test_09_half_clean.jpg,half,clean,True,0.5884,18,0.8756,1.731,0.0581,0.0888,True
+"A straight lines, no refinement",test_10_full_players.jpg,full,players,True,0.2585,18,1.0388,135.6922,76.5626,155.3833,False
+"A straight lines, no refinement",test_11_full_worn.jpg,full,worn,True,0.5895,18,0.8264,0.7359,0.0478,0.1165,True
+"A straight lines, no refinement",test_12_half_uneven.jpg,half,uneven,True,0.4591,18,1.0065,0.8698,0.0314,0.0708,True
+"A straight lines, no refinement",test_13_full_clean.jpg,full,clean,True,0.2828,18,0.9773,193.4427,53.9325,96.3183,False
+"A straight lines, no refinement",test_14_full_players.jpg,full,players,True,0.6922,18,0.8418,1.1906,0.0473,0.1469,True
+"A straight lines, no refinement",test_15_half_worn.jpg,half,worn,True,0.5657,14,0.4853,0.9074,0.032,0.098,True
+"A straight lines, no refinement",test_16_full_uneven.jpg,full,uneven,True,0.5266,17,0.8859,1.3609,0.1279,0.3361,True
+"A straight lines, no refinement",test_17_full_clean.jpg,full,clean,True,0.2462,13,0.4259,179.5756,576.8508,107153.58,False
+"A straight lines, no refinement",test_18_half_players.jpg,half,players,True,0.4337,18,1.0577,1.4565,0.045,0.1308,True
+"A straight lines, no refinement",test_19_full_worn.jpg,full,worn,True,0.2768,15,0.625,90.2338,6.1391,8.7666,False
+"A straight lines, no refinement",test_20_full_uneven.jpg,full,uneven,True,0.5996,18,0.8478,0.7242,0.0308,0.073,True
+"A straight lines, no refinement",test_21_half_clean.jpg,half,clean,True,0.5498,18,0.8889,1.1421,0.0616,0.2584,True
+"A straight lines, no refinement",test_22_full_players.jpg,full,players,True,0.3228,17,0.822,23.1558,2.0949,4.0923,False
+"A straight lines, no refinement",test_23_full_worn.jpg,full,worn,True,0.2817,15,0.6162,17.334,0.8001,1.6485,False
+"A straight lines, no refinement",test_24_half_uneven.jpg,half,uneven,True,0.68,18,0.824,1.4103,0.0499,0.1144,True
+B + curves,test_09_half_clean.jpg,half,clean,True,0.8252,18,0.9126,1.731,0.0581,0.0888,True
+B + curves,test_10_full_players.jpg,full,players,True,0.3204,18,1.2109,5.4484,0.3303,0.6982,False
+B + curves,test_11_full_worn.jpg,full,worn,True,0.8623,18,0.8656,0.7359,0.0478,0.1165,True
+B + curves,test_12_half_uneven.jpg,half,uneven,True,0.643,18,1.104,0.8698,0.0314,0.0708,True
+B + curves,test_13_full_clean.jpg,full,clean,True,0.2072,18,1.1339,179.0275,585.416,43583.086,False
+B + curves,test_14_full_players.jpg,full,players,True,0.9223,18,0.9889,1.1906,0.0473,0.1469,True
+B + curves,test_15_half_worn.jpg,half,worn,True,0.7775,14,0.5373,0.9074,0.032,0.098,True
+B + curves,test_16_full_uneven.jpg,full,uneven,True,0.7895,17,0.7176,1.3609,0.1279,0.3361,True
+B + curves,test_17_full_clean.jpg,full,clean,True,0.34,13,0.5043,2.9943,0.1504,0.4106,True
+B + curves,test_18_half_players.jpg,half,players,True,0.5999,18,1.3512,1.4565,0.045,0.1308,True
+B + curves,test_19_full_worn.jpg,full,worn,True,0.2615,15,0.768,90.2338,6.1391,8.7666,False
+B + curves,test_20_full_uneven.jpg,full,uneven,True,0.8544,18,0.9366,0.7242,0.0308,0.073,True
+B + curves,test_21_half_clean.jpg,half,clean,True,0.7738,18,1.0524,1.1421,0.0616,0.2584,True
+B + curves,test_22_full_players.jpg,full,players,True,0.3324,17,1.0295,24.6262,2.0949,4.0877,False
+B + curves,test_23_full_worn.jpg,full,worn,True,0.3255,15,0.7255,3.3334,0.2298,0.533,True
+B + curves,test_24_half_uneven.jpg,half,uneven,True,0.9408,18,0.9617,1.0271,0.032,0.0756,True
+C + curves + refinement,test_09_half_clean.jpg,half,clean,True,0.8481,18,1.3646,0.3825,0.0128,0.0348,True
+C + curves + refinement,test_10_full_players.jpg,full,players,True,0.4367,18,1.7628,0.3317,0.0208,0.0322,True
+C + curves + refinement,test_11_full_worn.jpg,full,worn,True,0.8623,18,1.4716,0.2844,0.0159,0.0446,True
+C + curves + refinement,test_12_half_uneven.jpg,half,uneven,True,0.639,18,1.5683,0.265,0.0103,0.024,True
+C + curves + refinement,test_13_full_clean.jpg,full,clean,True,0.2128,18,1.5625,180.051,488.8257,32450.727,False
+C + curves + refinement,test_14_full_players.jpg,full,players,True,0.9237,18,1.4099,0.2712,0.0222,0.0523,True
+C + curves + refinement,test_15_half_worn.jpg,half,worn,True,0.7771,14,1.0832,0.4552,0.0203,0.0347,True
+C + curves + refinement,test_16_full_uneven.jpg,full,uneven,True,0.7937,17,1.1609,0.6062,0.0392,0.0862,True
+C + curves + refinement,test_17_full_clean.jpg,full,clean,True,0.3576,13,1.1623,0.5,0.0369,0.1079,True
+C + curves + refinement,test_18_half_players.jpg,half,players,True,0.6012,18,1.6962,0.3138,0.0132,0.0302,True
+C + curves + refinement,test_19_full_worn.jpg,full,worn,True,0.278,15,1.2741,89.4132,5.8742,8.0378,False
+C + curves + refinement,test_20_full_uneven.jpg,full,uneven,True,0.8542,18,1.3782,0.3222,0.0128,0.0306,True
+C + curves + refinement,test_21_half_clean.jpg,half,clean,True,0.7741,18,1.4944,0.505,0.0256,0.0781,True
+C + curves + refinement,test_22_full_players.jpg,full,players,True,0.3562,17,1.4239,24.2416,2.0839,4.0475,False
+C + curves + refinement,test_23_full_worn.jpg,full,worn,True,0.3236,15,1.125,0.9885,0.0584,0.1548,True
+C + curves + refinement,test_24_half_uneven.jpg,half,uneven,True,0.9411,18,1.3518,0.4168,0.0235,0.0547,True

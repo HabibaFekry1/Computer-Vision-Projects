@@ -1,0 +1,177 @@
+experiment,value,image,view,condition,found,confidence,lines,seconds,error_px,error_m,worst_m,success
+E1 white threshold,5,tune_01_full_clean.jpg,full,clean,True,0.4215,14,1.5628,0.7015,0.0436,0.1215,True
+E1 white threshold,5,tune_02_full_players.jpg,full,players,True,0.3916,18,2.3466,0.4103,0.0163,0.0543,True
+E1 white threshold,5,tune_03_half_worn.jpg,half,worn,True,0.4941,13,1.5086,0.7516,0.0481,0.1325,True
+E1 white threshold,5,tune_04_full_uneven.jpg,full,uneven,True,0.5265,18,2.1447,0.3214,0.0243,0.0634,True
+E1 white threshold,5,tune_05_full_clean.jpg,full,clean,True,0.2242,12,1.3822,151.0663,44.2748,83.1489,False
+E1 white threshold,5,tune_06_half_players.jpg,half,players,True,0.3785,15,1.8131,0.4269,0.0177,0.0746,True
+E1 white threshold,5,tune_07_full_worn.jpg,full,worn,True,0.3332,11,1.317,129.4374,40.303,75.2132,False
+E1 white threshold,5,tune_08_full_uneven.jpg,full,uneven,True,0.6436,13,1.1512,0.4058,0.0175,0.0595,True
+E1 white threshold,8,tune_01_full_clean.jpg,full,clean,True,0.8924,17,1.3562,0.5483,0.041,0.1083,True
+E1 white threshold,8,tune_02_full_players.jpg,full,players,True,0.6749,18,1.5219,0.251,0.0124,0.0458,True
+E1 white threshold,8,tune_03_half_worn.jpg,half,worn,True,0.6737,12,1.0591,0.4769,0.0486,0.1544,True
+E1 white threshold,8,tune_04_full_uneven.jpg,full,uneven,True,0.9255,18,1.2928,0.3241,0.0197,0.0461,True
+E1 white threshold,8,tune_05_full_clean.jpg,full,clean,True,0.6023,18,1.5536,0.6112,0.0436,0.0943,True
+E1 white threshold,8,tune_06_half_players.jpg,half,players,True,0.6831,17,1.4351,0.3565,0.0115,0.0339,True
+E1 white threshold,8,tune_07_full_worn.jpg,full,worn,True,0.3854,12,1.5589,1.9931,0.1861,0.4581,True
+E1 white threshold,8,tune_08_full_uneven.jpg,full,uneven,True,0.8947,16,1.6424,0.4882,0.0181,0.0525,True
+E1 white threshold,14,tune_01_full_clean.jpg,full,clean,True,0.9351,17,1.1784,0.4643,0.0258,0.0712,True
+E1 white threshold,14,tune_02_full_players.jpg,full,players,True,0.9217,18,1.4194,0.2549,0.0096,0.0159,True
+E1 white threshold,14,tune_03_half_worn.jpg,half,worn,True,0.7133,14,1.2857,0.5184,0.0284,0.1099,True
+E1 white threshold,14,tune_04_full_uneven.jpg,full,uneven,True,0.9077,18,1.3232,0.3204,0.0124,0.0241,True
+E1 white threshold,14,tune_05_full_clean.jpg,full,clean,True,0.8151,18,1.4752,0.5907,0.0392,0.0837,True
+E1 white threshold,14,tune_06_half_players.jpg,half,players,True,0.8712,17,1.4419,0.3894,0.0182,0.0721,True
+E1 white threshold,14,tune_07_full_worn.jpg,full,worn,True,0.3988,11,1.3913,6.9421,0.8326,1.9876,False
+E1 white threshold,14,tune_08_full_uneven.jpg,full,uneven,True,0.9086,16,1.1231,0.4125,0.0219,0.0564,True
+E1 white threshold,22,tune_01_full_clean.jpg,full,clean,True,0.7914,16,1.1632,0.6505,0.0395,0.0929,True
+E1 white threshold,22,tune_02_full_players.jpg,full,players,True,0.863,18,1.3024,0.2431,0.0092,0.0242,True
+E1 white threshold,22,tune_03_half_worn.jpg,half,worn,True,0.5728,13,1.1224,2.3252,0.2175,0.6027,True
+E1 white threshold,22,tune_04_full_uneven.jpg,full,uneven,True,0.8386,18,1.333,0.3014,0.0104,0.0303,True
+E1 white threshold,22,tune_05_full_clean.jpg,full,clean,True,0.7696,18,2.1337,0.6195,0.0443,0.1028,True
+E1 white threshold,22,tune_06_half_players.jpg,half,players,True,0.8773,17,1.8864,0.3567,0.0149,0.0432,True
+E1 white threshold,22,tune_07_full_worn.jpg,full,worn,True,0.1021,5,0.1598,162.8535,63.291,2686.4932,False
+E1 white threshold,22,tune_08_full_uneven.jpg,full,uneven,True,0.8653,16,1.4923,0.375,0.0181,0.0436,True
+E1 white threshold,35,tune_01_full_clean.jpg,full,clean,True,0.2213,14,1.1774,287.0185,37.0065,80.8724,False
+E1 white threshold,35,tune_02_full_players.jpg,full,players,True,0.7746,18,1.59,0.7835,0.0453,0.1059,True
+E1 white threshold,35,tune_03_half_worn.jpg,half,worn,True,0.4132,11,1.4319,3.8556,0.3681,0.9174,False
+E1 white threshold,35,tune_04_full_uneven.jpg,full,uneven,True,0.6317,16,1.1041,1.5312,0.1099,0.4633,True
+E1 white threshold,35,tune_05_full_clean.jpg,full,clean,True,0.2924,12,0.8661,200.5988,26.366,71.8458,False
+E1 white threshold,35,tune_06_half_players.jpg,half,players,True,0.8229,16,1.1993,0.3787,0.0145,0.0285,True
+E1 white threshold,35,tune_07_full_worn.jpg,full,worn,False,0.0,4,0.0231,,,,False
+E1 white threshold,35,tune_08_full_uneven.jpg,full,uneven,True,0.2393,9,0.8517,171.7655,26.5346,64.4891,False
+E2 top-hat size,5,tune_01_full_clean.jpg,full,clean,True,0.9019,18,1.3316,0.3616,0.0195,0.0554,True
+E2 top-hat size,5,tune_02_full_players.jpg,full,players,True,0.9254,18,1.3314,0.3393,0.0114,0.0225,True
+E2 top-hat size,5,tune_03_half_worn.jpg,half,worn,True,0.6703,14,1.1368,1.219,0.1074,0.2628,True
+E2 top-hat size,5,tune_04_full_uneven.jpg,full,uneven,True,0.9095,18,1.8608,0.1823,0.0079,0.0166,True
+E2 top-hat size,5,tune_05_full_clean.jpg,full,clean,True,0.8114,17,1.4671,0.5953,0.0419,0.093,True
+E2 top-hat size,5,tune_06_half_players.jpg,half,players,True,0.8987,17,1.338,0.3608,0.0118,0.0273,True
+E2 top-hat size,5,tune_07_full_worn.jpg,full,worn,True,0.4717,11,0.9846,5.705,0.5479,1.1387,False
+E2 top-hat size,5,tune_08_full_uneven.jpg,full,uneven,True,0.9109,16,1.1286,0.3487,0.0165,0.0418,True
+E2 top-hat size,9,tune_01_full_clean.jpg,full,clean,True,0.9659,18,1.8685,0.5369,0.0387,0.1168,True
+E2 top-hat size,9,tune_02_full_players.jpg,full,players,True,0.9499,18,2.0839,0.2158,0.0133,0.0423,True
+E2 top-hat size,9,tune_03_half_worn.jpg,half,worn,True,0.805,13,1.1551,0.4932,0.0322,0.0807,True
+E2 top-hat size,9,tune_04_full_uneven.jpg,full,uneven,True,0.9477,18,1.392,0.2236,0.0107,0.0223,True
+E2 top-hat size,9,tune_05_full_clean.jpg,full,clean,True,0.8106,18,1.3182,0.6871,0.0432,0.0969,True
+E2 top-hat size,9,tune_06_half_players.jpg,half,players,True,0.894,17,1.2784,0.3862,0.0158,0.0525,True
+E2 top-hat size,9,tune_07_full_worn.jpg,full,worn,True,0.4108,12,1.6327,4.1475,0.4715,1.0534,False
+E2 top-hat size,9,tune_08_full_uneven.jpg,full,uneven,True,0.9078,16,1.192,0.475,0.0185,0.0559,True
+E2 top-hat size,13,tune_01_full_clean.jpg,full,clean,True,0.8924,17,2.0546,0.5483,0.041,0.1083,True
+E2 top-hat size,13,tune_02_full_players.jpg,full,players,True,0.6749,18,1.5046,0.251,0.0124,0.0458,True
+E2 top-hat size,13,tune_03_half_worn.jpg,half,worn,True,0.6737,12,1.0801,0.4769,0.0486,0.1544,True
+E2 top-hat size,13,tune_04_full_uneven.jpg,full,uneven,True,0.9255,18,1.948,0.3241,0.0197,0.0461,True
+E2 top-hat size,13,tune_05_full_clean.jpg,full,clean,True,0.6023,18,1.6591,0.6112,0.0436,0.0943,True
+E2 top-hat size,13,tune_06_half_players.jpg,half,players,True,0.6831,17,1.8556,0.3565,0.0115,0.0339,True
+E2 top-hat size,13,tune_07_full_worn.jpg,full,worn,True,0.3854,12,1.1693,1.9931,0.1861,0.4581,True
+E2 top-hat size,13,tune_08_full_uneven.jpg,full,uneven,True,0.8947,16,1.156,0.4882,0.0181,0.0525,True
+E2 top-hat size,21,tune_01_full_clean.jpg,full,clean,True,0.4939,16,1.3603,0.6382,0.0379,0.1118,True
+E2 top-hat size,21,tune_02_full_players.jpg,full,players,True,0.4699,17,1.5941,0.248,0.0139,0.043,True
+E2 top-hat size,21,tune_03_half_worn.jpg,half,worn,True,0.5196,11,1.5511,0.8539,0.0436,0.2099,True
+E2 top-hat size,21,tune_04_full_uneven.jpg,full,uneven,True,0.6777,18,2.0369,0.3372,0.0219,0.0506,True
+E2 top-hat size,21,tune_05_full_clean.jpg,full,clean,True,0.2224,18,1.7964,215.5871,1932.8853,13611.1191,False
+E2 top-hat size,21,tune_06_half_players.jpg,half,players,True,0.1836,15,1.7918,139.2166,20.3065,38.5519,False
+E2 top-hat size,21,tune_07_full_worn.jpg,full,worn,True,0.3399,11,0.9735,1.6548,0.1338,0.2871,True
+E2 top-hat size,21,tune_08_full_uneven.jpg,full,uneven,True,0.6918,14,1.1101,0.5244,0.0257,0.0743,True
+E2 top-hat size,35,tune_01_full_clean.jpg,full,clean,True,0.1987,15,1.5026,156.4626,52.919,109.5259,False
+E2 top-hat size,35,tune_02_full_players.jpg,full,players,True,0.1835,13,1.4533,155.1144,34.336,66.4468,False
+E2 top-hat size,35,tune_03_half_worn.jpg,half,worn,True,0.3977,12,1.3901,1.374,0.0547,0.2095,True
+E2 top-hat size,35,tune_04_full_uneven.jpg,full,uneven,True,0.4571,18,2.135,0.351,0.0245,0.0705,True
+E2 top-hat size,35,tune_05_full_clean.jpg,full,clean,True,0.2422,12,1.2887,180.1897,29.0806,50.1943,False
+E2 top-hat size,35,tune_06_half_players.jpg,half,players,True,0.2178,13,1.5343,7.0485,0.2145,0.5699,True
+E2 top-hat size,35,tune_07_full_worn.jpg,full,worn,True,0.2604,11,1.2399,160.323,29.124,50.3527,False
+E2 top-hat size,35,tune_08_full_uneven.jpg,full,uneven,True,0.5264,14,1.2194,0.6831,0.0318,0.1211,True
+E3 Hough votes,20,tune_01_full_clean.jpg,full,clean,True,0.8926,18,1.4661,0.4913,0.0373,0.1033,True
+E3 Hough votes,20,tune_02_full_players.jpg,full,players,True,0.6749,18,1.4555,0.2849,0.0134,0.0527,True
+E3 Hough votes,20,tune_03_half_worn.jpg,half,worn,True,0.6741,13,0.9126,0.5318,0.052,0.1562,True
+E3 Hough votes,20,tune_04_full_uneven.jpg,full,uneven,True,0.9256,18,1.2794,0.3729,0.019,0.0386,True
+E3 Hough votes,20,tune_05_full_clean.jpg,full,clean,True,0.6024,18,1.5272,0.6409,0.0458,0.1012,True
+E3 Hough votes,20,tune_06_half_players.jpg,half,players,True,0.6832,18,1.5424,0.3325,0.0145,0.0507,True
+E3 Hough votes,20,tune_07_full_worn.jpg,full,worn,True,0.3854,13,1.0149,1.996,0.1865,0.4589,True
+E3 Hough votes,20,tune_08_full_uneven.jpg,full,uneven,True,0.8947,18,1.3267,0.463,0.0166,0.051,True
+E3 Hough votes,35,tune_01_full_clean.jpg,full,clean,True,0.8926,18,1.3396,0.4999,0.0384,0.1047,True
+E3 Hough votes,35,tune_02_full_players.jpg,full,players,True,0.675,18,1.4387,0.2563,0.0126,0.0476,True
+E3 Hough votes,35,tune_03_half_worn.jpg,half,worn,True,0.6734,14,1.0679,0.5048,0.0428,0.1317,True
+E3 Hough votes,35,tune_04_full_uneven.jpg,full,uneven,True,0.9256,18,1.5265,0.3,0.0193,0.0511,True
+E3 Hough votes,35,tune_05_full_clean.jpg,full,clean,True,0.6024,18,1.5844,0.6221,0.0438,0.0921,True
+E3 Hough votes,35,tune_06_half_players.jpg,half,players,True,0.6833,18,1.6679,0.3577,0.0125,0.0338,True
+E3 Hough votes,35,tune_07_full_worn.jpg,full,worn,True,0.3855,12,1.0717,1.9853,0.185,0.456,True
+E3 Hough votes,35,tune_08_full_uneven.jpg,full,uneven,True,0.8946,17,1.2276,0.4784,0.0174,0.053,True
+E3 Hough votes,50,tune_01_full_clean.jpg,full,clean,True,0.8924,17,1.367,0.5483,0.041,0.1083,True
+E3 Hough votes,50,tune_02_full_players.jpg,full,players,True,0.6749,18,1.4803,0.251,0.0124,0.0458,True
+E3 Hough votes,50,tune_03_half_worn.jpg,half,worn,True,0.6737,12,0.972,0.4769,0.0486,0.1544,True
+E3 Hough votes,50,tune_04_full_uneven.jpg,full,uneven,True,0.9255,18,1.2631,0.3241,0.0197,0.0461,True
+E3 Hough votes,50,tune_05_full_clean.jpg,full,clean,True,0.6023,18,1.4203,0.6112,0.0436,0.0943,True
+E3 Hough votes,50,tune_06_half_players.jpg,half,players,True,0.6831,17,1.3091,0.3565,0.0115,0.0339,True
+E3 Hough votes,50,tune_07_full_worn.jpg,full,worn,True,0.3854,12,1.0107,1.9931,0.1861,0.4581,True
+E3 Hough votes,50,tune_08_full_uneven.jpg,full,uneven,True,0.8947,16,1.0587,0.4882,0.0181,0.0525,True
+E3 Hough votes,80,tune_01_full_clean.jpg,full,clean,True,0.8924,16,1.0924,0.5042,0.0385,0.1078,True
+E3 Hough votes,80,tune_02_full_players.jpg,full,players,True,0.6749,18,1.3863,0.2323,0.0122,0.0484,True
+E3 Hough votes,80,tune_03_half_worn.jpg,half,worn,True,0.6736,11,0.9131,0.5182,0.051,0.1549,True
+E3 Hough votes,80,tune_04_full_uneven.jpg,full,uneven,True,0.9256,18,1.303,0.3178,0.0185,0.0397,True
+E3 Hough votes,80,tune_05_full_clean.jpg,full,clean,True,0.6025,15,1.0724,0.676,0.0479,0.1056,True
+E3 Hough votes,80,tune_06_half_players.jpg,half,players,True,0.6831,16,1.2075,0.3368,0.0118,0.0362,True
+E3 Hough votes,80,tune_07_full_worn.jpg,full,worn,True,0.3854,11,1.0481,1.9974,0.1867,0.4593,True
+E3 Hough votes,80,tune_08_full_uneven.jpg,full,uneven,True,0.8946,12,0.8179,0.498,0.0184,0.0526,True
+E3 Hough votes,120,tune_01_full_clean.jpg,full,clean,True,0.8926,12,0.8208,0.5176,0.0389,0.1072,True
+E3 Hough votes,120,tune_02_full_players.jpg,full,players,True,0.6749,17,1.2697,0.2929,0.0133,0.0459,True
+E3 Hough votes,120,tune_03_half_worn.jpg,half,worn,True,0.6735,11,0.9064,0.4884,0.0463,0.14,True
+E3 Hough votes,120,tune_04_full_uneven.jpg,full,uneven,True,0.9255,17,1.1187,0.3,0.0202,0.0518,True
+E3 Hough votes,120,tune_05_full_clean.jpg,full,clean,True,0.6023,14,1.0339,0.5983,0.0438,0.0958,True
+E3 Hough votes,120,tune_06_half_players.jpg,half,players,True,0.6831,13,0.9215,0.369,0.0136,0.0448,True
+E3 Hough votes,120,tune_07_full_worn.jpg,full,worn,True,0.3852,11,1.0799,2.0,0.1871,0.46,True
+E3 Hough votes,120,tune_08_full_uneven.jpg,full,uneven,True,0.8947,12,0.8051,0.4771,0.0169,0.0505,True
+E4 minimum line length,20,tune_01_full_clean.jpg,full,clean,True,0.8926,17,1.2721,0.5309,0.0401,0.1085,True
+E4 minimum line length,20,tune_02_full_players.jpg,full,players,True,0.675,18,1.5316,0.264,0.0131,0.0473,True
+E4 minimum line length,20,tune_03_half_worn.jpg,half,worn,True,0.6737,13,1.0235,0.5181,0.0512,0.1552,True
+E4 minimum line length,20,tune_04_full_uneven.jpg,full,uneven,True,0.9255,18,1.2204,0.3543,0.0207,0.0476,True
+E4 minimum line length,20,tune_05_full_clean.jpg,full,clean,True,0.6023,18,1.6305,0.6448,0.0476,0.1044,True
+E4 minimum line length,20,tune_06_half_players.jpg,half,players,True,0.6834,16,1.2417,0.3655,0.0131,0.0415,True
+E4 minimum line length,20,tune_07_full_worn.jpg,full,worn,True,0.3853,12,1.0201,1.9812,0.1844,0.4549,True
+E4 minimum line length,20,tune_08_full_uneven.jpg,full,uneven,True,0.8947,15,1.0824,0.4447,0.0169,0.0506,True
+E4 minimum line length,45,tune_01_full_clean.jpg,full,clean,True,0.8924,17,1.295,0.5483,0.041,0.1083,True
+E4 minimum line length,45,tune_02_full_players.jpg,full,players,True,0.6749,18,1.5736,0.251,0.0124,0.0458,True
+E4 minimum line length,45,tune_03_half_worn.jpg,half,worn,True,0.6737,12,1.0022,0.4769,0.0486,0.1544,True
+E4 minimum line length,45,tune_04_full_uneven.jpg,full,uneven,True,0.9255,18,1.698,0.3241,0.0197,0.0461,True
+E4 minimum line length,45,tune_05_full_clean.jpg,full,clean,True,0.6023,18,1.5011,0.6112,0.0436,0.0943,True
+E4 minimum line length,45,tune_06_half_players.jpg,half,players,True,0.6831,17,1.326,0.3565,0.0115,0.0339,True
+E4 minimum line length,45,tune_07_full_worn.jpg,full,worn,True,0.3854,12,1.0807,1.9931,0.1861,0.4581,True
+E4 minimum line length,45,tune_08_full_uneven.jpg,full,uneven,True,0.8947,16,1.0688,0.4882,0.0181,0.0525,True
+E4 minimum line length,80,tune_01_full_clean.jpg,full,clean,True,0.8925,15,1.1281,0.5336,0.0403,0.1104,True
+E4 minimum line length,80,tune_02_full_players.jpg,full,players,True,0.6751,18,2.1587,0.2801,0.0148,0.055,True
+E4 minimum line length,80,tune_03_half_worn.jpg,half,worn,True,0.6735,13,0.9364,0.5427,0.0518,0.1587,True
+E4 minimum line length,80,tune_04_full_uneven.jpg,full,uneven,True,0.9256,18,1.2751,0.2995,0.0184,0.0433,True
+E4 minimum line length,80,tune_05_full_clean.jpg,full,clean,True,0.6023,17,1.3853,0.6444,0.0468,0.1026,True
+E4 minimum line length,80,tune_06_half_players.jpg,half,players,True,0.6831,14,1.0401,0.3304,0.0124,0.0339,True
+E4 minimum line length,80,tune_07_full_worn.jpg,full,worn,True,0.3853,11,1.7254,1.9772,0.1838,0.4537,True
+E4 minimum line length,80,tune_08_full_uneven.jpg,full,uneven,True,0.8946,14,1.7251,0.4717,0.0179,0.0533,True
+E4 minimum line length,130,tune_01_full_clean.jpg,full,clean,True,0.8925,12,0.8045,0.5145,0.0389,0.1027,True
+E4 minimum line length,130,tune_02_full_players.jpg,full,players,True,0.6748,16,1.1486,0.3104,0.0139,0.0513,True
+E4 minimum line length,130,tune_03_half_worn.jpg,half,worn,True,0.6736,9,1.4932,0.5176,0.0513,0.1547,True
+E4 minimum line length,130,tune_04_full_uneven.jpg,full,uneven,True,0.9255,12,1.3006,0.2795,0.0192,0.0457,True
+E4 minimum line length,130,tune_05_full_clean.jpg,full,clean,True,0.6025,14,1.0506,0.6275,0.0446,0.0948,True
+E4 minimum line length,130,tune_06_half_players.jpg,half,players,True,0.6831,11,0.9216,0.2983,0.0134,0.0486,True
+E4 minimum line length,130,tune_07_full_worn.jpg,full,worn,True,0.3854,7,1.0407,1.9938,0.1861,0.4582,True
+E4 minimum line length,130,tune_08_full_uneven.jpg,full,uneven,True,0.8944,12,1.0624,0.4563,0.0169,0.0517,True
+E5 matching,"A straight lines, no refinement",tune_01_full_clean.jpg,full,clean,True,0.6596,17,1.2875,1.5598,0.0691,0.1963,True
+E5 matching,"A straight lines, no refinement",tune_02_full_players.jpg,full,players,True,0.4935,18,1.4676,0.9617,0.042,0.0769,True
+E5 matching,"A straight lines, no refinement",tune_03_half_worn.jpg,half,worn,True,0.4493,12,0.3757,1.9419,0.0772,0.1514,True
+E5 matching,"A straight lines, no refinement",tune_04_full_uneven.jpg,full,uneven,True,0.6693,18,0.7762,1.9576,0.0636,0.1159,True
+E5 matching,"A straight lines, no refinement",tune_05_full_clean.jpg,full,clean,True,0.3804,18,1.0827,4.4343,0.2078,0.4844,True
+E5 matching,"A straight lines, no refinement",tune_06_half_players.jpg,half,players,True,0.48,17,0.7596,1.0601,0.0348,0.0861,True
+E5 matching,"A straight lines, no refinement",tune_07_full_worn.jpg,full,worn,True,0.287,12,0.3603,53.0932,5.2725,8.9991,False
+E5 matching,"A straight lines, no refinement",tune_08_full_uneven.jpg,full,uneven,True,0.6139,16,0.6028,3.2171,0.1358,0.3708,True
+E5 matching,B + curves,tune_01_full_clean.jpg,full,clean,True,0.8886,17,0.9063,1.5598,0.0691,0.1963,True
+E5 matching,B + curves,tune_02_full_players.jpg,full,players,True,0.6694,18,1.0098,0.9617,0.042,0.0769,True
+E5 matching,B + curves,tune_03_half_worn.jpg,half,worn,True,0.6657,12,0.4142,1.9419,0.0772,0.1514,True
+E5 matching,B + curves,tune_04_full_uneven.jpg,full,uneven,True,0.9192,18,0.9468,1.9576,0.0636,0.1159,True
+E5 matching,B + curves,tune_05_full_clean.jpg,full,clean,True,0.5637,18,1.0586,2.5043,0.2015,0.554,True
+E5 matching,B + curves,tune_06_half_players.jpg,half,players,True,0.6813,17,0.8927,1.0601,0.0348,0.0861,True
+E5 matching,B + curves,tune_07_full_worn.jpg,full,worn,True,0.3333,12,0.3955,8.7484,0.7994,1.6313,False
+E5 matching,B + curves,tune_08_full_uneven.jpg,full,uneven,True,0.8369,16,0.7117,3.2171,0.1358,0.3708,True
+E5 matching,C + curves + refinement,tune_01_full_clean.jpg,full,clean,True,0.8924,17,1.29,0.5483,0.041,0.1083,True
+E5 matching,C + curves + refinement,tune_02_full_players.jpg,full,players,True,0.6749,18,1.4834,0.251,0.0124,0.0458,True
+E5 matching,C + curves + refinement,tune_03_half_worn.jpg,half,worn,True,0.6737,12,0.9127,0.4769,0.0486,0.1544,True
+E5 matching,C + curves + refinement,tune_04_full_uneven.jpg,full,uneven,True,0.9255,18,1.255,0.3241,0.0197,0.0461,True
+E5 matching,C + curves + refinement,tune_05_full_clean.jpg,full,clean,True,0.6023,18,1.4265,0.6112,0.0436,0.0943,True
+E5 matching,C + curves + refinement,tune_06_half_players.jpg,half,players,True,0.6831,17,1.3185,0.3565,0.0115,0.0339,True
+E5 matching,C + curves + refinement,tune_07_full_worn.jpg,full,worn,True,0.3854,12,1.0199,1.9931,0.1861,0.4581,True
+E5 matching,C + curves + refinement,tune_08_full_uneven.jpg,full,uneven,True,0.8947,16,1.0759,0.4882,0.0181,0.0525,True

@@ -1,0 +1,5 @@
+condition,photos,success_rate,median_error_px,median_error_m,mean_error_m_when_solved,seconds
+clean,4,0.75,0.5025,0.0312,0.0251,1.4295
+players,4,0.75,0.3227,0.0215,0.0187,1.56
+worn,4,0.75,0.7219,0.0394,0.0315,1.1996
+uneven,4,1.0,0.3695,0.0181,0.0214,1.365

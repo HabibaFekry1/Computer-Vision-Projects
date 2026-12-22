@@ -1,0 +1,23 @@
+experiment,value,photos,success_rate,median_error_px,median_error_m,mean_error_m_when_solved,seconds
+E1 white threshold,5,8,0.75,0.5642,0.034,0.0279,1.5357
+E1 white threshold,8,8,1.0,0.4826,0.0304,0.0476,1.4785
+E1 white threshold,14,8,0.875,0.4384,0.0239,0.0222,1.3572
+E1 white threshold,22,8,0.875,0.4972,0.0288,0.0505,1.3177
+E1 white threshold,35,8,0.375,3.8556,0.3681,0.0565,1.1407
+E2 top-hat size,5,8,0.875,0.3612,0.018,0.0309,1.3315
+E2 top-hat size,9,8,0.875,0.4841,0.0254,0.0246,1.3551
+E2 top-hat size,13,8,1.0,0.4826,0.0304,0.0476,1.5818
+E2 top-hat size,21,8,0.75,0.746,0.0408,0.0462,1.5726
+E2 top-hat size,35,8,0.5,81.0814,14.6476,0.0814,1.4217
+E3 Hough votes,20,8,1.0,0.4772,0.0282,0.0481,1.3911
+E3 Hough votes,35,8,1.0,0.4891,0.0289,0.0465,1.3892
+E3 Hough votes,50,8,1.0,0.4826,0.0304,0.0476,1.2861
+E3 Hough votes,80,8,1.0,0.5011,0.0285,0.0481,1.0824
+E3 Hough votes,120,8,1.0,0.4828,0.0295,0.0475,0.9777
+E4 minimum line length,20,8,1.0,0.4814,0.0304,0.0484,1.231
+E4 minimum line length,45,8,1.0,0.4826,0.0304,0.0476,1.3105
+E4 minimum line length,80,8,1.0,0.5027,0.0294,0.0483,1.3302
+E4 minimum line length,130,8,1.0,0.4854,0.029,0.048,1.0565
+E5 matching,"A straight lines, no refinement",8,0.875,1.9498,0.0731,0.09,0.7679
+E5 matching,B + curves,8,0.875,1.9498,0.0731,0.0891,0.8995
+E5 matching,C + curves + refinement,8,1.0,0.4826,0.0304,0.0476,1.2725
