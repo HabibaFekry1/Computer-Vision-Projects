@@ -1,0 +1,10 @@
+# Tested with Python 3.13
+tensorflow==2.22.1
+opencv-python==5.0.0.93
+numpy==2.5.3
+pandas==3.0.5
+matplotlib==3.11.2
+scikit-learn==1.9.1
+scikit-image==0.26.0
+streamlit==1.69.0
+pytest

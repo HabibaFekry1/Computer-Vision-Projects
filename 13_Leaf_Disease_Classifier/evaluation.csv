@@ -1,0 +1,4 @@
+model,accuracy,macro_f1,test_images
+8 border pixels + kNN (bias check),0.5344,0.5234,320
+Color/texture + kNN,0.8281,0.8258,320
+MobileNet transfer learning,0.9344,0.9347,320

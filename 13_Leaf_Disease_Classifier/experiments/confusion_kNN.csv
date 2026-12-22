@@ -1,0 +1,9 @@
+,Bacterial_spot,Early_blight,Late_blight,Leaf_Mold,Septoria_leaf_spot,Spider_mites Two-spotted_spider_mite,Tomato_Yellow_Leaf_Curl_Virus,healthy
+Bacterial_spot,40,0,0,0,0,0,0,0
+Early_blight,1,29,0,1,1,1,7,0
+Late_blight,0,5,27,5,0,0,3,0
+Leaf_Mold,0,0,0,40,0,0,0,0
+Septoria_leaf_spot,0,0,0,0,36,2,2,0
+Spider_mites Two-spotted_spider_mite,2,0,0,1,0,31,6,0
+Tomato_Yellow_Leaf_Curl_Virus,1,1,4,6,0,6,22,0
+healthy,0,0,0,0,0,0,0,40
