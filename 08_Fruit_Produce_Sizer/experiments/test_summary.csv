@@ -1,0 +1,5 @@
+value,items,found,MAE_length_mm,MAE_width_mm,length_error_percent,width_error_percent,width_bias_mm,worst_mm
+"A flat plane, no undistortion",64,1.0,3.298,2.791,4.674,4.94,2.416,18.29
+B flat plane,64,1.0,5.973,4.796,7.994,8.38,4.739,21.363
+C height formula,64,1.0,1.775,1.192,2.558,2.581,0.991,13.327
+D 3D ellipsoid fit,64,1.0,0.57,0.555,0.962,1.335,-0.481,3.448

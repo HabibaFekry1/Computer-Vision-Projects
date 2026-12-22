@@ -1,0 +1,673 @@
+experiment,value,image,condition,kind,stage,length_mm,width_mm,found,extra,measured_length,measured_width,measured_stage
+E1 segmentation,gray_otsu,tune_01_overhead.jpg,overhead,date,,35.21,19.29,True,0,35.31,21.346,
+E1 segmentation,gray_otsu,tune_01_overhead.jpg,overhead,cucumber,,118.11,31.57,True,0,117.915,32.053,
+E1 segmentation,gray_otsu,tune_01_overhead.jpg,overhead,date,,41.75,21.4,True,0,41.58,22.311,
+E1 segmentation,gray_otsu,tune_01_overhead.jpg,overhead,tomato,turning,75.24,74.2,True,0,1164.109,-0.434,turning
+E1 segmentation,gray_otsu,tune_02_tilted.jpg,tilted,tomato,turning,64.04,59.56,True,0,62.845,45.84,turning
+E1 segmentation,gray_otsu,tune_02_tilted.jpg,tilted,lemon,,79.65,60.45,False,0,,,
+E1 segmentation,gray_otsu,tune_02_tilted.jpg,tilted,cucumber,,140.61,36.68,True,0,140.534,36.921,
+E1 segmentation,gray_otsu,tune_02_tilted.jpg,tilted,tomato,turning,62.98,58.86,True,0,58.824,48.291,turning
+E1 segmentation,gray_otsu,tune_03_uneven.jpg,uneven,lemon,,87.91,65.8,False,-3,,,
+E1 segmentation,gray_otsu,tune_03_uneven.jpg,uneven,lemon,,70.27,47.94,True,-3,61.381,31.859,
+E1 segmentation,gray_otsu,tune_03_uneven.jpg,uneven,orange,,77.71,74.85,False,-3,,,
+E1 segmentation,gray_otsu,tune_03_uneven.jpg,uneven,cucumber,,117.6,34.93,False,-3,,,
+E1 segmentation,gray_otsu,tune_04_colored_table.jpg,colored_table,tomato,green,75.65,75.34,True,-2,55.36,54.248,green
+E1 segmentation,gray_otsu,tune_04_colored_table.jpg,colored_table,cucumber,,135.39,37.59,False,-2,,,
+E1 segmentation,gray_otsu,tune_04_colored_table.jpg,colored_table,lemon,,77.7,55.47,True,-2,74.407,43.319,
+E1 segmentation,gray_otsu,tune_04_colored_table.jpg,colored_table,date,,44.81,24.5,False,-2,,,
+E1 segmentation,gray_otsu,tune_05_overhead.jpg,overhead,lemon,,78.58,59.82,False,0,,,
+E1 segmentation,gray_otsu,tune_05_overhead.jpg,overhead,cucumber,,141.86,34.8,True,0,139.722,35.977,
+E1 segmentation,gray_otsu,tune_05_overhead.jpg,overhead,date,,33.29,17.43,True,0,33.818,17.879,
+E1 segmentation,gray_otsu,tune_05_overhead.jpg,overhead,cucumber,,146.37,37.46,True,0,147.11,37.796,
+E1 segmentation,gray_otsu,tune_06_tilted.jpg,tilted,date,,41.45,24.01,True,0,41.856,24.146,
+E1 segmentation,gray_otsu,tune_06_tilted.jpg,tilted,date,,38.48,19.33,True,0,37.47,22.127,
+E1 segmentation,gray_otsu,tune_06_tilted.jpg,tilted,tomato,green,74.84,71.11,False,0,,,
+E1 segmentation,gray_otsu,tune_06_tilted.jpg,tilted,date,,39.2,21.27,True,0,39.224,22.658,
+E1 segmentation,gray_otsu,tune_07_uneven.jpg,uneven,tomato,turning,62.21,57.69,True,-2,67.688,57.302,turning
+E1 segmentation,gray_otsu,tune_07_uneven.jpg,uneven,tomato,turning,66.67,64.77,True,-2,71.594,64.659,turning
+E1 segmentation,gray_otsu,tune_07_uneven.jpg,uneven,tomato,turning,71.71,66.2,False,-2,,,
+E1 segmentation,gray_otsu,tune_07_uneven.jpg,uneven,lemon,,75.18,57.05,False,-2,,,
+E1 segmentation,gray_otsu,tune_08_colored_table.jpg,colored_table,date,,35.71,18.1,True,0,36.831,18.359,
+E1 segmentation,gray_otsu,tune_08_colored_table.jpg,colored_table,date,,43.76,23.62,True,0,44.254,23.879,
+E1 segmentation,gray_otsu,tune_08_colored_table.jpg,colored_table,date,,34.77,18.23,True,0,35.8,18.566,
+E1 segmentation,gray_otsu,tune_08_colored_table.jpg,colored_table,tomato,ripe,63.88,59.57,False,0,,,
+E1 segmentation,color_otsu,tune_01_overhead.jpg,overhead,date,,35.21,19.29,True,0,34.9,20.085,
+E1 segmentation,color_otsu,tune_01_overhead.jpg,overhead,cucumber,,118.11,31.57,True,0,117.881,31.694,
+E1 segmentation,color_otsu,tune_01_overhead.jpg,overhead,date,,41.75,21.4,True,0,41.638,21.893,
+E1 segmentation,color_otsu,tune_01_overhead.jpg,overhead,tomato,turning,75.24,74.2,True,0,75.158,74.252,turning
+E1 segmentation,color_otsu,tune_02_tilted.jpg,tilted,tomato,turning,64.04,59.56,True,0,63.041,58.407,turning
+E1 segmentation,color_otsu,tune_02_tilted.jpg,tilted,lemon,,79.65,60.45,True,0,80.711,59.855,
+E1 segmentation,color_otsu,tune_02_tilted.jpg,tilted,cucumber,,140.61,36.68,True,0,140.607,36.772,
+E1 segmentation,color_otsu,tune_02_tilted.jpg,tilted,tomato,turning,62.98,58.86,True,0,64.284,58.485,turning
+E1 segmentation,color_otsu,tune_03_uneven.jpg,uneven,lemon,,87.91,65.8,True,0,86.85,64.543,
+E1 segmentation,color_otsu,tune_03_uneven.jpg,uneven,lemon,,70.27,47.94,True,0,69.343,47.548,
+E1 segmentation,color_otsu,tune_03_uneven.jpg,uneven,orange,,77.71,74.85,True,0,77.33,74.337,
+E1 segmentation,color_otsu,tune_03_uneven.jpg,uneven,cucumber,,117.6,34.93,True,0,116.568,34.35,
+E1 segmentation,color_otsu,tune_04_colored_table.jpg,colored_table,tomato,green,75.65,75.34,True,0,74.004,73.712,green
+E1 segmentation,color_otsu,tune_04_colored_table.jpg,colored_table,cucumber,,135.39,37.59,True,0,133.998,36.589,
+E1 segmentation,color_otsu,tune_04_colored_table.jpg,colored_table,lemon,,77.7,55.47,True,0,76.302,54.52,
+E1 segmentation,color_otsu,tune_04_colored_table.jpg,colored_table,date,,44.81,24.5,True,0,43.361,23.412,
+E1 segmentation,color_otsu,tune_05_overhead.jpg,overhead,lemon,,78.58,59.82,True,0,79.06,59.929,
+E1 segmentation,color_otsu,tune_05_overhead.jpg,overhead,cucumber,,141.86,34.8,True,0,140.825,35.059,
+E1 segmentation,color_otsu,tune_05_overhead.jpg,overhead,date,,33.29,17.43,True,0,33.621,17.767,
+E1 segmentation,color_otsu,tune_05_overhead.jpg,overhead,cucumber,,146.37,37.46,True,0,146.963,37.683,
+E1 segmentation,color_otsu,tune_06_tilted.jpg,tilted,date,,41.45,24.01,True,0,41.845,24.144,
+E1 segmentation,color_otsu,tune_06_tilted.jpg,tilted,date,,38.48,19.33,True,0,37.703,21.056,
+E1 segmentation,color_otsu,tune_06_tilted.jpg,tilted,tomato,green,74.84,71.11,True,0,74.632,70.98,green
+E1 segmentation,color_otsu,tune_06_tilted.jpg,tilted,date,,39.2,21.27,True,0,39.152,22.449,
+E1 segmentation,color_otsu,tune_07_uneven.jpg,uneven,tomato,turning,62.21,57.69,True,0,61.677,56.923,turning
+E1 segmentation,color_otsu,tune_07_uneven.jpg,uneven,tomato,turning,66.67,64.77,True,0,66.104,64.177,turning
+E1 segmentation,color_otsu,tune_07_uneven.jpg,uneven,tomato,turning,71.71,66.2,True,0,71.41,66.038,turning
+E1 segmentation,color_otsu,tune_07_uneven.jpg,uneven,lemon,,75.18,57.05,True,0,74.656,56.587,
+E1 segmentation,color_otsu,tune_08_colored_table.jpg,colored_table,date,,35.71,18.1,True,0,35.088,17.421,
+E1 segmentation,color_otsu,tune_08_colored_table.jpg,colored_table,date,,43.76,23.62,True,0,43.05,22.925,
+E1 segmentation,color_otsu,tune_08_colored_table.jpg,colored_table,date,,34.77,18.23,True,0,34.261,17.584,
+E1 segmentation,color_otsu,tune_08_colored_table.jpg,colored_table,tomato,ripe,63.88,59.57,True,0,63.992,59.59,ripe
+E1 segmentation,grabcut,tune_01_overhead.jpg,overhead,date,,35.21,19.29,True,0,36.933,23.172,
+E1 segmentation,grabcut,tune_01_overhead.jpg,overhead,cucumber,,118.11,31.57,True,0,119.561,32.773,
+E1 segmentation,grabcut,tune_01_overhead.jpg,overhead,date,,41.75,21.4,True,0,42.519,23.465,
+E1 segmentation,grabcut,tune_01_overhead.jpg,overhead,tomato,turning,75.24,74.2,True,0,76.715,75.637,turning
+E1 segmentation,grabcut,tune_02_tilted.jpg,tilted,tomato,turning,64.04,59.56,True,0,64.435,58.094,turning
+E1 segmentation,grabcut,tune_02_tilted.jpg,tilted,lemon,,79.65,60.45,True,0,80.629,61.217,
+E1 segmentation,grabcut,tune_02_tilted.jpg,tilted,cucumber,,140.61,36.68,True,0,141.354,37.455,
+E1 segmentation,grabcut,tune_02_tilted.jpg,tilted,tomato,turning,62.98,58.86,True,0,64.028,59.653,turning
+E1 segmentation,grabcut,tune_03_uneven.jpg,uneven,lemon,,87.91,65.8,True,0,88.332,66.426,
+E1 segmentation,grabcut,tune_03_uneven.jpg,uneven,lemon,,70.27,47.94,True,0,71.338,49.138,
+E1 segmentation,grabcut,tune_03_uneven.jpg,uneven,orange,,77.71,74.85,True,0,78.344,75.427,
+E1 segmentation,grabcut,tune_03_uneven.jpg,uneven,cucumber,,117.6,34.93,True,0,118.214,35.507,
+E1 segmentation,grabcut,tune_04_colored_table.jpg,colored_table,tomato,green,75.65,75.34,True,0,75.253,75.023,green
+E1 segmentation,grabcut,tune_04_colored_table.jpg,colored_table,cucumber,,135.39,37.59,True,0,135.898,37.879,
+E1 segmentation,grabcut,tune_04_colored_table.jpg,colored_table,lemon,,77.7,55.47,True,0,77.434,55.609,
+E1 segmentation,grabcut,tune_04_colored_table.jpg,colored_table,date,,44.81,24.5,True,0,45.058,24.934,
+E1 segmentation,grabcut,tune_05_overhead.jpg,overhead,lemon,,78.58,59.82,True,0,80.217,61.162,
+E1 segmentation,grabcut,tune_05_overhead.jpg,overhead,cucumber,,141.86,34.8,True,0,142.276,35.482,
+E1 segmentation,grabcut,tune_05_overhead.jpg,overhead,date,,33.29,17.43,True,0,34.392,18.365,
+E1 segmentation,grabcut,tune_05_overhead.jpg,overhead,cucumber,,146.37,37.46,True,0,148.176,38.35,
+E1 segmentation,grabcut,tune_06_tilted.jpg,tilted,date,,41.45,24.01,True,0,42.257,24.58,
+E1 segmentation,grabcut,tune_06_tilted.jpg,tilted,date,,38.48,19.33,True,0,37.797,24.547,
+E1 segmentation,grabcut,tune_06_tilted.jpg,tilted,tomato,green,74.84,71.11,True,0,75.152,71.437,green
+E1 segmentation,grabcut,tune_06_tilted.jpg,tilted,date,,39.2,21.27,True,0,40.392,24.341,
+E1 segmentation,grabcut,tune_07_uneven.jpg,uneven,tomato,turning,62.21,57.69,True,0,63.629,59.021,turning
+E1 segmentation,grabcut,tune_07_uneven.jpg,uneven,tomato,turning,66.67,64.77,True,0,68.132,66.222,turning
+E1 segmentation,grabcut,tune_07_uneven.jpg,uneven,tomato,turning,71.71,66.2,True,0,73.012,67.496,turning
+E1 segmentation,grabcut,tune_07_uneven.jpg,uneven,lemon,,75.18,57.05,True,0,76.653,58.236,
+E1 segmentation,grabcut,tune_08_colored_table.jpg,colored_table,date,,35.71,18.1,True,0,36.533,18.694,
+E1 segmentation,grabcut,tune_08_colored_table.jpg,colored_table,date,,43.76,23.62,True,0,44.373,24.163,
+E1 segmentation,grabcut,tune_08_colored_table.jpg,colored_table,date,,34.77,18.23,True,0,35.662,18.94,
+E1 segmentation,grabcut,tune_08_colored_table.jpg,colored_table,tomato,ripe,63.88,59.57,True,0,65.08,60.69,ripe
+E2 brightness weight,0,tune_01_overhead.jpg,overhead,date,,35.21,19.29,False,-1,,,
+E2 brightness weight,0,tune_01_overhead.jpg,overhead,cucumber,,118.11,31.57,True,-1,116.392,25.588,
+E2 brightness weight,0,tune_01_overhead.jpg,overhead,date,,41.75,21.4,True,-1,34.059,13.473,
+E2 brightness weight,0,tune_01_overhead.jpg,overhead,tomato,turning,75.24,74.2,True,-1,74.459,73.42,turning
+E2 brightness weight,0,tune_02_tilted.jpg,tilted,tomato,turning,64.04,59.56,True,0,64.371,50.414,turning
+E2 brightness weight,0,tune_02_tilted.jpg,tilted,lemon,,79.65,60.45,True,0,78.975,59.606,
+E2 brightness weight,0,tune_02_tilted.jpg,tilted,cucumber,,140.61,36.68,True,0,138.868,34.326,
+E2 brightness weight,0,tune_02_tilted.jpg,tilted,tomato,turning,62.98,58.86,True,0,59.005,42.921,turning
+E2 brightness weight,0,tune_03_uneven.jpg,uneven,lemon,,87.91,65.8,True,0,86.454,64.619,
+E2 brightness weight,0,tune_03_uneven.jpg,uneven,lemon,,70.27,47.94,True,0,69.618,47.363,
+E2 brightness weight,0,tune_03_uneven.jpg,uneven,orange,,77.71,74.85,True,0,76.036,73.22,
+E2 brightness weight,0,tune_03_uneven.jpg,uneven,cucumber,,117.6,34.93,True,0,113.356,28.314,
+E2 brightness weight,0,tune_04_colored_table.jpg,colored_table,tomato,green,75.65,75.34,True,0,74.141,73.864,green
+E2 brightness weight,0,tune_04_colored_table.jpg,colored_table,cucumber,,135.39,37.59,True,0,134.264,36.132,
+E2 brightness weight,0,tune_04_colored_table.jpg,colored_table,lemon,,77.7,55.47,True,0,76.374,54.585,
+E2 brightness weight,0,tune_04_colored_table.jpg,colored_table,date,,44.81,24.5,True,0,41.603,20.945,
+E2 brightness weight,0,tune_05_overhead.jpg,overhead,lemon,,78.58,59.82,True,0,79.062,60.002,
+E2 brightness weight,0,tune_05_overhead.jpg,overhead,cucumber,,141.86,34.8,True,0,141.44,27.355,
+E2 brightness weight,0,tune_05_overhead.jpg,overhead,date,,33.29,17.43,True,0,30.653,13.579,
+E2 brightness weight,0,tune_05_overhead.jpg,overhead,cucumber,,146.37,37.46,True,0,145.637,34.663,
+E2 brightness weight,0,tune_06_tilted.jpg,tilted,date,,41.45,24.01,False,-3,,,
+E2 brightness weight,0,tune_06_tilted.jpg,tilted,date,,38.48,19.33,False,-3,,,
+E2 brightness weight,0,tune_06_tilted.jpg,tilted,tomato,green,74.84,71.11,True,-3,73.797,68.667,green
+E2 brightness weight,0,tune_06_tilted.jpg,tilted,date,,39.2,21.27,False,-3,,,
+E2 brightness weight,0,tune_07_uneven.jpg,uneven,tomato,turning,62.21,57.69,True,0,60.565,56.56,turning
+E2 brightness weight,0,tune_07_uneven.jpg,uneven,tomato,turning,66.67,64.77,True,0,65.321,63.477,turning
+E2 brightness weight,0,tune_07_uneven.jpg,uneven,tomato,turning,71.71,66.2,True,0,70.138,64.735,turning
+E2 brightness weight,0,tune_07_uneven.jpg,uneven,lemon,,75.18,57.05,True,0,74.416,55.971,
+E2 brightness weight,0,tune_08_colored_table.jpg,colored_table,date,,35.71,18.1,True,0,33.342,15.842,
+E2 brightness weight,0,tune_08_colored_table.jpg,colored_table,date,,43.76,23.62,True,0,41.849,21.65,
+E2 brightness weight,0,tune_08_colored_table.jpg,colored_table,date,,34.77,18.23,True,0,32.024,15.832,
+E2 brightness weight,0,tune_08_colored_table.jpg,colored_table,tomato,ripe,63.88,59.57,True,0,63.697,59.366,ripe
+E2 brightness weight,0.1,tune_01_overhead.jpg,overhead,date,,35.21,19.29,True,0,30.264,11.657,
+E2 brightness weight,0.1,tune_01_overhead.jpg,overhead,cucumber,,118.11,31.57,True,0,115.957,27.692,
+E2 brightness weight,0.1,tune_01_overhead.jpg,overhead,date,,41.75,21.4,True,0,37.911,16.033,
+E2 brightness weight,0.1,tune_01_overhead.jpg,overhead,tomato,turning,75.24,74.2,True,0,74.521,73.515,turning
+E2 brightness weight,0.1,tune_02_tilted.jpg,tilted,tomato,turning,64.04,59.56,True,0,62.233,56.175,turning
+E2 brightness weight,0.1,tune_02_tilted.jpg,tilted,lemon,,79.65,60.45,True,0,79.24,59.665,
+E2 brightness weight,0.1,tune_02_tilted.jpg,tilted,cucumber,,140.61,36.68,True,0,139.329,35.159,
+E2 brightness weight,0.1,tune_02_tilted.jpg,tilted,tomato,turning,62.98,58.86,True,0,61.661,57.468,turning
+E2 brightness weight,0.1,tune_03_uneven.jpg,uneven,lemon,,87.91,65.8,True,0,86.437,64.535,
+E2 brightness weight,0.1,tune_03_uneven.jpg,uneven,lemon,,70.27,47.94,True,0,69.572,47.277,
+E2 brightness weight,0.1,tune_03_uneven.jpg,uneven,orange,,77.71,74.85,True,0,76.232,73.331,
+E2 brightness weight,0.1,tune_03_uneven.jpg,uneven,cucumber,,117.6,34.93,True,0,113.305,28.312,
+E2 brightness weight,0.1,tune_04_colored_table.jpg,colored_table,tomato,green,75.65,75.34,True,0,74.141,73.864,green
+E2 brightness weight,0.1,tune_04_colored_table.jpg,colored_table,cucumber,,135.39,37.59,True,0,134.157,36.197,
+E2 brightness weight,0.1,tune_04_colored_table.jpg,colored_table,lemon,,77.7,55.47,True,0,76.375,54.588,
+E2 brightness weight,0.1,tune_04_colored_table.jpg,colored_table,date,,44.81,24.5,True,0,41.823,21.287,
+E2 brightness weight,0.1,tune_05_overhead.jpg,overhead,lemon,,78.58,59.82,True,0,79.065,60.003,
+E2 brightness weight,0.1,tune_05_overhead.jpg,overhead,cucumber,,141.86,34.8,True,0,141.787,29.674,
+E2 brightness weight,0.1,tune_05_overhead.jpg,overhead,date,,33.29,17.43,True,0,31.031,14.891,
+E2 brightness weight,0.1,tune_05_overhead.jpg,overhead,cucumber,,146.37,37.46,True,0,145.789,35.704,
+E2 brightness weight,0.1,tune_06_tilted.jpg,tilted,date,,41.45,24.01,True,0,32.636,16.337,
+E2 brightness weight,0.1,tune_06_tilted.jpg,tilted,date,,38.48,19.33,True,0,31.93,10.055,
+E2 brightness weight,0.1,tune_06_tilted.jpg,tilted,tomato,green,74.84,71.11,True,0,73.905,70.103,green
+E2 brightness weight,0.1,tune_06_tilted.jpg,tilted,date,,39.2,21.27,True,0,31.242,11.745,
+E2 brightness weight,0.1,tune_07_uneven.jpg,uneven,tomato,turning,62.21,57.69,True,0,60.862,56.569,turning
+E2 brightness weight,0.1,tune_07_uneven.jpg,uneven,tomato,turning,66.67,64.77,True,0,65.573,63.651,turning
+E2 brightness weight,0.1,tune_07_uneven.jpg,uneven,tomato,turning,71.71,66.2,True,0,70.242,64.872,turning
+E2 brightness weight,0.1,tune_07_uneven.jpg,uneven,lemon,,75.18,57.05,True,0,74.429,56.044,
+E2 brightness weight,0.1,tune_08_colored_table.jpg,colored_table,date,,35.71,18.1,True,0,33.37,16.035,
+E2 brightness weight,0.1,tune_08_colored_table.jpg,colored_table,date,,43.76,23.62,True,0,41.969,21.721,
+E2 brightness weight,0.1,tune_08_colored_table.jpg,colored_table,date,,34.77,18.23,True,0,32.203,15.93,
+E2 brightness weight,0.1,tune_08_colored_table.jpg,colored_table,tomato,ripe,63.88,59.57,True,0,63.689,59.397,ripe
+E2 brightness weight,0.3,tune_01_overhead.jpg,overhead,date,,35.21,19.29,True,0,34.425,18.84,
+E2 brightness weight,0.3,tune_01_overhead.jpg,overhead,cucumber,,118.11,31.57,True,0,117.388,31.124,
+E2 brightness weight,0.3,tune_01_overhead.jpg,overhead,date,,41.75,21.4,True,0,40.988,20.964,
+E2 brightness weight,0.3,tune_01_overhead.jpg,overhead,tomato,turning,75.24,74.2,True,0,74.976,73.977,turning
+E2 brightness weight,0.3,tune_02_tilted.jpg,tilted,tomato,turning,64.04,59.56,True,0,62.876,57.478,turning
+E2 brightness weight,0.3,tune_02_tilted.jpg,tilted,lemon,,79.65,60.45,True,0,79.971,59.828,
+E2 brightness weight,0.3,tune_02_tilted.jpg,tilted,cucumber,,140.61,36.68,True,0,140.22,36.331,
+E2 brightness weight,0.3,tune_02_tilted.jpg,tilted,tomato,turning,62.98,58.86,True,0,63.113,58.16,turning
+E2 brightness weight,0.3,tune_03_uneven.jpg,uneven,lemon,,87.91,65.8,True,0,86.648,64.518,
+E2 brightness weight,0.3,tune_03_uneven.jpg,uneven,lemon,,70.27,47.94,True,0,69.468,47.331,
+E2 brightness weight,0.3,tune_03_uneven.jpg,uneven,orange,,77.71,74.85,True,0,76.654,73.716,
+E2 brightness weight,0.3,tune_03_uneven.jpg,uneven,cucumber,,117.6,34.93,True,0,115.452,33.503,
+E2 brightness weight,0.3,tune_04_colored_table.jpg,colored_table,tomato,green,75.65,75.34,True,0,74.052,73.814,green
+E2 brightness weight,0.3,tune_04_colored_table.jpg,colored_table,cucumber,,135.39,37.59,True,0,134.196,36.273,
+E2 brightness weight,0.3,tune_04_colored_table.jpg,colored_table,lemon,,77.7,55.47,True,0,76.338,54.546,
+E2 brightness weight,0.3,tune_04_colored_table.jpg,colored_table,date,,44.81,24.5,True,0,42.781,22.628,
+E2 brightness weight,0.3,tune_05_overhead.jpg,overhead,lemon,,78.58,59.82,True,0,79.096,59.997,
+E2 brightness weight,0.3,tune_05_overhead.jpg,overhead,cucumber,,141.86,34.8,True,0,140.869,34.495,
+E2 brightness weight,0.3,tune_05_overhead.jpg,overhead,date,,33.29,17.43,True,0,33.14,17.141,
+E2 brightness weight,0.3,tune_05_overhead.jpg,overhead,cucumber,,146.37,37.46,True,0,146.59,37.215,
+E2 brightness weight,0.3,tune_06_tilted.jpg,tilted,date,,41.45,24.01,True,0,41.214,23.629,
+E2 brightness weight,0.3,tune_06_tilted.jpg,tilted,date,,38.48,19.33,True,0,37.621,19.282,
+E2 brightness weight,0.3,tune_06_tilted.jpg,tilted,tomato,green,74.84,71.11,True,0,74.436,70.8,green
+E2 brightness weight,0.3,tune_06_tilted.jpg,tilted,date,,39.2,21.27,True,0,38.6,21.171,
+E2 brightness weight,0.3,tune_07_uneven.jpg,uneven,tomato,turning,62.21,57.69,True,0,61.405,56.704,turning
+E2 brightness weight,0.3,tune_07_uneven.jpg,uneven,tomato,turning,66.67,64.77,True,0,65.908,63.968,turning
+E2 brightness weight,0.3,tune_07_uneven.jpg,uneven,tomato,turning,71.71,66.2,True,0,70.854,65.363,turning
+E2 brightness weight,0.3,tune_07_uneven.jpg,uneven,lemon,,75.18,57.05,True,0,74.513,56.222,
+E2 brightness weight,0.3,tune_08_colored_table.jpg,colored_table,date,,35.71,18.1,True,0,34.456,16.656,
+E2 brightness weight,0.3,tune_08_colored_table.jpg,colored_table,date,,43.76,23.62,True,0,42.298,22.225,
+E2 brightness weight,0.3,tune_08_colored_table.jpg,colored_table,date,,34.77,18.23,True,0,33.461,16.822,
+E2 brightness weight,0.3,tune_08_colored_table.jpg,colored_table,tomato,ripe,63.88,59.57,True,0,63.868,59.413,ripe
+E2 brightness weight,0.6,tune_01_overhead.jpg,overhead,date,,35.21,19.29,True,0,34.9,20.085,
+E2 brightness weight,0.6,tune_01_overhead.jpg,overhead,cucumber,,118.11,31.57,True,0,117.881,31.694,
+E2 brightness weight,0.6,tune_01_overhead.jpg,overhead,date,,41.75,21.4,True,0,41.638,21.893,
+E2 brightness weight,0.6,tune_01_overhead.jpg,overhead,tomato,turning,75.24,74.2,True,0,75.158,74.252,turning
+E2 brightness weight,0.6,tune_02_tilted.jpg,tilted,tomato,turning,64.04,59.56,True,0,63.041,58.407,turning
+E2 brightness weight,0.6,tune_02_tilted.jpg,tilted,lemon,,79.65,60.45,True,0,80.711,59.855,
+E2 brightness weight,0.6,tune_02_tilted.jpg,tilted,cucumber,,140.61,36.68,True,0,140.607,36.772,
+E2 brightness weight,0.6,tune_02_tilted.jpg,tilted,tomato,turning,62.98,58.86,True,0,64.284,58.485,turning
+E2 brightness weight,0.6,tune_03_uneven.jpg,uneven,lemon,,87.91,65.8,True,0,86.85,64.543,
+E2 brightness weight,0.6,tune_03_uneven.jpg,uneven,lemon,,70.27,47.94,True,0,69.343,47.548,
+E2 brightness weight,0.6,tune_03_uneven.jpg,uneven,orange,,77.71,74.85,True,0,77.33,74.337,
+E2 brightness weight,0.6,tune_03_uneven.jpg,uneven,cucumber,,117.6,34.93,True,0,116.568,34.35,
+E2 brightness weight,0.6,tune_04_colored_table.jpg,colored_table,tomato,green,75.65,75.34,True,0,74.004,73.712,green
+E2 brightness weight,0.6,tune_04_colored_table.jpg,colored_table,cucumber,,135.39,37.59,True,0,133.998,36.589,
+E2 brightness weight,0.6,tune_04_colored_table.jpg,colored_table,lemon,,77.7,55.47,True,0,76.302,54.52,
+E2 brightness weight,0.6,tune_04_colored_table.jpg,colored_table,date,,44.81,24.5,True,0,43.361,23.412,
+E2 brightness weight,0.6,tune_05_overhead.jpg,overhead,lemon,,78.58,59.82,True,0,79.06,59.929,
+E2 brightness weight,0.6,tune_05_overhead.jpg,overhead,cucumber,,141.86,34.8,True,0,140.825,35.059,
+E2 brightness weight,0.6,tune_05_overhead.jpg,overhead,date,,33.29,17.43,True,0,33.621,17.767,
+E2 brightness weight,0.6,tune_05_overhead.jpg,overhead,cucumber,,146.37,37.46,True,0,146.963,37.683,
+E2 brightness weight,0.6,tune_06_tilted.jpg,tilted,date,,41.45,24.01,True,0,41.845,24.144,
+E2 brightness weight,0.6,tune_06_tilted.jpg,tilted,date,,38.48,19.33,True,0,37.703,21.056,
+E2 brightness weight,0.6,tune_06_tilted.jpg,tilted,tomato,green,74.84,71.11,True,0,74.632,70.98,green
+E2 brightness weight,0.6,tune_06_tilted.jpg,tilted,date,,39.2,21.27,True,0,39.152,22.449,
+E2 brightness weight,0.6,tune_07_uneven.jpg,uneven,tomato,turning,62.21,57.69,True,0,61.677,56.923,turning
+E2 brightness weight,0.6,tune_07_uneven.jpg,uneven,tomato,turning,66.67,64.77,True,0,66.104,64.177,turning
+E2 brightness weight,0.6,tune_07_uneven.jpg,uneven,tomato,turning,71.71,66.2,True,0,71.41,66.038,turning
+E2 brightness weight,0.6,tune_07_uneven.jpg,uneven,lemon,,75.18,57.05,True,0,74.656,56.587,
+E2 brightness weight,0.6,tune_08_colored_table.jpg,colored_table,date,,35.71,18.1,True,0,35.088,17.421,
+E2 brightness weight,0.6,tune_08_colored_table.jpg,colored_table,date,,43.76,23.62,True,0,43.05,22.925,
+E2 brightness weight,0.6,tune_08_colored_table.jpg,colored_table,date,,34.77,18.23,True,0,34.261,17.584,
+E2 brightness weight,0.6,tune_08_colored_table.jpg,colored_table,tomato,ripe,63.88,59.57,True,0,63.992,59.59,ripe
+E2 brightness weight,1.0,tune_01_overhead.jpg,overhead,date,,35.21,19.29,True,0,35.908,21.779,
+E2 brightness weight,1.0,tune_01_overhead.jpg,overhead,cucumber,,118.11,31.57,True,0,117.927,32.216,
+E2 brightness weight,1.0,tune_01_overhead.jpg,overhead,date,,41.75,21.4,True,0,41.676,22.495,
+E2 brightness weight,1.0,tune_01_overhead.jpg,overhead,tomato,turning,75.24,74.2,True,0,75.319,74.493,turning
+E2 brightness weight,1.0,tune_02_tilted.jpg,tilted,tomato,turning,64.04,59.56,True,0,63.277,60.664,turning
+E2 brightness weight,1.0,tune_02_tilted.jpg,tilted,lemon,,79.65,60.45,True,0,83.736,59.457,
+E2 brightness weight,1.0,tune_02_tilted.jpg,tilted,cucumber,,140.61,36.68,True,0,140.737,37.034,
+E2 brightness weight,1.0,tune_02_tilted.jpg,tilted,tomato,turning,62.98,58.86,True,0,68.015,58.42,turning
+E2 brightness weight,1.0,tune_03_uneven.jpg,uneven,lemon,,87.91,65.8,True,-2,87.636,65.279,
+E2 brightness weight,1.0,tune_03_uneven.jpg,uneven,lemon,,70.27,47.94,False,-2,,,
+E2 brightness weight,1.0,tune_03_uneven.jpg,uneven,orange,,77.71,74.85,False,-2,,,
+E2 brightness weight,1.0,tune_03_uneven.jpg,uneven,cucumber,,117.6,34.93,True,-2,117.601,35.294,
+E2 brightness weight,1.0,tune_04_colored_table.jpg,colored_table,tomato,green,75.65,75.34,True,0,73.657,73.48,green
+E2 brightness weight,1.0,tune_04_colored_table.jpg,colored_table,cucumber,,135.39,37.59,True,0,134.01,36.64,
+E2 brightness weight,1.0,tune_04_colored_table.jpg,colored_table,lemon,,77.7,55.47,True,0,76.138,54.385,
+E2 brightness weight,1.0,tune_04_colored_table.jpg,colored_table,date,,44.81,24.5,True,0,43.748,23.828,
+E2 brightness weight,1.0,tune_05_overhead.jpg,overhead,lemon,,78.58,59.82,True,0,78.913,59.873,
+E2 brightness weight,1.0,tune_05_overhead.jpg,overhead,cucumber,,141.86,34.8,True,0,139.475,36.412,
+E2 brightness weight,1.0,tune_05_overhead.jpg,overhead,date,,33.29,17.43,True,0,33.893,18.023,
+E2 brightness weight,1.0,tune_05_overhead.jpg,overhead,cucumber,,146.37,37.46,True,0,147.316,37.881,
+E2 brightness weight,1.0,tune_06_tilted.jpg,tilted,date,,41.45,24.01,True,0,42.401,24.324,
+E2 brightness weight,1.0,tune_06_tilted.jpg,tilted,date,,38.48,19.33,True,0,37.5,24.128,
+E2 brightness weight,1.0,tune_06_tilted.jpg,tilted,tomato,green,74.84,71.11,True,0,74.702,71.108,green
+E2 brightness weight,1.0,tune_06_tilted.jpg,tilted,date,,39.2,21.27,True,0,40.27,23.986,
+E2 brightness weight,1.0,tune_07_uneven.jpg,uneven,tomato,turning,62.21,57.69,True,0,62.665,57.82,turning
+E2 brightness weight,1.0,tune_07_uneven.jpg,uneven,tomato,turning,66.67,64.77,True,0,67.122,65.118,turning
+E2 brightness weight,1.0,tune_07_uneven.jpg,uneven,tomato,turning,71.71,66.2,True,0,73.401,67.543,turning
+E2 brightness weight,1.0,tune_07_uneven.jpg,uneven,lemon,,75.18,57.05,True,0,77.204,58.701,
+E2 brightness weight,1.0,tune_08_colored_table.jpg,colored_table,date,,35.71,18.1,True,0,35.707,17.97,
+E2 brightness weight,1.0,tune_08_colored_table.jpg,colored_table,date,,43.76,23.62,True,0,43.546,23.46,
+E2 brightness weight,1.0,tune_08_colored_table.jpg,colored_table,date,,34.77,18.23,True,0,34.77,18.073,
+E2 brightness weight,1.0,tune_08_colored_table.jpg,colored_table,tomato,ripe,63.88,59.57,True,0,64.224,59.822,ripe
+E3 opening kernel,3,tune_01_overhead.jpg,overhead,date,,35.21,19.29,True,0,34.956,20.078,
+E3 opening kernel,3,tune_01_overhead.jpg,overhead,cucumber,,118.11,31.57,True,0,117.906,31.695,
+E3 opening kernel,3,tune_01_overhead.jpg,overhead,date,,41.75,21.4,True,0,41.655,21.891,
+E3 opening kernel,3,tune_01_overhead.jpg,overhead,tomato,turning,75.24,74.2,True,0,75.166,74.25,turning
+E3 opening kernel,3,tune_02_tilted.jpg,tilted,tomato,turning,64.04,59.56,True,0,63.084,58.408,turning
+E3 opening kernel,3,tune_02_tilted.jpg,tilted,lemon,,79.65,60.45,True,0,80.766,59.848,
+E3 opening kernel,3,tune_02_tilted.jpg,tilted,cucumber,,140.61,36.68,True,0,140.64,36.782,
+E3 opening kernel,3,tune_02_tilted.jpg,tilted,tomato,turning,62.98,58.86,True,0,64.359,58.482,turning
+E3 opening kernel,3,tune_03_uneven.jpg,uneven,lemon,,87.91,65.8,True,0,86.85,64.543,
+E3 opening kernel,3,tune_03_uneven.jpg,uneven,lemon,,70.27,47.94,True,0,69.379,47.58,
+E3 opening kernel,3,tune_03_uneven.jpg,uneven,orange,,77.71,74.85,True,0,77.319,74.357,
+E3 opening kernel,3,tune_03_uneven.jpg,uneven,cucumber,,117.6,34.93,True,0,116.599,34.348,
+E3 opening kernel,3,tune_04_colored_table.jpg,colored_table,tomato,green,75.65,75.34,True,0,74.006,73.711,green
+E3 opening kernel,3,tune_04_colored_table.jpg,colored_table,cucumber,,135.39,37.59,True,0,134.1,36.564,
+E3 opening kernel,3,tune_04_colored_table.jpg,colored_table,lemon,,77.7,55.47,True,0,76.298,54.526,
+E3 opening kernel,3,tune_04_colored_table.jpg,colored_table,date,,44.81,24.5,True,0,43.383,23.41,
+E3 opening kernel,3,tune_05_overhead.jpg,overhead,lemon,,78.58,59.82,True,0,79.098,59.913,
+E3 opening kernel,3,tune_05_overhead.jpg,overhead,cucumber,,141.86,34.8,True,0,140.852,35.041,
+E3 opening kernel,3,tune_05_overhead.jpg,overhead,date,,33.29,17.43,True,0,33.652,17.763,
+E3 opening kernel,3,tune_05_overhead.jpg,overhead,cucumber,,146.37,37.46,True,0,146.939,37.683,
+E3 opening kernel,3,tune_06_tilted.jpg,tilted,date,,41.45,24.01,True,0,41.888,24.145,
+E3 opening kernel,3,tune_06_tilted.jpg,tilted,date,,38.48,19.33,True,0,37.672,21.183,
+E3 opening kernel,3,tune_06_tilted.jpg,tilted,tomato,green,74.84,71.11,True,0,74.603,70.975,green
+E3 opening kernel,3,tune_06_tilted.jpg,tilted,date,,39.2,21.27,True,0,39.152,22.426,
+E3 opening kernel,3,tune_07_uneven.jpg,uneven,tomato,turning,62.21,57.69,True,0,61.686,56.927,turning
+E3 opening kernel,3,tune_07_uneven.jpg,uneven,tomato,turning,66.67,64.77,True,0,66.126,64.173,turning
+E3 opening kernel,3,tune_07_uneven.jpg,uneven,tomato,turning,71.71,66.2,True,0,71.423,66.068,turning
+E3 opening kernel,3,tune_07_uneven.jpg,uneven,lemon,,75.18,57.05,True,0,74.667,56.581,
+E3 opening kernel,3,tune_08_colored_table.jpg,colored_table,date,,35.71,18.1,True,0,35.15,17.417,
+E3 opening kernel,3,tune_08_colored_table.jpg,colored_table,date,,43.76,23.62,True,0,43.065,22.927,
+E3 opening kernel,3,tune_08_colored_table.jpg,colored_table,date,,34.77,18.23,True,0,34.283,17.586,
+E3 opening kernel,3,tune_08_colored_table.jpg,colored_table,tomato,ripe,63.88,59.57,True,0,63.99,59.596,ripe
+E3 opening kernel,5,tune_01_overhead.jpg,overhead,date,,35.21,19.29,True,0,34.925,20.082,
+E3 opening kernel,5,tune_01_overhead.jpg,overhead,cucumber,,118.11,31.57,True,0,117.859,31.695,
+E3 opening kernel,5,tune_01_overhead.jpg,overhead,date,,41.75,21.4,True,0,41.655,21.891,
+E3 opening kernel,5,tune_01_overhead.jpg,overhead,tomato,turning,75.24,74.2,True,0,75.174,74.234,turning
+E3 opening kernel,5,tune_02_tilted.jpg,tilted,tomato,turning,64.04,59.56,True,0,63.057,58.424,turning
+E3 opening kernel,5,tune_02_tilted.jpg,tilted,lemon,,79.65,60.45,True,0,80.726,59.849,
+E3 opening kernel,5,tune_02_tilted.jpg,tilted,cucumber,,140.61,36.68,True,0,140.631,36.768,
+E3 opening kernel,5,tune_02_tilted.jpg,tilted,tomato,turning,62.98,58.86,True,0,64.38,58.512,turning
+E3 opening kernel,5,tune_03_uneven.jpg,uneven,lemon,,87.91,65.8,True,0,86.855,64.536,
+E3 opening kernel,5,tune_03_uneven.jpg,uneven,lemon,,70.27,47.94,True,0,69.343,47.548,
+E3 opening kernel,5,tune_03_uneven.jpg,uneven,orange,,77.71,74.85,True,0,77.328,74.354,
+E3 opening kernel,5,tune_03_uneven.jpg,uneven,cucumber,,117.6,34.93,True,0,116.583,34.349,
+E3 opening kernel,5,tune_04_colored_table.jpg,colored_table,tomato,green,75.65,75.34,True,0,74.005,73.711,green
+E3 opening kernel,5,tune_04_colored_table.jpg,colored_table,cucumber,,135.39,37.59,True,0,134.02,36.579,
+E3 opening kernel,5,tune_04_colored_table.jpg,colored_table,lemon,,77.7,55.47,True,0,76.294,54.525,
+E3 opening kernel,5,tune_04_colored_table.jpg,colored_table,date,,44.81,24.5,True,0,43.375,23.41,
+E3 opening kernel,5,tune_05_overhead.jpg,overhead,lemon,,78.58,59.82,True,0,79.063,59.93,
+E3 opening kernel,5,tune_05_overhead.jpg,overhead,cucumber,,141.86,34.8,True,0,140.795,35.068,
+E3 opening kernel,5,tune_05_overhead.jpg,overhead,date,,33.29,17.43,True,0,33.622,17.767,
+E3 opening kernel,5,tune_05_overhead.jpg,overhead,cucumber,,146.37,37.46,True,0,146.981,37.682,
+E3 opening kernel,5,tune_06_tilted.jpg,tilted,date,,41.45,24.01,True,0,41.877,24.146,
+E3 opening kernel,5,tune_06_tilted.jpg,tilted,date,,38.48,19.33,True,0,37.704,21.252,
+E3 opening kernel,5,tune_06_tilted.jpg,tilted,tomato,green,74.84,71.11,True,0,74.631,70.981,green
+E3 opening kernel,5,tune_06_tilted.jpg,tilted,date,,39.2,21.27,True,0,39.164,22.449,
+E3 opening kernel,5,tune_07_uneven.jpg,uneven,tomato,turning,62.21,57.69,True,0,61.686,56.927,turning
+E3 opening kernel,5,tune_07_uneven.jpg,uneven,tomato,turning,66.67,64.77,True,0,66.106,64.175,turning
+E3 opening kernel,5,tune_07_uneven.jpg,uneven,tomato,turning,71.71,66.2,True,0,71.443,66.024,turning
+E3 opening kernel,5,tune_07_uneven.jpg,uneven,lemon,,75.18,57.05,True,0,74.66,56.585,
+E3 opening kernel,5,tune_08_colored_table.jpg,colored_table,date,,35.71,18.1,True,0,35.122,17.418,
+E3 opening kernel,5,tune_08_colored_table.jpg,colored_table,date,,43.76,23.62,True,0,43.057,22.928,
+E3 opening kernel,5,tune_08_colored_table.jpg,colored_table,date,,34.77,18.23,True,0,34.283,17.586,
+E3 opening kernel,5,tune_08_colored_table.jpg,colored_table,tomato,ripe,63.88,59.57,True,0,63.99,59.596,ripe
+E3 opening kernel,9,tune_01_overhead.jpg,overhead,date,,35.21,19.29,True,0,34.9,20.085,
+E3 opening kernel,9,tune_01_overhead.jpg,overhead,cucumber,,118.11,31.57,True,0,117.881,31.694,
+E3 opening kernel,9,tune_01_overhead.jpg,overhead,date,,41.75,21.4,True,0,41.638,21.893,
+E3 opening kernel,9,tune_01_overhead.jpg,overhead,tomato,turning,75.24,74.2,True,0,75.158,74.252,turning
+E3 opening kernel,9,tune_02_tilted.jpg,tilted,tomato,turning,64.04,59.56,True,0,63.041,58.407,turning
+E3 opening kernel,9,tune_02_tilted.jpg,tilted,lemon,,79.65,60.45,True,0,80.711,59.855,
+E3 opening kernel,9,tune_02_tilted.jpg,tilted,cucumber,,140.61,36.68,True,0,140.607,36.772,
+E3 opening kernel,9,tune_02_tilted.jpg,tilted,tomato,turning,62.98,58.86,True,0,64.284,58.485,turning
+E3 opening kernel,9,tune_03_uneven.jpg,uneven,lemon,,87.91,65.8,True,0,86.85,64.543,
+E3 opening kernel,9,tune_03_uneven.jpg,uneven,lemon,,70.27,47.94,True,0,69.343,47.548,
+E3 opening kernel,9,tune_03_uneven.jpg,uneven,orange,,77.71,74.85,True,0,77.33,74.337,
+E3 opening kernel,9,tune_03_uneven.jpg,uneven,cucumber,,117.6,34.93,True,0,116.568,34.35,
+E3 opening kernel,9,tune_04_colored_table.jpg,colored_table,tomato,green,75.65,75.34,True,0,74.004,73.712,green
+E3 opening kernel,9,tune_04_colored_table.jpg,colored_table,cucumber,,135.39,37.59,True,0,133.998,36.589,
+E3 opening kernel,9,tune_04_colored_table.jpg,colored_table,lemon,,77.7,55.47,True,0,76.302,54.52,
+E3 opening kernel,9,tune_04_colored_table.jpg,colored_table,date,,44.81,24.5,True,0,43.361,23.412,
+E3 opening kernel,9,tune_05_overhead.jpg,overhead,lemon,,78.58,59.82,True,0,79.06,59.929,
+E3 opening kernel,9,tune_05_overhead.jpg,overhead,cucumber,,141.86,34.8,True,0,140.825,35.059,
+E3 opening kernel,9,tune_05_overhead.jpg,overhead,date,,33.29,17.43,True,0,33.621,17.767,
+E3 opening kernel,9,tune_05_overhead.jpg,overhead,cucumber,,146.37,37.46,True,0,146.963,37.683,
+E3 opening kernel,9,tune_06_tilted.jpg,tilted,date,,41.45,24.01,True,0,41.845,24.144,
+E3 opening kernel,9,tune_06_tilted.jpg,tilted,date,,38.48,19.33,True,0,37.703,21.056,
+E3 opening kernel,9,tune_06_tilted.jpg,tilted,tomato,green,74.84,71.11,True,0,74.632,70.98,green
+E3 opening kernel,9,tune_06_tilted.jpg,tilted,date,,39.2,21.27,True,0,39.152,22.449,
+E3 opening kernel,9,tune_07_uneven.jpg,uneven,tomato,turning,62.21,57.69,True,0,61.677,56.923,turning
+E3 opening kernel,9,tune_07_uneven.jpg,uneven,tomato,turning,66.67,64.77,True,0,66.104,64.177,turning
+E3 opening kernel,9,tune_07_uneven.jpg,uneven,tomato,turning,71.71,66.2,True,0,71.41,66.038,turning
+E3 opening kernel,9,tune_07_uneven.jpg,uneven,lemon,,75.18,57.05,True,0,74.656,56.587,
+E3 opening kernel,9,tune_08_colored_table.jpg,colored_table,date,,35.71,18.1,True,0,35.088,17.421,
+E3 opening kernel,9,tune_08_colored_table.jpg,colored_table,date,,43.76,23.62,True,0,43.05,22.925,
+E3 opening kernel,9,tune_08_colored_table.jpg,colored_table,date,,34.77,18.23,True,0,34.261,17.584,
+E3 opening kernel,9,tune_08_colored_table.jpg,colored_table,tomato,ripe,63.88,59.57,True,0,63.992,59.59,ripe
+E3 opening kernel,15,tune_01_overhead.jpg,overhead,date,,35.21,19.29,True,0,34.885,19.918,
+E3 opening kernel,15,tune_01_overhead.jpg,overhead,cucumber,,118.11,31.57,True,0,117.906,31.695,
+E3 opening kernel,15,tune_01_overhead.jpg,overhead,date,,41.75,21.4,True,0,41.628,21.886,
+E3 opening kernel,15,tune_01_overhead.jpg,overhead,tomato,turning,75.24,74.2,True,0,75.102,74.268,turning
+E3 opening kernel,15,tune_02_tilted.jpg,tilted,tomato,turning,64.04,59.56,True,0,63.059,58.363,turning
+E3 opening kernel,15,tune_02_tilted.jpg,tilted,lemon,,79.65,60.45,True,0,80.756,59.848,
+E3 opening kernel,15,tune_02_tilted.jpg,tilted,cucumber,,140.61,36.68,True,0,140.56,36.785,
+E3 opening kernel,15,tune_02_tilted.jpg,tilted,tomato,turning,62.98,58.86,True,0,64.223,58.494,turning
+E3 opening kernel,15,tune_03_uneven.jpg,uneven,lemon,,87.91,65.8,True,0,86.854,64.536,
+E3 opening kernel,15,tune_03_uneven.jpg,uneven,lemon,,70.27,47.94,True,0,69.374,47.55,
+E3 opening kernel,15,tune_03_uneven.jpg,uneven,orange,,77.71,74.85,True,0,77.324,74.341,
+E3 opening kernel,15,tune_03_uneven.jpg,uneven,cucumber,,117.6,34.93,True,0,116.574,34.34,
+E3 opening kernel,15,tune_04_colored_table.jpg,colored_table,tomato,green,75.65,75.34,True,0,74.005,73.691,green
+E3 opening kernel,15,tune_04_colored_table.jpg,colored_table,cucumber,,135.39,37.59,True,0,134.009,36.574,
+E3 opening kernel,15,tune_04_colored_table.jpg,colored_table,lemon,,77.7,55.47,True,0,76.292,54.522,
+E3 opening kernel,15,tune_04_colored_table.jpg,colored_table,date,,44.81,24.5,True,0,43.338,23.416,
+E3 opening kernel,15,tune_05_overhead.jpg,overhead,lemon,,78.58,59.82,True,0,79.033,59.933,
+E3 opening kernel,15,tune_05_overhead.jpg,overhead,cucumber,,141.86,34.8,True,0,140.868,35.05,
+E3 opening kernel,15,tune_05_overhead.jpg,overhead,date,,33.29,17.43,True,0,33.56,17.767,
+E3 opening kernel,15,tune_05_overhead.jpg,overhead,cucumber,,146.37,37.46,True,0,146.909,37.685,
+E3 opening kernel,15,tune_06_tilted.jpg,tilted,date,,41.45,24.01,True,0,41.817,24.148,
+E3 opening kernel,15,tune_06_tilted.jpg,tilted,date,,38.48,19.33,True,0,37.712,20.913,
+E3 opening kernel,15,tune_06_tilted.jpg,tilted,tomato,green,74.84,71.11,True,0,74.603,70.975,green
+E3 opening kernel,15,tune_06_tilted.jpg,tilted,date,,39.2,21.27,True,0,39.156,22.374,
+E3 opening kernel,15,tune_07_uneven.jpg,uneven,tomato,turning,62.21,57.69,True,0,61.676,56.924,turning
+E3 opening kernel,15,tune_07_uneven.jpg,uneven,tomato,turning,66.67,64.77,True,0,66.101,64.179,turning
+E3 opening kernel,15,tune_07_uneven.jpg,uneven,tomato,turning,71.71,66.2,True,0,71.408,66.047,turning
+E3 opening kernel,15,tune_07_uneven.jpg,uneven,lemon,,75.18,57.05,True,0,74.65,56.592,
+E3 opening kernel,15,tune_08_colored_table.jpg,colored_table,date,,35.71,18.1,True,0,35.125,17.418,
+E3 opening kernel,15,tune_08_colored_table.jpg,colored_table,date,,43.76,23.62,True,0,43.038,22.92,
+E3 opening kernel,15,tune_08_colored_table.jpg,colored_table,date,,34.77,18.23,True,0,34.222,17.589,
+E3 opening kernel,15,tune_08_colored_table.jpg,colored_table,tomato,ripe,63.88,59.57,True,0,63.99,59.596,ripe
+E3 opening kernel,25,tune_01_overhead.jpg,overhead,date,,35.21,19.29,True,0,34.397,19.581,
+E3 opening kernel,25,tune_01_overhead.jpg,overhead,cucumber,,118.11,31.57,True,0,117.476,31.734,
+E3 opening kernel,25,tune_01_overhead.jpg,overhead,date,,41.75,21.4,True,0,41.189,21.272,
+E3 opening kernel,25,tune_01_overhead.jpg,overhead,tomato,turning,75.24,74.2,True,0,75.105,74.266,turning
+E3 opening kernel,25,tune_02_tilted.jpg,tilted,tomato,turning,64.04,59.56,True,0,63.088,58.209,turning
+E3 opening kernel,25,tune_02_tilted.jpg,tilted,lemon,,79.65,60.45,True,0,80.725,59.852,
+E3 opening kernel,25,tune_02_tilted.jpg,tilted,cucumber,,140.61,36.68,True,0,140.552,36.782,
+E3 opening kernel,25,tune_02_tilted.jpg,tilted,tomato,turning,62.98,58.86,True,0,64.201,58.479,turning
+E3 opening kernel,25,tune_03_uneven.jpg,uneven,lemon,,87.91,65.8,True,0,86.855,64.523,
+E3 opening kernel,25,tune_03_uneven.jpg,uneven,lemon,,70.27,47.94,True,0,69.361,47.552,
+E3 opening kernel,25,tune_03_uneven.jpg,uneven,orange,,77.71,74.85,True,0,77.313,74.338,
+E3 opening kernel,25,tune_03_uneven.jpg,uneven,cucumber,,117.6,34.93,True,0,116.502,34.334,
+E3 opening kernel,25,tune_04_colored_table.jpg,colored_table,tomato,green,75.65,75.34,True,0,74.011,73.683,green
+E3 opening kernel,25,tune_04_colored_table.jpg,colored_table,cucumber,,135.39,37.59,True,0,133.972,36.574,
+E3 opening kernel,25,tune_04_colored_table.jpg,colored_table,lemon,,77.7,55.47,True,0,76.28,54.52,
+E3 opening kernel,25,tune_04_colored_table.jpg,colored_table,date,,44.81,24.5,True,0,43.288,23.421,
+E3 opening kernel,25,tune_05_overhead.jpg,overhead,lemon,,78.58,59.82,True,0,79.034,59.916,
+E3 opening kernel,25,tune_05_overhead.jpg,overhead,cucumber,,141.86,34.8,True,0,140.779,35.054,
+E3 opening kernel,25,tune_05_overhead.jpg,overhead,date,,33.29,17.43,True,0,33.43,17.333,
+E3 opening kernel,25,tune_05_overhead.jpg,overhead,cucumber,,146.37,37.46,True,0,146.845,37.689,
+E3 opening kernel,25,tune_06_tilted.jpg,tilted,date,,41.45,24.01,True,0,41.78,24.152,
+E3 opening kernel,25,tune_06_tilted.jpg,tilted,date,,38.48,19.33,True,0,37.612,20.853,
+E3 opening kernel,25,tune_06_tilted.jpg,tilted,tomato,green,74.84,71.11,True,0,74.603,70.975,green
+E3 opening kernel,25,tune_06_tilted.jpg,tilted,date,,39.2,21.27,True,0,39.618,21.819,
+E3 opening kernel,25,tune_07_uneven.jpg,uneven,tomato,turning,62.21,57.69,True,0,61.642,56.93,turning
+E3 opening kernel,25,tune_07_uneven.jpg,uneven,tomato,turning,66.67,64.77,True,0,66.081,64.18,turning
+E3 opening kernel,25,tune_07_uneven.jpg,uneven,tomato,turning,71.71,66.2,True,0,71.419,66.014,turning
+E3 opening kernel,25,tune_07_uneven.jpg,uneven,lemon,,75.18,57.05,True,0,74.606,56.569,
+E3 opening kernel,25,tune_08_colored_table.jpg,colored_table,date,,35.71,18.1,True,0,35.023,17.401,
+E3 opening kernel,25,tune_08_colored_table.jpg,colored_table,date,,43.76,23.62,True,0,42.995,22.916,
+E3 opening kernel,25,tune_08_colored_table.jpg,colored_table,date,,34.77,18.23,True,0,34.089,17.581,
+E3 opening kernel,25,tune_08_colored_table.jpg,colored_table,tomato,ripe,63.88,59.57,True,0,63.984,59.584,ripe
+E4 Gaussian kernel,3,tune_01_overhead.jpg,overhead,date,,35.21,19.29,True,0,34.9,20.085,
+E4 Gaussian kernel,3,tune_01_overhead.jpg,overhead,cucumber,,118.11,31.57,True,0,117.881,31.694,
+E4 Gaussian kernel,3,tune_01_overhead.jpg,overhead,date,,41.75,21.4,True,0,41.638,21.893,
+E4 Gaussian kernel,3,tune_01_overhead.jpg,overhead,tomato,turning,75.24,74.2,True,0,75.158,74.252,turning
+E4 Gaussian kernel,3,tune_02_tilted.jpg,tilted,tomato,turning,64.04,59.56,True,0,63.041,58.407,turning
+E4 Gaussian kernel,3,tune_02_tilted.jpg,tilted,lemon,,79.65,60.45,True,0,80.711,59.855,
+E4 Gaussian kernel,3,tune_02_tilted.jpg,tilted,cucumber,,140.61,36.68,True,0,140.607,36.772,
+E4 Gaussian kernel,3,tune_02_tilted.jpg,tilted,tomato,turning,62.98,58.86,True,0,64.284,58.485,turning
+E4 Gaussian kernel,3,tune_03_uneven.jpg,uneven,lemon,,87.91,65.8,True,0,86.85,64.543,
+E4 Gaussian kernel,3,tune_03_uneven.jpg,uneven,lemon,,70.27,47.94,True,0,69.343,47.548,
+E4 Gaussian kernel,3,tune_03_uneven.jpg,uneven,orange,,77.71,74.85,True,0,77.33,74.337,
+E4 Gaussian kernel,3,tune_03_uneven.jpg,uneven,cucumber,,117.6,34.93,True,0,116.568,34.35,
+E4 Gaussian kernel,3,tune_04_colored_table.jpg,colored_table,tomato,green,75.65,75.34,True,0,74.004,73.712,green
+E4 Gaussian kernel,3,tune_04_colored_table.jpg,colored_table,cucumber,,135.39,37.59,True,0,133.998,36.589,
+E4 Gaussian kernel,3,tune_04_colored_table.jpg,colored_table,lemon,,77.7,55.47,True,0,76.302,54.52,
+E4 Gaussian kernel,3,tune_04_colored_table.jpg,colored_table,date,,44.81,24.5,True,0,43.361,23.412,
+E4 Gaussian kernel,3,tune_05_overhead.jpg,overhead,lemon,,78.58,59.82,True,0,79.06,59.929,
+E4 Gaussian kernel,3,tune_05_overhead.jpg,overhead,cucumber,,141.86,34.8,True,0,140.825,35.059,
+E4 Gaussian kernel,3,tune_05_overhead.jpg,overhead,date,,33.29,17.43,True,0,33.621,17.767,
+E4 Gaussian kernel,3,tune_05_overhead.jpg,overhead,cucumber,,146.37,37.46,True,0,146.963,37.683,
+E4 Gaussian kernel,3,tune_06_tilted.jpg,tilted,date,,41.45,24.01,True,0,41.845,24.144,
+E4 Gaussian kernel,3,tune_06_tilted.jpg,tilted,date,,38.48,19.33,True,0,37.703,21.056,
+E4 Gaussian kernel,3,tune_06_tilted.jpg,tilted,tomato,green,74.84,71.11,True,0,74.632,70.98,green
+E4 Gaussian kernel,3,tune_06_tilted.jpg,tilted,date,,39.2,21.27,True,0,39.152,22.449,
+E4 Gaussian kernel,3,tune_07_uneven.jpg,uneven,tomato,turning,62.21,57.69,True,0,61.677,56.923,turning
+E4 Gaussian kernel,3,tune_07_uneven.jpg,uneven,tomato,turning,66.67,64.77,True,0,66.104,64.177,turning
+E4 Gaussian kernel,3,tune_07_uneven.jpg,uneven,tomato,turning,71.71,66.2,True,0,71.41,66.038,turning
+E4 Gaussian kernel,3,tune_07_uneven.jpg,uneven,lemon,,75.18,57.05,True,0,74.656,56.587,
+E4 Gaussian kernel,3,tune_08_colored_table.jpg,colored_table,date,,35.71,18.1,True,0,35.088,17.421,
+E4 Gaussian kernel,3,tune_08_colored_table.jpg,colored_table,date,,43.76,23.62,True,0,43.05,22.925,
+E4 Gaussian kernel,3,tune_08_colored_table.jpg,colored_table,date,,34.77,18.23,True,0,34.261,17.584,
+E4 Gaussian kernel,3,tune_08_colored_table.jpg,colored_table,tomato,ripe,63.88,59.57,True,0,63.992,59.59,ripe
+E4 Gaussian kernel,5,tune_01_overhead.jpg,overhead,date,,35.21,19.29,True,0,34.944,20.168,
+E4 Gaussian kernel,5,tune_01_overhead.jpg,overhead,cucumber,,118.11,31.57,True,0,117.81,31.778,
+E4 Gaussian kernel,5,tune_01_overhead.jpg,overhead,date,,41.75,21.4,True,0,41.67,21.956,
+E4 Gaussian kernel,5,tune_01_overhead.jpg,overhead,tomato,turning,75.24,74.2,True,0,75.022,74.15,turning
+E4 Gaussian kernel,5,tune_02_tilted.jpg,tilted,tomato,turning,64.04,59.56,True,0,63.071,58.532,turning
+E4 Gaussian kernel,5,tune_02_tilted.jpg,tilted,lemon,,79.65,60.45,True,0,80.951,59.834,
+E4 Gaussian kernel,5,tune_02_tilted.jpg,tilted,cucumber,,140.61,36.68,True,0,140.67,36.827,
+E4 Gaussian kernel,5,tune_02_tilted.jpg,tilted,tomato,turning,62.98,58.86,True,0,64.511,58.454,turning
+E4 Gaussian kernel,5,tune_03_uneven.jpg,uneven,lemon,,87.91,65.8,True,0,86.864,64.432,
+E4 Gaussian kernel,5,tune_03_uneven.jpg,uneven,lemon,,70.27,47.94,True,0,69.328,47.513,
+E4 Gaussian kernel,5,tune_03_uneven.jpg,uneven,orange,,77.71,74.85,True,0,77.759,74.768,
+E4 Gaussian kernel,5,tune_03_uneven.jpg,uneven,cucumber,,117.6,34.93,True,0,116.506,34.337,
+E4 Gaussian kernel,5,tune_04_colored_table.jpg,colored_table,tomato,green,75.65,75.34,True,0,73.969,73.691,green
+E4 Gaussian kernel,5,tune_04_colored_table.jpg,colored_table,cucumber,,135.39,37.59,True,0,133.91,36.544,
+E4 Gaussian kernel,5,tune_04_colored_table.jpg,colored_table,lemon,,77.7,55.47,True,0,76.297,54.523,
+E4 Gaussian kernel,5,tune_04_colored_table.jpg,colored_table,date,,44.81,24.5,True,0,43.272,23.367,
+E4 Gaussian kernel,5,tune_05_overhead.jpg,overhead,lemon,,78.58,59.82,True,0,79.078,59.891,
+E4 Gaussian kernel,5,tune_05_overhead.jpg,overhead,cucumber,,141.86,34.8,True,0,140.8,35.117,
+E4 Gaussian kernel,5,tune_05_overhead.jpg,overhead,date,,33.29,17.43,True,0,33.752,17.778,
+E4 Gaussian kernel,5,tune_05_overhead.jpg,overhead,cucumber,,146.37,37.46,True,0,146.933,37.703,
+E4 Gaussian kernel,5,tune_06_tilted.jpg,tilted,date,,41.45,24.01,True,0,41.969,24.176,
+E4 Gaussian kernel,5,tune_06_tilted.jpg,tilted,date,,38.48,19.33,True,0,37.725,21.169,
+E4 Gaussian kernel,5,tune_06_tilted.jpg,tilted,tomato,green,74.84,71.11,True,0,74.624,71.014,green
+E4 Gaussian kernel,5,tune_06_tilted.jpg,tilted,date,,39.2,21.27,True,0,39.153,22.478,
+E4 Gaussian kernel,5,tune_07_uneven.jpg,uneven,tomato,turning,62.21,57.69,True,0,61.64,56.874,turning
+E4 Gaussian kernel,5,tune_07_uneven.jpg,uneven,tomato,turning,66.67,64.77,True,0,66.069,64.155,turning
+E4 Gaussian kernel,5,tune_07_uneven.jpg,uneven,tomato,turning,71.71,66.2,True,0,71.449,66.008,turning
+E4 Gaussian kernel,5,tune_07_uneven.jpg,uneven,lemon,,75.18,57.05,True,0,74.581,56.574,
+E4 Gaussian kernel,5,tune_08_colored_table.jpg,colored_table,date,,35.71,18.1,True,0,35.096,17.342,
+E4 Gaussian kernel,5,tune_08_colored_table.jpg,colored_table,date,,43.76,23.62,True,0,42.97,22.879,
+E4 Gaussian kernel,5,tune_08_colored_table.jpg,colored_table,date,,34.77,18.23,True,0,34.239,17.521,
+E4 Gaussian kernel,5,tune_08_colored_table.jpg,colored_table,tomato,ripe,63.88,59.57,True,0,63.978,59.539,ripe
+E4 Gaussian kernel,9,tune_01_overhead.jpg,overhead,date,,35.21,19.29,True,0,35.152,20.464,
+E4 Gaussian kernel,9,tune_01_overhead.jpg,overhead,cucumber,,118.11,31.57,True,0,117.822,32.004,
+E4 Gaussian kernel,9,tune_01_overhead.jpg,overhead,date,,41.75,21.4,True,0,41.613,22.288,
+E4 Gaussian kernel,9,tune_01_overhead.jpg,overhead,tomato,turning,75.24,74.2,True,0,75.17,74.398,turning
+E4 Gaussian kernel,9,tune_02_tilted.jpg,tilted,tomato,turning,64.04,59.56,True,0,63.016,58.897,turning
+E4 Gaussian kernel,9,tune_02_tilted.jpg,tilted,lemon,,79.65,60.45,True,0,81.303,59.775,
+E4 Gaussian kernel,9,tune_02_tilted.jpg,tilted,cucumber,,140.61,36.68,True,0,140.569,36.993,
+E4 Gaussian kernel,9,tune_02_tilted.jpg,tilted,tomato,turning,62.98,58.86,True,0,64.838,58.443,turning
+E4 Gaussian kernel,9,tune_03_uneven.jpg,uneven,lemon,,87.91,65.8,True,0,86.779,64.057,
+E4 Gaussian kernel,9,tune_03_uneven.jpg,uneven,lemon,,70.27,47.94,True,0,69.048,47.509,
+E4 Gaussian kernel,9,tune_03_uneven.jpg,uneven,orange,,77.71,74.85,True,0,77.832,74.759,
+E4 Gaussian kernel,9,tune_03_uneven.jpg,uneven,cucumber,,117.6,34.93,True,0,116.075,34.288,
+E4 Gaussian kernel,9,tune_04_colored_table.jpg,colored_table,tomato,green,75.65,75.34,True,0,73.835,73.604,green
+E4 Gaussian kernel,9,tune_04_colored_table.jpg,colored_table,cucumber,,135.39,37.59,True,0,133.79,36.36,
+E4 Gaussian kernel,9,tune_04_colored_table.jpg,colored_table,lemon,,77.7,55.47,True,0,76.348,54.547,
+E4 Gaussian kernel,9,tune_04_colored_table.jpg,colored_table,date,,44.81,24.5,True,0,42.953,23.202,
+E4 Gaussian kernel,9,tune_05_overhead.jpg,overhead,lemon,,78.58,59.82,True,0,79.1,59.924,
+E4 Gaussian kernel,9,tune_05_overhead.jpg,overhead,cucumber,,141.86,34.8,True,0,140.611,35.411,
+E4 Gaussian kernel,9,tune_05_overhead.jpg,overhead,date,,33.29,17.43,True,0,33.843,17.941,
+E4 Gaussian kernel,9,tune_05_overhead.jpg,overhead,cucumber,,146.37,37.46,True,0,146.987,37.865,
+E4 Gaussian kernel,9,tune_06_tilted.jpg,tilted,date,,41.45,24.01,True,0,42.137,24.327,
+E4 Gaussian kernel,9,tune_06_tilted.jpg,tilted,date,,38.48,19.33,True,0,37.814,21.353,
+E4 Gaussian kernel,9,tune_06_tilted.jpg,tilted,tomato,green,74.84,71.11,True,0,74.657,71.094,green
+E4 Gaussian kernel,9,tune_06_tilted.jpg,tilted,date,,39.2,21.27,True,0,39.28,22.715,
+E4 Gaussian kernel,9,tune_07_uneven.jpg,uneven,tomato,turning,62.21,57.69,True,0,61.67,56.727,turning
+E4 Gaussian kernel,9,tune_07_uneven.jpg,uneven,tomato,turning,66.67,64.77,True,0,66.112,64.067,turning
+E4 Gaussian kernel,9,tune_07_uneven.jpg,uneven,tomato,turning,71.71,66.2,True,0,71.446,65.995,turning
+E4 Gaussian kernel,9,tune_07_uneven.jpg,uneven,lemon,,75.18,57.05,True,0,74.549,56.526,
+E4 Gaussian kernel,9,tune_08_colored_table.jpg,colored_table,date,,35.71,18.1,True,0,34.914,17.16,
+E4 Gaussian kernel,9,tune_08_colored_table.jpg,colored_table,date,,43.76,23.62,True,0,42.69,22.681,
+E4 Gaussian kernel,9,tune_08_colored_table.jpg,colored_table,date,,34.77,18.23,True,0,33.944,17.392,
+E4 Gaussian kernel,9,tune_08_colored_table.jpg,colored_table,tomato,ripe,63.88,59.57,True,0,63.975,59.474,ripe
+E4 Gaussian kernel,15,tune_01_overhead.jpg,overhead,date,,35.21,19.29,True,0,35.221,20.837,
+E4 Gaussian kernel,15,tune_01_overhead.jpg,overhead,cucumber,,118.11,31.57,True,0,117.742,32.271,
+E4 Gaussian kernel,15,tune_01_overhead.jpg,overhead,date,,41.75,21.4,True,0,41.724,22.581,
+E4 Gaussian kernel,15,tune_01_overhead.jpg,overhead,tomato,turning,75.24,74.2,True,0,75.13,74.509,turning
+E4 Gaussian kernel,15,tune_02_tilted.jpg,tilted,tomato,turning,64.04,59.56,True,0,63.062,59.711,turning
+E4 Gaussian kernel,15,tune_02_tilted.jpg,tilted,lemon,,79.65,60.45,True,0,82.299,59.776,
+E4 Gaussian kernel,15,tune_02_tilted.jpg,tilted,cucumber,,140.61,36.68,True,0,140.884,37.237,
+E4 Gaussian kernel,15,tune_02_tilted.jpg,tilted,tomato,turning,62.98,58.86,True,0,65.649,58.491,turning
+E4 Gaussian kernel,15,tune_03_uneven.jpg,uneven,lemon,,87.91,65.8,True,0,86.642,63.669,
+E4 Gaussian kernel,15,tune_03_uneven.jpg,uneven,lemon,,70.27,47.94,True,0,68.789,47.47,
+E4 Gaussian kernel,15,tune_03_uneven.jpg,uneven,orange,,77.71,74.85,True,0,77.489,74.29,
+E4 Gaussian kernel,15,tune_03_uneven.jpg,uneven,cucumber,,117.6,34.93,True,0,115.808,34.1,
+E4 Gaussian kernel,15,tune_04_colored_table.jpg,colored_table,tomato,green,75.65,75.34,True,0,73.696,73.414,green
+E4 Gaussian kernel,15,tune_04_colored_table.jpg,colored_table,cucumber,,135.39,37.59,True,0,133.431,36.122,
+E4 Gaussian kernel,15,tune_04_colored_table.jpg,colored_table,lemon,,77.7,55.47,True,0,76.361,54.626,
+E4 Gaussian kernel,15,tune_04_colored_table.jpg,colored_table,date,,44.81,24.5,True,0,42.579,22.889,
+E4 Gaussian kernel,15,tune_05_overhead.jpg,overhead,lemon,,78.58,59.82,True,0,79.043,59.879,
+E4 Gaussian kernel,15,tune_05_overhead.jpg,overhead,cucumber,,141.86,34.8,True,0,140.59,35.686,
+E4 Gaussian kernel,15,tune_05_overhead.jpg,overhead,date,,33.29,17.43,True,0,33.801,18.105,
+E4 Gaussian kernel,15,tune_05_overhead.jpg,overhead,cucumber,,146.37,37.46,True,0,147.036,38.023,
+E4 Gaussian kernel,15,tune_06_tilted.jpg,tilted,date,,41.45,24.01,True,0,42.516,24.672,
+E4 Gaussian kernel,15,tune_06_tilted.jpg,tilted,date,,38.48,19.33,True,0,38.006,22.09,
+E4 Gaussian kernel,15,tune_06_tilted.jpg,tilted,tomato,green,74.84,71.11,True,0,74.684,71.271,green
+E4 Gaussian kernel,15,tune_06_tilted.jpg,tilted,date,,39.2,21.27,True,0,39.543,23.254,
+E4 Gaussian kernel,15,tune_07_uneven.jpg,uneven,tomato,turning,62.21,57.69,True,0,61.579,56.238,turning
+E4 Gaussian kernel,15,tune_07_uneven.jpg,uneven,tomato,turning,66.67,64.77,True,0,65.845,63.837,turning
+E4 Gaussian kernel,15,tune_07_uneven.jpg,uneven,tomato,turning,71.71,66.2,True,0,71.185,65.771,turning
+E4 Gaussian kernel,15,tune_07_uneven.jpg,uneven,lemon,,75.18,57.05,True,0,74.216,56.181,
+E4 Gaussian kernel,15,tune_08_colored_table.jpg,colored_table,date,,35.71,18.1,True,0,34.76,16.963,
+E4 Gaussian kernel,15,tune_08_colored_table.jpg,colored_table,date,,43.76,23.62,True,0,42.456,22.483,
+E4 Gaussian kernel,15,tune_08_colored_table.jpg,colored_table,date,,34.77,18.23,True,0,33.672,17.192,
+E4 Gaussian kernel,15,tune_08_colored_table.jpg,colored_table,tomato,ripe,63.88,59.57,True,0,64.023,59.444,ripe
+E5 size model,"A flat plane, no undistortion",tune_01_overhead.jpg,overhead,date,,35.21,19.29,True,0,35.304,20.978,
+E5 size model,"A flat plane, no undistortion",tune_01_overhead.jpg,overhead,cucumber,,118.11,31.57,True,0,117.269,31.987,
+E5 size model,"A flat plane, no undistortion",tune_01_overhead.jpg,overhead,date,,41.75,21.4,True,0,41.648,21.94,
+E5 size model,"A flat plane, no undistortion",tune_01_overhead.jpg,overhead,tomato,turning,75.24,74.2,True,0,77.314,75.299,turning
+E5 size model,"A flat plane, no undistortion",tune_02_tilted.jpg,tilted,tomato,turning,64.04,59.56,True,0,69.933,66.301,turning
+E5 size model,"A flat plane, no undistortion",tune_02_tilted.jpg,tilted,lemon,,79.65,60.45,True,0,86.117,62.424,
+E5 size model,"A flat plane, no undistortion",tune_02_tilted.jpg,tilted,cucumber,,140.61,36.68,True,0,148.469,40.211,
+E5 size model,"A flat plane, no undistortion",tune_02_tilted.jpg,tilted,tomato,turning,62.98,58.86,True,0,72.664,60.706,turning
+E5 size model,"A flat plane, no undistortion",tune_03_uneven.jpg,uneven,lemon,,87.91,65.8,True,0,89.14,65.637,
+E5 size model,"A flat plane, no undistortion",tune_03_uneven.jpg,uneven,lemon,,70.27,47.94,True,0,72.33,49.896,
+E5 size model,"A flat plane, no undistortion",tune_03_uneven.jpg,uneven,orange,,77.71,74.85,True,0,81.944,78.243,
+E5 size model,"A flat plane, no undistortion",tune_03_uneven.jpg,uneven,cucumber,,117.6,34.93,True,0,119.604,35.642,
+E5 size model,"A flat plane, no undistortion",tune_04_colored_table.jpg,colored_table,tomato,green,75.65,75.34,True,0,76.458,75.352,green
+E5 size model,"A flat plane, no undistortion",tune_04_colored_table.jpg,colored_table,cucumber,,135.39,37.59,True,0,133.915,37.822,
+E5 size model,"A flat plane, no undistortion",tune_04_colored_table.jpg,colored_table,lemon,,77.7,55.47,True,0,76.604,55.171,
+E5 size model,"A flat plane, no undistortion",tune_04_colored_table.jpg,colored_table,date,,44.81,24.5,True,0,43.854,23.772,
+E5 size model,"A flat plane, no undistortion",tune_05_overhead.jpg,overhead,lemon,,78.58,59.82,True,0,81.909,63.345,
+E5 size model,"A flat plane, no undistortion",tune_05_overhead.jpg,overhead,cucumber,,141.86,34.8,True,0,140.827,35.982,
+E5 size model,"A flat plane, no undistortion",tune_05_overhead.jpg,overhead,date,,33.29,17.43,True,0,31.776,17.683,
+E5 size model,"A flat plane, no undistortion",tune_05_overhead.jpg,overhead,cucumber,,146.37,37.46,True,0,131.466,36.932,
+E5 size model,"A flat plane, no undistortion",tune_06_tilted.jpg,tilted,date,,41.45,24.01,True,0,42.831,23.743,
+E5 size model,"A flat plane, no undistortion",tune_06_tilted.jpg,tilted,date,,38.48,19.33,True,0,39.559,23.521,
+E5 size model,"A flat plane, no undistortion",tune_06_tilted.jpg,tilted,tomato,green,74.84,71.11,True,0,77.004,76.498,green
+E5 size model,"A flat plane, no undistortion",tune_06_tilted.jpg,tilted,date,,39.2,21.27,True,0,38.505,23.212,
+E5 size model,"A flat plane, no undistortion",tune_07_uneven.jpg,uneven,tomato,turning,62.21,57.69,True,0,62.799,57.581,turning
+E5 size model,"A flat plane, no undistortion",tune_07_uneven.jpg,uneven,tomato,turning,66.67,64.77,True,0,71.765,67.321,turning
+E5 size model,"A flat plane, no undistortion",tune_07_uneven.jpg,uneven,tomato,turning,71.71,66.2,True,0,72.547,66.555,turning
+E5 size model,"A flat plane, no undistortion",tune_07_uneven.jpg,uneven,lemon,,75.18,57.05,True,0,78.485,59.022,
+E5 size model,"A flat plane, no undistortion",tune_08_colored_table.jpg,colored_table,date,,35.71,18.1,True,0,34.032,17.018,
+E5 size model,"A flat plane, no undistortion",tune_08_colored_table.jpg,colored_table,date,,43.76,23.62,True,0,43.332,24.145,
+E5 size model,"A flat plane, no undistortion",tune_08_colored_table.jpg,colored_table,date,,34.77,18.23,True,0,32.679,16.637,
+E5 size model,"A flat plane, no undistortion",tune_08_colored_table.jpg,colored_table,tomato,ripe,63.88,59.57,True,0,66.681,61.669,ripe
+E5 size model,B flat plane,tune_01_overhead.jpg,overhead,date,,35.21,19.29,True,0,35.241,22.259,
+E5 size model,B flat plane,tune_01_overhead.jpg,overhead,cucumber,,118.11,31.57,True,0,121.554,35.85,
+E5 size model,B flat plane,tune_01_overhead.jpg,overhead,date,,41.75,21.4,True,0,42.906,22.551,
+E5 size model,B flat plane,tune_01_overhead.jpg,overhead,tomato,turning,75.24,74.2,True,0,85.298,80.443,turning
+E5 size model,B flat plane,tune_02_tilted.jpg,tilted,tomato,turning,64.04,59.56,True,0,77.487,68.326,turning
+E5 size model,B flat plane,tune_02_tilted.jpg,tilted,lemon,,79.65,60.45,True,0,98.498,64.363,
+E5 size model,B flat plane,tune_02_tilted.jpg,tilted,cucumber,,140.61,36.68,True,0,146.918,39.507,
+E5 size model,B flat plane,tune_02_tilted.jpg,tilted,tomato,turning,62.98,58.86,True,0,84.103,63.079,turning
+E5 size model,B flat plane,tune_03_uneven.jpg,uneven,lemon,,87.91,65.8,True,0,93.467,71.39,
+E5 size model,B flat plane,tune_03_uneven.jpg,uneven,lemon,,70.27,47.94,True,0,73.209,53.38,
+E5 size model,B flat plane,tune_03_uneven.jpg,uneven,orange,,77.71,74.85,True,0,85.473,83.937,
+E5 size model,B flat plane,tune_03_uneven.jpg,uneven,cucumber,,117.6,34.93,True,0,120.99,35.943,
+E5 size model,B flat plane,tune_04_colored_table.jpg,colored_table,tomato,green,75.65,75.34,True,0,82.351,82.188,green
+E5 size model,B flat plane,tune_04_colored_table.jpg,colored_table,cucumber,,135.39,37.59,True,0,140.385,38.461,
+E5 size model,B flat plane,tune_04_colored_table.jpg,colored_table,lemon,,77.7,55.47,True,0,81.296,63.384,
+E5 size model,B flat plane,tune_04_colored_table.jpg,colored_table,date,,44.81,24.5,True,0,44.503,25.336,
+E5 size model,B flat plane,tune_05_overhead.jpg,overhead,lemon,,78.58,59.82,True,0,86.182,64.699,
+E5 size model,B flat plane,tune_05_overhead.jpg,overhead,cucumber,,141.86,34.8,True,0,147.153,38.853,
+E5 size model,B flat plane,tune_05_overhead.jpg,overhead,date,,33.29,17.43,True,0,34.557,20.084,
+E5 size model,B flat plane,tune_05_overhead.jpg,overhead,cucumber,,146.37,37.46,True,0,154.48,39.772,
+E5 size model,B flat plane,tune_06_tilted.jpg,tilted,date,,41.45,24.01,True,0,43.267,25.428,
+E5 size model,B flat plane,tune_06_tilted.jpg,tilted,date,,38.48,19.33,True,0,39.25,23.658,
+E5 size model,B flat plane,tune_06_tilted.jpg,tilted,tomato,green,74.84,71.11,True,0,81.426,77.434,green
+E5 size model,B flat plane,tune_06_tilted.jpg,tilted,date,,39.2,21.27,True,0,39.968,23.869,
+E5 size model,B flat plane,tune_07_uneven.jpg,uneven,tomato,turning,62.21,57.69,True,0,65.286,60.686,turning
+E5 size model,B flat plane,tune_07_uneven.jpg,uneven,tomato,turning,66.67,64.77,True,0,72.754,68.961,turning
+E5 size model,B flat plane,tune_07_uneven.jpg,uneven,tomato,turning,71.71,66.2,True,0,76.67,72.595,turning
+E5 size model,B flat plane,tune_07_uneven.jpg,uneven,lemon,,75.18,57.05,True,0,79.129,61.238,
+E5 size model,B flat plane,tune_08_colored_table.jpg,colored_table,date,,35.71,18.1,True,0,35.991,18.517,
+E5 size model,B flat plane,tune_08_colored_table.jpg,colored_table,date,,43.76,23.62,True,0,44.674,25.404,
+E5 size model,B flat plane,tune_08_colored_table.jpg,colored_table,date,,34.77,18.23,True,0,35.434,19.701,
+E5 size model,B flat plane,tune_08_colored_table.jpg,colored_table,tomato,ripe,63.88,59.57,True,0,68.746,65.596,ripe
+E5 size model,C height formula,tune_01_overhead.jpg,overhead,date,,35.21,19.29,True,0,34.574,21.838,
+E5 size model,C height formula,tune_01_overhead.jpg,overhead,cucumber,,118.11,31.57,True,0,117.869,34.764,
+E5 size model,C height formula,tune_01_overhead.jpg,overhead,date,,41.75,21.4,True,0,42.083,22.118,
+E5 size model,C height formula,tune_01_overhead.jpg,overhead,tomato,turning,75.24,74.2,True,0,79.609,75.077,turning
+E5 size model,C height formula,tune_02_tilted.jpg,tilted,tomato,turning,64.04,59.56,True,0,72.084,63.562,turning
+E5 size model,C height formula,tune_02_tilted.jpg,tilted,lemon,,79.65,60.45,True,0,92.014,60.126,
+E5 size model,C height formula,tune_02_tilted.jpg,tilted,cucumber,,140.61,36.68,True,0,140.901,37.889,
+E5 size model,C height formula,tune_02_tilted.jpg,tilted,tomato,turning,62.98,58.86,True,0,78.674,59.007,turning
+E5 size model,C height formula,tune_03_uneven.jpg,uneven,lemon,,87.91,65.8,True,0,87.167,66.579,
+E5 size model,C height formula,tune_03_uneven.jpg,uneven,lemon,,70.27,47.94,True,0,69.486,50.665,
+E5 size model,C height formula,tune_03_uneven.jpg,uneven,orange,,77.71,74.85,True,0,78.743,77.328,
+E5 size model,C height formula,tune_03_uneven.jpg,uneven,cucumber,,117.6,34.93,True,0,116.811,34.701,
+E5 size model,C height formula,tune_04_colored_table.jpg,colored_table,tomato,green,75.65,75.34,True,0,75.527,75.378,green
+E5 size model,C height formula,tune_04_colored_table.jpg,colored_table,cucumber,,135.39,37.59,True,0,134.811,36.934,
+E5 size model,C height formula,tune_04_colored_table.jpg,colored_table,lemon,,77.7,55.47,True,0,76.047,59.291,
+E5 size model,C height formula,tune_04_colored_table.jpg,colored_table,date,,44.81,24.5,True,0,43.331,24.669,
+E5 size model,C height formula,tune_05_overhead.jpg,overhead,lemon,,78.58,59.82,True,0,80.286,60.272,
+E5 size model,C height formula,tune_05_overhead.jpg,overhead,cucumber,,141.86,34.8,True,0,141.018,37.234,
+E5 size model,C height formula,tune_05_overhead.jpg,overhead,date,,33.29,17.43,True,0,33.804,19.646,
+E5 size model,C height formula,tune_05_overhead.jpg,overhead,cucumber,,146.37,37.46,True,0,147.891,38.076,
+E5 size model,C height formula,tune_06_tilted.jpg,tilted,date,,41.45,24.01,True,0,42.183,24.79,
+E5 size model,C height formula,tune_06_tilted.jpg,tilted,date,,38.48,19.33,True,0,38.334,23.105,
+E5 size model,C height formula,tune_06_tilted.jpg,tilted,tomato,green,74.84,71.11,True,0,75.373,71.678,green
+E5 size model,C height formula,tune_06_tilted.jpg,tilted,date,,39.2,21.27,True,0,39.027,23.307,
+E5 size model,C height formula,tune_07_uneven.jpg,uneven,tomato,turning,62.21,57.69,True,0,61.956,57.59,turning
+E5 size model,C height formula,tune_07_uneven.jpg,uneven,tomato,turning,66.67,64.77,True,0,68.552,64.978,turning
+E5 size model,C height formula,tune_07_uneven.jpg,uneven,tomato,turning,71.71,66.2,True,0,72.015,68.188,turning
+E5 size model,C height formula,tune_07_uneven.jpg,uneven,lemon,,75.18,57.05,True,0,75.057,58.086,
+E5 size model,C height formula,tune_08_colored_table.jpg,colored_table,date,,35.71,18.1,True,0,35.224,18.123,
+E5 size model,C height formula,tune_08_colored_table.jpg,colored_table,date,,43.76,23.62,True,0,43.373,24.664,
+E5 size model,C height formula,tune_08_colored_table.jpg,colored_table,date,,34.77,18.23,True,0,34.631,19.254,
+E5 size model,C height formula,tune_08_colored_table.jpg,colored_table,tomato,ripe,63.88,59.57,True,0,63.697,60.778,ripe
+E5 size model,D 3D ellipsoid fit,tune_01_overhead.jpg,overhead,date,,35.21,19.29,True,0,34.9,20.085,
+E5 size model,D 3D ellipsoid fit,tune_01_overhead.jpg,overhead,cucumber,,118.11,31.57,True,0,117.881,31.694,
+E5 size model,D 3D ellipsoid fit,tune_01_overhead.jpg,overhead,date,,41.75,21.4,True,0,41.638,21.893,
+E5 size model,D 3D ellipsoid fit,tune_01_overhead.jpg,overhead,tomato,turning,75.24,74.2,True,0,75.158,74.252,turning
+E5 size model,D 3D ellipsoid fit,tune_02_tilted.jpg,tilted,tomato,turning,64.04,59.56,True,0,63.041,58.407,turning
+E5 size model,D 3D ellipsoid fit,tune_02_tilted.jpg,tilted,lemon,,79.65,60.45,True,0,80.711,59.855,
+E5 size model,D 3D ellipsoid fit,tune_02_tilted.jpg,tilted,cucumber,,140.61,36.68,True,0,140.607,36.772,
+E5 size model,D 3D ellipsoid fit,tune_02_tilted.jpg,tilted,tomato,turning,62.98,58.86,True,0,64.284,58.485,turning
+E5 size model,D 3D ellipsoid fit,tune_03_uneven.jpg,uneven,lemon,,87.91,65.8,True,0,86.85,64.543,
+E5 size model,D 3D ellipsoid fit,tune_03_uneven.jpg,uneven,lemon,,70.27,47.94,True,0,69.343,47.548,
+E5 size model,D 3D ellipsoid fit,tune_03_uneven.jpg,uneven,orange,,77.71,74.85,True,0,77.33,74.337,
+E5 size model,D 3D ellipsoid fit,tune_03_uneven.jpg,uneven,cucumber,,117.6,34.93,True,0,116.568,34.35,
+E5 size model,D 3D ellipsoid fit,tune_04_colored_table.jpg,colored_table,tomato,green,75.65,75.34,True,0,74.004,73.712,green
+E5 size model,D 3D ellipsoid fit,tune_04_colored_table.jpg,colored_table,cucumber,,135.39,37.59,True,0,133.998,36.589,
+E5 size model,D 3D ellipsoid fit,tune_04_colored_table.jpg,colored_table,lemon,,77.7,55.47,True,0,76.302,54.52,
+E5 size model,D 3D ellipsoid fit,tune_04_colored_table.jpg,colored_table,date,,44.81,24.5,True,0,43.361,23.412,
+E5 size model,D 3D ellipsoid fit,tune_05_overhead.jpg,overhead,lemon,,78.58,59.82,True,0,79.06,59.929,
+E5 size model,D 3D ellipsoid fit,tune_05_overhead.jpg,overhead,cucumber,,141.86,34.8,True,0,140.825,35.059,
+E5 size model,D 3D ellipsoid fit,tune_05_overhead.jpg,overhead,date,,33.29,17.43,True,0,33.621,17.767,
+E5 size model,D 3D ellipsoid fit,tune_05_overhead.jpg,overhead,cucumber,,146.37,37.46,True,0,146.963,37.683,
+E5 size model,D 3D ellipsoid fit,tune_06_tilted.jpg,tilted,date,,41.45,24.01,True,0,41.845,24.144,
+E5 size model,D 3D ellipsoid fit,tune_06_tilted.jpg,tilted,date,,38.48,19.33,True,0,37.703,21.056,
+E5 size model,D 3D ellipsoid fit,tune_06_tilted.jpg,tilted,tomato,green,74.84,71.11,True,0,74.632,70.98,green
+E5 size model,D 3D ellipsoid fit,tune_06_tilted.jpg,tilted,date,,39.2,21.27,True,0,39.152,22.449,
+E5 size model,D 3D ellipsoid fit,tune_07_uneven.jpg,uneven,tomato,turning,62.21,57.69,True,0,61.677,56.923,turning
+E5 size model,D 3D ellipsoid fit,tune_07_uneven.jpg,uneven,tomato,turning,66.67,64.77,True,0,66.104,64.177,turning
+E5 size model,D 3D ellipsoid fit,tune_07_uneven.jpg,uneven,tomato,turning,71.71,66.2,True,0,71.41,66.038,turning
+E5 size model,D 3D ellipsoid fit,tune_07_uneven.jpg,uneven,lemon,,75.18,57.05,True,0,74.656,56.587,
+E5 size model,D 3D ellipsoid fit,tune_08_colored_table.jpg,colored_table,date,,35.71,18.1,True,0,35.088,17.421,
+E5 size model,D 3D ellipsoid fit,tune_08_colored_table.jpg,colored_table,date,,43.76,23.62,True,0,43.05,22.925,
+E5 size model,D 3D ellipsoid fit,tune_08_colored_table.jpg,colored_table,date,,34.77,18.23,True,0,34.261,17.584,
+E5 size model,D 3D ellipsoid fit,tune_08_colored_table.jpg,colored_table,tomato,ripe,63.88,59.57,True,0,63.992,59.59,ripe

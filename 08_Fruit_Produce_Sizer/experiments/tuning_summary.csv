@@ -1,0 +1,22 @@
+experiment,value,items,found,MAE_length_mm,MAE_width_mm,length_error_percent,width_error_percent,width_bias_mm,worst_mm
+E1 segmentation,gray_otsu,32,0.656,54.53,7.599,72.903,13.131,-6.568,1088.869
+E1 segmentation,color_otsu,32,1.0,0.66,0.6,1.015,1.843,-0.254,1.726
+E1 segmentation,grabcut,32,1.0,0.934,1.182,1.55,3.998,1.07,5.217
+E2 brightness weight,0,32,0.875,1.784,3.174,3.13,8.944,-3.161,15.939
+E2 brightness weight,0.1,32,1.0,2.209,2.805,4.523,10.507,-2.794,9.525
+E2 brightness weight,0.3,32,1.0,0.847,0.785,1.398,2.192,-0.774,2.148
+E2 brightness weight,0.6,32,1.0,0.66,0.6,1.015,1.843,-0.254,1.726
+E2 brightness weight,1.0,32,0.938,0.997,0.918,1.5,3.123,0.454,5.035
+E3 opening kernel,3,32,1.0,0.654,0.601,1.005,1.856,-0.25,1.853
+E3 opening kernel,5,32,1.0,0.66,0.605,1.01,1.874,-0.247,1.922
+E3 opening kernel,9,32,1.0,0.66,0.6,1.015,1.843,-0.254,1.726
+E3 opening kernel,15,32,1.0,0.656,0.592,1.009,1.788,-0.267,1.649
+E3 opening kernel,25,32,1.0,0.724,0.552,1.151,1.567,-0.338,1.657
+E4 Gaussian kernel,3,32,1.0,0.66,0.6,1.015,1.843,-0.254,1.726
+E4 Gaussian kernel,5,32,1.0,0.692,0.618,1.067,1.945,-0.244,1.839
+E4 Gaussian kernel,9,32,1.0,0.784,0.734,1.219,2.38,-0.208,2.023
+E4 Gaussian kernel,15,32,1.0,0.96,0.944,1.487,3.104,-0.182,2.76
+E5 size model,"A flat plane, no undistortion",32,1.0,2.806,1.653,3.756,4.272,1.355,14.904
+E5 size model,B flat plane,32,1.0,5.208,4.0,6.925,9.066,4.0,21.123
+E5 size model,C height formula,32,1.0,1.846,1.357,2.725,4.114,1.275,15.694
+E5 size model,D 3D ellipsoid fit,32,1.0,0.66,0.6,1.015,1.843,-0.254,1.726

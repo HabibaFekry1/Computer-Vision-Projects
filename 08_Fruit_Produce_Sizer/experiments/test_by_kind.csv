@@ -1,0 +1,6 @@
+kind,items,found,MAE_length_mm,MAE_width_mm,length_error_percent,width_error_percent,width_bias_mm,worst_mm
+cucumber,8,1.0,0.49,0.387,0.379,1.095,-0.381,1.552
+date,13,1.0,0.904,0.607,2.345,3.026,-0.456,3.448
+orange,15,1.0,0.497,0.579,0.667,0.798,-0.463,1.598
+lemon,14,1.0,0.38,0.458,0.467,0.782,-0.386,0.869
+tomato,14,1.0,0.573,0.677,0.821,1.029,-0.677,1.581

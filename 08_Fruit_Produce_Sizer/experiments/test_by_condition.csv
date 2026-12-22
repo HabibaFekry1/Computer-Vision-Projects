@@ -1,0 +1,5 @@
+condition,items,found,MAE_length_mm,MAE_width_mm,length_error_percent,width_error_percent,width_bias_mm,worst_mm
+overhead,16,1.0,0.372,0.377,0.576,0.674,-0.319,1.162
+tilted,16,1.0,0.292,0.379,0.445,0.737,-0.252,0.884
+uneven,16,1.0,0.613,0.57,0.906,0.998,-0.458,1.598
+colored_table,16,1.0,1.003,0.896,1.92,2.929,-0.896,3.448
