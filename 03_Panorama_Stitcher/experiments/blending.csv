@@ -1,0 +1,13 @@
+series,exposure_correction,blending,seam_visibility
+boat,False,none,1.194
+boat,False,feather,0.045
+boat,False,multiband,-0.064
+boat,True,none,0.825
+boat,True,feather,0.039
+boat,True,multiband,-0.067
+budapest,False,none,3.455
+budapest,False,feather,-0.207
+budapest,False,multiband,-0.352
+budapest,True,none,3.348
+budapest,True,feather,-0.213
+budapest,True,multiband,-0.365

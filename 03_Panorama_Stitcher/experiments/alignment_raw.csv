@@ -1,0 +1,262 @@
+experiment,value,source,seed,photos_linked,seconds,matches,inlier_ratio,inlier_rmse,true_error,success
+E1 detector,sift,notebook,0,4,0.4406,211.3333,0.8772,0.3998,0.0693,True
+E1 detector,sift,notebook,1,4,0.3483,198.3333,0.9212,0.399,0.0786,True
+E1 detector,sift,notebook,2,4,0.3625,181.3333,0.8968,0.4272,0.1025,True
+E1 detector,sift,notes,100,4,1.4727,660.6667,0.8979,0.389,0.0518,True
+E1 detector,sift,notes,101,4,1.5145,834.0,0.8936,0.2863,0.034,True
+E1 detector,sift,notes,102,4,1.4479,809.3333,0.8798,0.3169,0.0425,True
+E1 detector,sift,tricks,200,4,0.6512,295.6667,0.8872,0.298,0.0536,True
+E1 detector,sift,tricks,201,4,0.7232,350.6667,0.8886,0.2809,0.0403,True
+E1 detector,sift,tricks,202,4,0.829,340.3333,0.8819,0.3627,0.0618,True
+E1 detector,orb,notebook,0,4,0.129,202.3333,0.9386,1.0041,0.6665,True
+E1 detector,orb,notebook,1,4,0.1267,212.3333,0.9481,1.0255,1.0169,True
+E1 detector,orb,notebook,2,4,0.0927,173.6667,0.9042,0.9479,2.204,False
+E1 detector,orb,notes,100,4,1.018,428.3333,0.9005,1.0336,0.5701,True
+E1 detector,orb,notes,101,4,0.9921,485.0,0.9077,0.9672,0.2631,True
+E1 detector,orb,notes,102,4,0.989,548.0,0.9043,0.9385,0.1583,True
+E1 detector,orb,tricks,200,4,0.4407,387.3333,0.9497,1.0413,2.5252,False
+E1 detector,orb,tricks,201,4,0.6251,458.0,0.8663,1.0826,0.7205,True
+E1 detector,orb,tricks,202,4,0.5407,390.3333,0.8123,1.0608,1.1506,True
+E2 ratio test,0.5,notebook,0,4,0.3607,143.6667,0.9592,0.3503,0.0888,True
+E2 ratio test,0.5,notebook,1,4,0.3511,149.6667,0.9822,0.3401,0.0747,True
+E2 ratio test,0.5,notebook,2,4,0.3307,121.3333,0.9769,0.4158,0.1091,True
+E2 ratio test,0.5,notes,100,4,1.1341,400.0,0.9919,0.3534,0.0673,True
+E2 ratio test,0.5,notes,101,4,1.2337,623.0,0.9947,0.255,0.0389,True
+E2 ratio test,0.5,notes,102,4,1.3185,573.6667,0.9932,0.2883,0.0348,True
+E2 ratio test,0.5,tricks,200,4,0.5321,208.6667,1.0,0.231,0.057,True
+E2 ratio test,0.5,tricks,201,4,0.6035,253.6667,0.9904,0.2546,0.0476,True
+E2 ratio test,0.5,tricks,202,4,0.5908,207.3333,0.99,0.3548,0.0767,True
+E2 ratio test,0.6,notebook,0,4,0.3911,170.0,0.9413,0.3713,0.0764,True
+E2 ratio test,0.6,notebook,1,4,0.3494,167.3333,0.9821,0.3893,0.0689,True
+E2 ratio test,0.6,notebook,2,4,0.3235,148.6667,0.9392,0.4289,0.1297,True
+E2 ratio test,0.6,notes,100,4,1.3184,506.0,0.9745,0.3828,0.0679,True
+E2 ratio test,0.6,notes,101,4,1.4889,704.3333,0.9767,0.274,0.0391,True
+E2 ratio test,0.6,notes,102,4,1.3164,666.3333,0.9739,0.3083,0.0433,True
+E2 ratio test,0.6,tricks,200,4,0.5099,240.6667,0.9867,0.2584,0.0568,True
+E2 ratio test,0.6,tricks,201,4,0.5925,295.6667,0.982,0.2667,0.0502,True
+E2 ratio test,0.6,tricks,202,4,0.6042,261.6667,0.9789,0.3558,0.0674,True
+E2 ratio test,0.7,notebook,0,4,0.4126,195.0,0.9057,0.3989,0.0636,True
+E2 ratio test,0.7,notebook,1,4,0.3529,187.0,0.9475,0.3963,0.0624,True
+E2 ratio test,0.7,notebook,2,4,0.3281,170.3333,0.9138,0.4229,0.112,True
+E2 ratio test,0.7,notes,100,4,1.3784,599.0,0.9392,0.3878,0.0608,True
+E2 ratio test,0.7,notes,101,4,1.5352,775.6667,0.9354,0.2816,0.0351,True
+E2 ratio test,0.7,notes,102,4,1.4322,751.3333,0.9228,0.3156,0.0438,True
+E2 ratio test,0.7,tricks,200,4,0.5766,273.6667,0.9429,0.2907,0.0517,True
+E2 ratio test,0.7,tricks,201,4,0.6143,323.0,0.9584,0.278,0.0418,True
+E2 ratio test,0.7,tricks,202,4,0.6272,316.6667,0.9287,0.3464,0.0613,True
+E2 ratio test,0.75,notebook,0,4,0.4174,211.3333,0.8772,0.3998,0.0693,True
+E2 ratio test,0.75,notebook,1,4,0.3491,198.3333,0.9212,0.399,0.0786,True
+E2 ratio test,0.75,notebook,2,4,0.3196,181.3333,0.8968,0.4272,0.1025,True
+E2 ratio test,0.75,notes,100,4,1.4341,660.6667,0.8979,0.389,0.0518,True
+E2 ratio test,0.75,notes,101,4,1.5197,834.0,0.8936,0.2863,0.034,True
+E2 ratio test,0.75,notes,102,4,1.4426,809.3333,0.8798,0.3169,0.0425,True
+E2 ratio test,0.75,tricks,200,4,0.6455,295.6667,0.8872,0.298,0.0536,True
+E2 ratio test,0.75,tricks,201,4,0.6937,350.6667,0.8886,0.2809,0.0403,True
+E2 ratio test,0.75,tricks,202,4,0.7681,340.3333,0.8819,0.3627,0.0618,True
+E2 ratio test,0.8,notebook,0,4,0.5293,225.0,0.8393,0.3985,0.0664,True
+E2 ratio test,0.8,notebook,1,4,0.3924,212.3333,0.8819,0.4046,0.07,True
+E2 ratio test,0.8,notebook,2,4,0.3832,199.3333,0.8521,0.4261,0.1007,True
+E2 ratio test,0.8,notes,100,4,1.3925,727.3333,0.8473,0.3896,0.0525,True
+E2 ratio test,0.8,notes,101,4,1.4653,912.0,0.8346,0.3135,0.043,True
+E2 ratio test,0.8,notes,102,4,1.411,888.6667,0.8232,0.3353,0.0421,True
+E2 ratio test,0.8,tricks,200,4,0.7204,326.3333,0.8269,0.3003,0.052,True
+E2 ratio test,0.8,tricks,201,4,0.8,386.6667,0.8226,0.2811,0.0436,True
+E2 ratio test,0.8,tricks,202,4,0.8307,380.0,0.8151,0.3535,0.0561,True
+E2 ratio test,0.9,notebook,0,4,0.6236,284.0,0.6975,0.4071,0.067,True
+E2 ratio test,0.9,notebook,1,4,0.5831,264.3333,0.7466,0.4326,0.0747,True
+E2 ratio test,0.9,notebook,2,4,0.5662,255.6667,0.6972,0.4674,0.0829,True
+E2 ratio test,0.9,notes,100,4,1.473,974.6667,0.6698,0.4048,0.0507,True
+E2 ratio test,0.9,notes,101,4,1.5291,1155.3333,0.6737,0.3239,0.0423,True
+E2 ratio test,0.9,notes,102,4,1.5708,1152.3333,0.6546,0.341,0.0388,True
+E2 ratio test,0.9,tricks,200,4,0.8158,434.6667,0.6268,0.3146,0.0458,True
+E2 ratio test,0.9,tricks,201,4,1.0303,520.0,0.5976,0.3012,0.0405,True
+E2 ratio test,0.9,tricks,202,4,0.864,514.3333,0.6102,0.3693,0.0633,True
+E2 ratio test,0.99,notebook,0,4,0.6317,424.6667,0.4757,0.4096,0.0665,True
+E2 ratio test,0.99,notebook,1,4,0.5999,393.0,0.5195,0.4354,0.081,True
+E2 ratio test,0.99,notebook,2,4,0.5761,381.3333,0.4817,0.4779,0.086,True
+E2 ratio test,0.99,notes,100,4,1.4314,1478.6667,0.4568,0.417,0.0486,True
+E2 ratio test,0.99,notes,101,4,1.7142,1594.0,0.5004,0.3331,0.0461,True
+E2 ratio test,0.99,notes,102,4,1.5308,1576.0,0.4859,0.3446,0.0377,True
+E2 ratio test,0.99,tricks,200,4,0.8183,666.6667,0.4186,0.336,0.0454,True
+E2 ratio test,0.99,tricks,201,3,0.8658,991.5,0.4743,0.3057,,False
+E2 ratio test,0.99,tricks,202,3,0.8471,1038.5,0.4481,0.4166,,False
+E3 RANSAC threshold,0.5,notebook,0,4,0.4687,211.3333,0.7256,0.2469,0.1551,True
+E3 RANSAC threshold,0.5,notebook,1,4,0.3593,198.3333,0.7956,0.2388,0.1,True
+E3 RANSAC threshold,0.5,notebook,2,4,0.3324,181.3333,0.7339,0.2407,0.1418,True
+E3 RANSAC threshold,0.5,notes,100,4,1.4474,660.6667,0.7778,0.2349,0.0963,True
+E3 RANSAC threshold,0.5,notes,101,4,1.4986,834.0,0.835,0.2005,0.0524,True
+E3 RANSAC threshold,0.5,notes,102,4,1.4534,809.3333,0.8235,0.2048,0.0413,True
+E3 RANSAC threshold,0.5,tricks,200,4,0.6178,295.6667,0.8095,0.2104,0.0696,True
+E3 RANSAC threshold,0.5,tricks,201,4,0.8234,350.6667,0.8173,0.2128,0.0691,True
+E3 RANSAC threshold,0.5,tricks,202,4,0.875,340.3333,0.7966,0.2294,0.0835,True
+E3 RANSAC threshold,1,notebook,0,4,0.4651,211.3333,0.8578,0.3357,0.0952,True
+E3 RANSAC threshold,1,notebook,1,4,0.3547,198.3333,0.9039,0.3414,0.1436,True
+E3 RANSAC threshold,1,notebook,2,4,0.3403,181.3333,0.863,0.328,0.1144,True
+E3 RANSAC threshold,1,notes,100,4,1.5085,660.6667,0.8766,0.3144,0.0568,True
+E3 RANSAC threshold,1,notes,101,4,1.4832,834.0,0.8844,0.2481,0.0444,True
+E3 RANSAC threshold,1,notes,102,4,1.4372,809.3333,0.8714,0.2586,0.0416,True
+E3 RANSAC threshold,1,tricks,200,4,0.6121,295.6667,0.8778,0.2704,0.054,True
+E3 RANSAC threshold,1,tricks,201,4,0.7355,350.6667,0.8838,0.2667,0.0445,True
+E3 RANSAC threshold,1,tricks,202,4,0.7984,340.3333,0.8644,0.2808,0.0759,True
+E3 RANSAC threshold,3,notebook,0,4,0.4389,211.3333,0.8772,0.3998,0.0693,True
+E3 RANSAC threshold,3,notebook,1,4,0.3551,198.3333,0.9212,0.399,0.0786,True
+E3 RANSAC threshold,3,notebook,2,4,0.3464,181.3333,0.8968,0.4272,0.1025,True
+E3 RANSAC threshold,3,notes,100,4,1.3952,660.6667,0.8979,0.389,0.0518,True
+E3 RANSAC threshold,3,notes,101,4,1.516,834.0,0.8936,0.2863,0.034,True
+E3 RANSAC threshold,3,notes,102,4,1.4078,809.3333,0.8798,0.3169,0.0425,True
+E3 RANSAC threshold,3,tricks,200,4,0.6168,295.6667,0.8872,0.298,0.0536,True
+E3 RANSAC threshold,3,tricks,201,4,0.6926,350.6667,0.8886,0.2809,0.0403,True
+E3 RANSAC threshold,3,tricks,202,4,0.7509,340.3333,0.8819,0.3627,0.0618,True
+E3 RANSAC threshold,5,notebook,0,4,0.4253,211.3333,0.8772,0.3996,0.0663,True
+E3 RANSAC threshold,5,notebook,1,4,0.3475,198.3333,0.9212,0.3984,0.0761,True
+E3 RANSAC threshold,5,notebook,2,4,0.3283,181.3333,0.8997,0.4703,0.1032,True
+E3 RANSAC threshold,5,notes,100,4,1.43,660.6667,0.8998,0.4238,0.0543,True
+E3 RANSAC threshold,5,notes,101,4,1.4743,834.0,0.895,0.315,0.0371,True
+E3 RANSAC threshold,5,notes,102,4,1.3949,809.3333,0.8803,0.3257,0.0425,True
+E3 RANSAC threshold,5,tricks,200,4,0.5974,295.6667,0.8872,0.298,0.0533,True
+E3 RANSAC threshold,5,tricks,201,4,0.6576,350.6667,0.8894,0.3136,0.0406,True
+E3 RANSAC threshold,5,tricks,202,4,0.7607,340.3333,0.8833,0.3821,0.0676,True
+E3 RANSAC threshold,10,notebook,0,4,0.3794,211.3333,0.8772,0.3995,0.0641,True
+E3 RANSAC threshold,10,notebook,1,4,0.3393,198.3333,0.9306,0.7917,0.1353,True
+E3 RANSAC threshold,10,notebook,2,4,0.3703,181.3333,0.9012,0.52,0.1067,True
+E3 RANSAC threshold,10,notes,100,4,1.3819,660.6667,0.9004,0.4732,0.054,True
+E3 RANSAC threshold,10,notes,101,4,1.4816,834.0,0.8955,0.3429,0.0359,True
+E3 RANSAC threshold,10,notes,102,4,1.3799,809.3333,0.8803,0.3257,0.0425,True
+E3 RANSAC threshold,10,tricks,200,4,0.5964,295.6667,0.8881,0.3666,0.0653,True
+E3 RANSAC threshold,10,tricks,201,4,0.6531,350.6667,0.8894,0.3136,0.0406,True
+E3 RANSAC threshold,10,tricks,202,4,0.7743,340.3333,0.884,0.4181,0.0747,True
+E3 RANSAC threshold,25,notebook,0,4,0.3939,211.3333,0.884,1.253,0.1815,True
+E3 RANSAC threshold,25,notebook,1,4,0.3469,198.3333,0.9306,0.7917,0.134,True
+E3 RANSAC threshold,25,notebook,2,4,0.3283,181.3333,0.9056,1.4798,0.2139,True
+E3 RANSAC threshold,25,notes,100,4,1.4192,660.6667,0.9004,0.4732,0.054,True
+E3 RANSAC threshold,25,notes,101,4,1.5147,834.0,0.8955,0.3442,0.045,True
+E3 RANSAC threshold,25,notes,102,4,1.4918,809.3333,0.8808,0.5112,0.045,True
+E3 RANSAC threshold,25,tricks,200,4,0.5744,295.6667,0.8881,0.3666,0.0653,True
+E3 RANSAC threshold,25,tricks,201,4,0.6375,350.6667,0.8894,0.3136,0.0406,True
+E3 RANSAC threshold,25,tricks,202,4,0.7162,340.3333,0.8848,0.6284,0.0904,True
+"E4 overlap, sift",0.1,notebook,0,2,0.2462,47.0,0.6809,0.3424,,False
+"E4 overlap, sift",0.1,notebook,1,2,0.2592,52.0,0.6923,0.3787,,False
+"E4 overlap, sift",0.1,notebook,2,2,0.2292,48.0,0.8125,0.4836,,False
+"E4 overlap, sift",0.1,notes,100,2,1.0278,104.0,0.6154,0.4426,,False
+"E4 overlap, sift",0.1,notes,101,4,1.0289,237.0,0.5452,0.283,0.1056,True
+"E4 overlap, sift",0.1,notes,102,4,1.0774,254.6667,0.517,0.3105,0.1302,True
+"E4 overlap, sift",0.1,tricks,200,2,0.5774,107.0,0.5981,0.4044,,False
+"E4 overlap, sift",0.1,tricks,201,3,0.5665,179.0,0.6928,0.2623,,False
+"E4 overlap, sift",0.1,tricks,202,4,0.5656,118.3333,0.6145,0.3204,1.8193,False
+"E4 overlap, sift",0.2,notebook,0,2,0.2646,58.0,0.8277,0.333,,False
+"E4 overlap, sift",0.2,notebook,1,3,0.247,83.0,0.6834,0.4041,,False
+"E4 overlap, sift",0.2,notebook,2,2,0.2376,59.0,0.8667,0.4471,,False
+"E4 overlap, sift",0.2,notes,100,4,1.0454,272.3333,0.6978,0.326,0.1175,True
+"E4 overlap, sift",0.2,notes,101,4,1.1017,350.0,0.6317,0.3223,0.0688,True
+"E4 overlap, sift",0.2,notes,102,4,1.073,353.0,0.6901,0.3004,0.0632,True
+"E4 overlap, sift",0.2,tricks,200,4,0.5286,163.0,0.8098,0.303,0.0993,True
+"E4 overlap, sift",0.2,tricks,201,4,0.6173,180.3333,0.7875,0.3172,0.1119,True
+"E4 overlap, sift",0.2,tricks,202,4,0.5837,168.6667,0.771,0.3999,0.209,True
+"E4 overlap, sift",0.3,notebook,0,4,0.316,115.6667,0.8267,0.4451,0.1403,True
+"E4 overlap, sift",0.3,notebook,1,4,0.2785,117.0,0.8798,0.3943,0.1055,True
+"E4 overlap, sift",0.3,notebook,2,4,0.2729,105.3333,0.8379,0.4808,0.1783,True
+"E4 overlap, sift",0.3,notes,100,4,1.1749,429.6667,0.8343,0.3782,0.0528,True
+"E4 overlap, sift",0.3,notes,101,4,1.2637,580.0,0.8263,0.2779,0.0389,True
+"E4 overlap, sift",0.3,notes,102,4,1.3668,629.6667,0.8083,0.3013,0.0443,True
+"E4 overlap, sift",0.3,tricks,200,4,0.6322,186.6667,0.8522,0.2958,0.0778,True
+"E4 overlap, sift",0.3,tricks,201,4,0.6175,230.0,0.8199,0.2982,0.0671,True
+"E4 overlap, sift",0.3,tricks,202,4,0.6173,217.0,0.826,0.4012,0.144,True
+"E4 overlap, sift",0.4,notebook,0,4,0.4093,211.3333,0.8772,0.3998,0.0693,True
+"E4 overlap, sift",0.4,notebook,1,4,0.3363,198.3333,0.9212,0.399,0.0786,True
+"E4 overlap, sift",0.4,notebook,2,4,0.3279,181.3333,0.8968,0.4272,0.1025,True
+"E4 overlap, sift",0.4,notes,100,4,1.4941,660.6667,0.8979,0.389,0.0518,True
+"E4 overlap, sift",0.4,notes,101,4,1.5078,834.0,0.8936,0.2863,0.034,True
+"E4 overlap, sift",0.4,notes,102,4,1.4585,809.3333,0.8798,0.3169,0.0425,True
+"E4 overlap, sift",0.4,tricks,200,4,0.6458,295.6667,0.8872,0.298,0.0536,True
+"E4 overlap, sift",0.4,tricks,201,4,0.7,350.6667,0.8886,0.2809,0.0403,True
+"E4 overlap, sift",0.4,tricks,202,4,0.7947,340.3333,0.8819,0.3627,0.0618,True
+"E4 overlap, sift",0.6,notebook,0,4,0.8449,633.6667,0.9298,0.3768,0.0309,True
+"E4 overlap, sift",0.6,notebook,1,4,0.7187,600.6667,0.9497,0.3785,0.0564,True
+"E4 overlap, sift",0.6,notebook,2,4,0.7103,559.0,0.9262,0.3728,0.0479,True
+"E4 overlap, sift",0.6,notes,100,4,1.8178,1256.6667,0.9448,0.3861,0.0427,True
+"E4 overlap, sift",0.6,notes,101,4,1.9676,1478.6667,0.9491,0.2841,0.0353,True
+"E4 overlap, sift",0.6,notes,102,4,1.9208,1492.0,0.9516,0.308,0.0339,True
+"E4 overlap, sift",0.6,tricks,200,4,0.7822,660.6667,0.9666,0.2712,0.0385,True
+"E4 overlap, sift",0.6,tricks,201,4,0.881,795.3333,0.9577,0.3114,0.0525,True
+"E4 overlap, sift",0.6,tricks,202,4,1.4982,748.0,0.9516,0.3602,0.0367,True
+"E4 overlap, orb",0.1,notebook,0,1,0.0589,0.0,,,,False
+"E4 overlap, orb",0.1,notebook,1,2,0.0882,23.0,0.6957,0.835,,False
+"E4 overlap, orb",0.1,notebook,2,1,0.029,0.0,,,,False
+"E4 overlap, orb",0.1,notes,100,1,0.9014,0.0,,,,False
+"E4 overlap, orb",0.1,notes,101,1,1.4103,0.0,,,,False
+"E4 overlap, orb",0.1,notes,102,1,1.1309,0.0,,,,False
+"E4 overlap, orb",0.1,tricks,200,1,0.6431,0.0,,,,False
+"E4 overlap, orb",0.1,tricks,201,1,0.8151,0.0,,,,False
+"E4 overlap, orb",0.1,tricks,202,1,0.6005,0.0,,,,False
+"E4 overlap, orb",0.2,notebook,0,2,0.0703,95.0,0.8316,0.847,,False
+"E4 overlap, orb",0.2,notebook,1,2,0.0637,98.0,0.8469,0.9856,,False
+"E4 overlap, orb",0.2,notebook,2,2,0.0563,78.0,0.9615,0.9783,,False
+"E4 overlap, orb",0.2,notes,100,2,1.0505,113.0,0.6549,0.8296,,False
+"E4 overlap, orb",0.2,notes,101,3,0.9862,176.5,0.6848,0.7906,,False
+"E4 overlap, orb",0.2,notes,102,3,0.9192,164.5,0.6303,0.7216,,False
+"E4 overlap, orb",0.2,tricks,200,4,0.4088,137.6667,0.8572,0.7887,0.8279,True
+"E4 overlap, orb",0.2,tricks,201,4,0.7014,247.6667,0.811,0.8739,1.7029,False
+"E4 overlap, orb",0.2,tricks,202,4,0.5206,194.3333,0.7526,0.8889,1.1198,True
+"E4 overlap, orb",0.3,notebook,0,4,0.0838,113.6667,0.8078,0.9417,1.0106,True
+"E4 overlap, orb",0.3,notebook,1,4,0.0831,102.3333,0.7914,0.7989,8.4703,False
+"E4 overlap, orb",0.3,notebook,2,3,0.0576,119.5,0.7697,0.9719,,False
+"E4 overlap, orb",0.3,notes,100,4,0.9134,176.0,0.7673,0.8593,0.3943,True
+"E4 overlap, orb",0.3,notes,101,4,0.9278,240.0,0.7843,0.8499,0.7366,True
+"E4 overlap, orb",0.3,notes,102,4,0.9117,258.0,0.8199,0.875,0.4214,True
+"E4 overlap, orb",0.3,tricks,200,4,0.4515,242.6667,0.9321,0.9145,0.6624,True
+"E4 overlap, orb",0.3,tricks,201,4,0.5467,307.6667,0.8511,1.0242,0.5662,True
+"E4 overlap, orb",0.3,tricks,202,4,0.5395,259.3333,0.8277,0.9956,1.0973,True
+"E4 overlap, orb",0.4,notebook,0,4,0.1538,202.3333,0.9386,1.0041,0.6665,True
+"E4 overlap, orb",0.4,notebook,1,4,0.1231,212.3333,0.9481,1.0255,1.0169,True
+"E4 overlap, orb",0.4,notebook,2,4,0.0893,173.6667,0.9042,0.9479,2.204,False
+"E4 overlap, orb",0.4,notes,100,4,1.0026,428.3333,0.9005,1.0336,0.5701,True
+"E4 overlap, orb",0.4,notes,101,4,1.0393,485.0,0.9077,0.9672,0.2631,True
+"E4 overlap, orb",0.4,notes,102,4,1.0156,548.0,0.9043,0.9385,0.1583,True
+"E4 overlap, orb",0.4,tricks,200,4,0.4355,387.3333,0.9497,1.0413,2.5252,False
+"E4 overlap, orb",0.4,tricks,201,4,0.5823,458.0,0.8663,1.0826,0.7205,True
+"E4 overlap, orb",0.4,tricks,202,4,0.5485,390.3333,0.8123,1.0608,1.1506,True
+"E4 overlap, orb",0.6,notebook,0,4,0.4849,595.3333,0.9539,0.9512,0.2429,True
+"E4 overlap, orb",0.6,notebook,1,4,0.3546,669.0,0.9571,0.9635,0.4156,True
+"E4 overlap, orb",0.6,notebook,2,4,0.3189,667.3333,0.9605,0.9829,0.7679,True
+"E4 overlap, orb",0.6,notes,100,4,0.8814,823.0,0.9384,1.0411,0.2342,True
+"E4 overlap, orb",0.6,notes,101,4,0.8994,901.6667,0.9471,0.9699,0.1866,True
+"E4 overlap, orb",0.6,notes,102,4,0.8685,1027.3333,0.9531,0.9763,0.2052,True
+"E4 overlap, orb",0.6,tricks,200,4,0.5381,731.6667,0.9641,0.9929,0.6461,True
+"E4 overlap, orb",0.6,tricks,201,4,0.601,792.0,0.9407,0.9927,2.3466,False
+"E4 overlap, orb",0.6,tricks,202,4,0.6309,700.0,0.952,1.0076,0.5965,True
+E5 features,200,notebook,0,2,0.2245,85.0,0.8941,0.2959,,False
+E5 features,200,notebook,1,2,0.2396,65.0,0.8769,0.7854,,False
+E5 features,200,notebook,2,2,0.2116,72.0,0.8611,0.4829,,False
+E5 features,200,notes,100,4,0.2718,48.3333,0.8063,0.2067,0.1146,True
+E5 features,200,notes,101,4,0.3008,57.3333,0.7858,0.1683,0.0658,True
+E5 features,200,notes,102,4,0.3191,55.3333,0.7607,0.1382,0.0725,True
+E5 features,200,tricks,200,3,0.2268,58.5,0.8333,0.1557,,False
+E5 features,200,tricks,201,3,0.2247,58.0,0.879,0.1729,,False
+E5 features,200,tricks,202,3,0.2469,59.5,0.8638,0.2601,,False
+E5 features,500,notebook,0,4,0.2796,98.0,0.8109,0.3071,1.0285,True
+E5 features,500,notebook,1,4,0.2611,71.6667,0.8298,0.3704,0.7284,True
+E5 features,500,notebook,2,4,0.2577,87.6667,0.8487,0.4311,0.9399,True
+E5 features,500,notes,100,4,0.5522,112.3333,0.8157,0.2532,0.1017,True
+E5 features,500,notes,101,4,0.4946,127.0,0.8316,0.1715,0.0594,True
+E5 features,500,notes,102,4,0.5168,135.0,0.8227,0.1774,0.0665,True
+E5 features,500,tricks,200,3,0.281,137.0,0.9079,0.2168,,False
+E5 features,500,tricks,201,3,0.3076,149.0,0.9234,0.1867,,False
+E5 features,500,tricks,202,3,0.3117,132.0,0.9216,0.2432,,False
+E5 features,1000,notebook,0,4,0.3963,200.6667,0.8676,0.3969,0.0727,True
+E5 features,1000,notebook,1,4,0.332,168.3333,0.9123,0.406,0.0824,True
+E5 features,1000,notebook,2,4,0.3125,176.0,0.896,0.4308,0.111,True
+E5 features,1000,notes,100,4,0.6765,225.3333,0.8339,0.2674,0.0614,True
+E5 features,1000,notes,101,4,0.7233,262.0,0.8511,0.2057,0.0466,True
+E5 features,1000,notes,102,4,0.6798,258.0,0.8707,0.1989,0.063,True
+E5 features,1000,tricks,200,3,0.4449,246.5,0.9027,0.2504,,False
+E5 features,1000,tricks,201,3,0.4509,293.0,0.9292,0.2211,,False
+E5 features,1000,tricks,202,3,0.4755,257.5,0.9242,0.2826,,False
+E5 features,4000,notebook,0,4,0.4164,211.3333,0.8772,0.3998,0.0693,True
+E5 features,4000,notebook,1,4,0.3307,198.3333,0.9212,0.399,0.0786,True
+E5 features,4000,notebook,2,4,0.3126,181.3333,0.8968,0.4272,0.1025,True
+E5 features,4000,notes,100,4,1.3632,660.6667,0.8979,0.389,0.0518,True
+E5 features,4000,notes,101,4,1.4922,834.0,0.8936,0.2863,0.034,True
+E5 features,4000,notes,102,4,1.4147,809.3333,0.8798,0.3169,0.0425,True
+E5 features,4000,tricks,200,4,0.6143,295.6667,0.8872,0.298,0.0536,True
+E5 features,4000,tricks,201,4,0.666,350.6667,0.8886,0.2809,0.0403,True
+E5 features,4000,tricks,202,4,0.7505,340.3333,0.8819,0.3627,0.0618,True

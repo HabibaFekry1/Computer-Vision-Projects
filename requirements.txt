@@ -1,9 +1,11 @@
-# Installs the requirements of every project
+# Installs the requirements of all ten projects (Python 3.13)
 -r 01_Document_Scanner/requirements.txt
--r 09_Pilgrim_ID_Rectifier/requirements.txt
--r 04_Coin_Counter/requirements.txt
--r 08_Fruit_Produce_Sizer/requirements.txt
--r 05_Bubble_Sheet_Grader/requirements.txt
 -r 02_Lane_Detector/requirements.txt
+-r 03_Panorama_Stitcher/requirements.txt
+-r 04_Coin_Counter/requirements.txt
+-r 05_Bubble_Sheet_Grader/requirements.txt
 -r 06_Sports_Court_Detector/requirements.txt
+-r 08_Fruit_Produce_Sizer/requirements.txt
+-r 09_Pilgrim_ID_Rectifier/requirements.txt
 -r 11_ISP_Demo/requirements.txt
+-r 13_Leaf_Disease_Classifier/requirements.txt
