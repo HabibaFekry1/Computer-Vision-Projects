@@ -1,0 +1,7 @@
+condition,recall,precision,denomination_accuracy,mean_value_error_EGP,photos_fully_correct
+plain,1.0,1.0,1.0,0.0,1.0
+crowded,1.0,1.0,0.9615,0.25,0.6667
+tilted,1.0,1.0,0.9667,0.25,0.6667
+uneven,1.0,1.0,1.0,0.0,1.0
+textured,1.0,1.0,1.0,0.0,1.0
+warm,1.0,1.0,1.0,0.0,1.0

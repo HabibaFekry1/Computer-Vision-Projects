@@ -1,0 +1,5 @@
+value,recall,precision,denomination_accuracy,mean_value_error_EGP,photos_fully_correct
+A radius from Hough,1.0,1.0,0.75,1.0417,0.1667
+B refined radius,1.0,1.0,0.9878,0.0833,0.8889
+C Hough radius + colour,1.0,1.0,0.8171,0.7917,0.2778
+D refined radius + colour,1.0,1.0,0.9878,0.0833,0.8889

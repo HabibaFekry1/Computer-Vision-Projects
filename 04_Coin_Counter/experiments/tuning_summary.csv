@@ -1,0 +1,34 @@
+experiment,value,recall,precision,denomination_accuracy,mean_value_error_EGP,photos_fully_correct
+E1 votes (param2),15,1.0,0.7744,1.0,2.4583,0.1667
+E1 votes (param2),20,1.0,1.0,1.0,0.0,1.0
+E1 votes (param2),25,1.0,1.0,1.0,0.0,1.0
+E1 votes (param2),30,1.0,1.0,1.0,0.0,1.0
+E1 votes (param2),40,1.0,1.0,1.0,0.0,1.0
+E1 votes (param2),50,1.0,1.0,1.0,0.0,1.0
+E1 votes (param2),60,1.0,1.0,1.0,0.0,1.0
+E2 Gaussian kernel,3,1.0,1.0,1.0,0.0,1.0
+E2 Gaussian kernel,5,1.0,1.0,0.9903,0.0625,0.9167
+E2 Gaussian kernel,7,1.0,1.0,1.0,0.0,1.0
+E2 Gaussian kernel,11,1.0,1.0,1.0,0.0,1.0
+E2 Gaussian kernel,15,0.9903,1.0,1.0,0.0417,0.9167
+E3 minimum distance,0.3,1.0,0.9904,1.0,0.0417,0.9167
+E3 minimum distance,0.6,1.0,1.0,1.0,0.0,1.0
+E3 minimum distance,0.85,1.0,1.0,1.0,0.0,1.0
+E3 minimum distance,1.0,1.0,1.0,1.0,0.0,1.0
+E3 minimum distance,1.2,0.9709,1.0,1.0,0.25,0.8333
+E4 Canny (param1),60,1.0,1.0,0.9903,0.0625,0.9167
+E4 Canny (param1),120,1.0,1.0,1.0,0.0,1.0
+E4 Canny (param1),200,0.9903,1.0,1.0,0.0417,0.9167
+E4 Canny (param1),300,0.8738,1.0,1.0,0.625,0.3333
+E5 classification,A radius from Hough,1.0,1.0,0.6117,1.4375,0.0
+E5 classification,B refined radius,1.0,1.0,1.0,0.0,1.0
+E5 classification,C Hough radius + colour,1.0,1.0,0.7573,0.9583,0.25
+E5 classification,D refined radius + colour,1.0,1.0,1.0,0.0,1.0
+E6 calibration error,-6% without colour,1.0,1.0,0.2718,2.3542,0.0
+E6 calibration error,-6% with colour,1.0,1.0,0.6311,1.5833,0.0833
+E6 calibration error,-4% without colour,1.0,1.0,0.2718,2.3542,0.0
+E6 calibration error,-4% with colour,1.0,1.0,1.0,0.0,1.0
+E6 calibration error,+4% without colour,1.0,1.0,1.0,0.0,1.0
+E6 calibration error,+4% with colour,1.0,1.0,1.0,0.0,1.0
+E6 calibration error,+6% without colour,1.0,1.0,1.0,0.0,1.0
+E6 calibration error,+6% with colour,1.0,1.0,1.0,0.0,1.0

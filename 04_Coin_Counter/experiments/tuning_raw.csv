@@ -1,0 +1,397 @@
+experiment,value,image,condition,true,found,matched,classified,true_value,found_value,value_error,exact
+E1 votes (param2),15,tune_01_plain.jpg,plain,11,14,11,11,5.75,8.25,2.5,False
+E1 votes (param2),15,tune_02_crowded.jpg,crowded,10,12,10,10,8.0,10.0,2.0,False
+E1 votes (param2),15,tune_03_tilted.jpg,tilted,8,10,8,8,4.25,6.25,2.0,False
+E1 votes (param2),15,tune_04_uneven.jpg,uneven,5,5,5,5,4.5,4.5,0.0,True
+E1 votes (param2),15,tune_05_textured.jpg,textured,12,18,12,12,7.5,13.5,6.0,False
+E1 votes (param2),15,tune_06_warm.jpg,warm,11,13,11,11,7.0,9.0,2.0,False
+E1 votes (param2),15,tune_07_plain.jpg,plain,7,8,7,7,3.75,4.75,1.0,False
+E1 votes (param2),15,tune_08_crowded.jpg,crowded,7,10,7,7,4.75,7.75,3.0,False
+E1 votes (param2),15,tune_09_tilted.jpg,tilted,8,8,8,8,5.25,5.25,0.0,True
+E1 votes (param2),15,tune_10_uneven.jpg,uneven,5,7,5,5,1.75,3.75,2.0,False
+E1 votes (param2),15,tune_11_textured.jpg,textured,12,19,12,12,7.0,14.0,7.0,False
+E1 votes (param2),15,tune_12_warm.jpg,warm,7,9,7,7,4.0,6.0,2.0,False
+E1 votes (param2),20,tune_01_plain.jpg,plain,11,11,11,11,5.75,5.75,0.0,True
+E1 votes (param2),20,tune_02_crowded.jpg,crowded,10,10,10,10,8.0,8.0,0.0,True
+E1 votes (param2),20,tune_03_tilted.jpg,tilted,8,8,8,8,4.25,4.25,0.0,True
+E1 votes (param2),20,tune_04_uneven.jpg,uneven,5,5,5,5,4.5,4.5,0.0,True
+E1 votes (param2),20,tune_05_textured.jpg,textured,12,12,12,12,7.5,7.5,0.0,True
+E1 votes (param2),20,tune_06_warm.jpg,warm,11,11,11,11,7.0,7.0,0.0,True
+E1 votes (param2),20,tune_07_plain.jpg,plain,7,7,7,7,3.75,3.75,0.0,True
+E1 votes (param2),20,tune_08_crowded.jpg,crowded,7,7,7,7,4.75,4.75,0.0,True
+E1 votes (param2),20,tune_09_tilted.jpg,tilted,8,8,8,8,5.25,5.25,0.0,True
+E1 votes (param2),20,tune_10_uneven.jpg,uneven,5,5,5,5,1.75,1.75,0.0,True
+E1 votes (param2),20,tune_11_textured.jpg,textured,12,12,12,12,7.0,7.0,0.0,True
+E1 votes (param2),20,tune_12_warm.jpg,warm,7,7,7,7,4.0,4.0,0.0,True
+E1 votes (param2),25,tune_01_plain.jpg,plain,11,11,11,11,5.75,5.75,0.0,True
+E1 votes (param2),25,tune_02_crowded.jpg,crowded,10,10,10,10,8.0,8.0,0.0,True
+E1 votes (param2),25,tune_03_tilted.jpg,tilted,8,8,8,8,4.25,4.25,0.0,True
+E1 votes (param2),25,tune_04_uneven.jpg,uneven,5,5,5,5,4.5,4.5,0.0,True
+E1 votes (param2),25,tune_05_textured.jpg,textured,12,12,12,12,7.5,7.5,0.0,True
+E1 votes (param2),25,tune_06_warm.jpg,warm,11,11,11,11,7.0,7.0,0.0,True
+E1 votes (param2),25,tune_07_plain.jpg,plain,7,7,7,7,3.75,3.75,0.0,True
+E1 votes (param2),25,tune_08_crowded.jpg,crowded,7,7,7,7,4.75,4.75,0.0,True
+E1 votes (param2),25,tune_09_tilted.jpg,tilted,8,8,8,8,5.25,5.25,0.0,True
+E1 votes (param2),25,tune_10_uneven.jpg,uneven,5,5,5,5,1.75,1.75,0.0,True
+E1 votes (param2),25,tune_11_textured.jpg,textured,12,12,12,12,7.0,7.0,0.0,True
+E1 votes (param2),25,tune_12_warm.jpg,warm,7,7,7,7,4.0,4.0,0.0,True
+E1 votes (param2),30,tune_01_plain.jpg,plain,11,11,11,11,5.75,5.75,0.0,True
+E1 votes (param2),30,tune_02_crowded.jpg,crowded,10,10,10,10,8.0,8.0,0.0,True
+E1 votes (param2),30,tune_03_tilted.jpg,tilted,8,8,8,8,4.25,4.25,0.0,True
+E1 votes (param2),30,tune_04_uneven.jpg,uneven,5,5,5,5,4.5,4.5,0.0,True
+E1 votes (param2),30,tune_05_textured.jpg,textured,12,12,12,12,7.5,7.5,0.0,True
+E1 votes (param2),30,tune_06_warm.jpg,warm,11,11,11,11,7.0,7.0,0.0,True
+E1 votes (param2),30,tune_07_plain.jpg,plain,7,7,7,7,3.75,3.75,0.0,True
+E1 votes (param2),30,tune_08_crowded.jpg,crowded,7,7,7,7,4.75,4.75,0.0,True
+E1 votes (param2),30,tune_09_tilted.jpg,tilted,8,8,8,8,5.25,5.25,0.0,True
+E1 votes (param2),30,tune_10_uneven.jpg,uneven,5,5,5,5,1.75,1.75,0.0,True
+E1 votes (param2),30,tune_11_textured.jpg,textured,12,12,12,12,7.0,7.0,0.0,True
+E1 votes (param2),30,tune_12_warm.jpg,warm,7,7,7,7,4.0,4.0,0.0,True
+E1 votes (param2),40,tune_01_plain.jpg,plain,11,11,11,11,5.75,5.75,0.0,True
+E1 votes (param2),40,tune_02_crowded.jpg,crowded,10,10,10,10,8.0,8.0,0.0,True
+E1 votes (param2),40,tune_03_tilted.jpg,tilted,8,8,8,8,4.25,4.25,0.0,True
+E1 votes (param2),40,tune_04_uneven.jpg,uneven,5,5,5,5,4.5,4.5,0.0,True
+E1 votes (param2),40,tune_05_textured.jpg,textured,12,12,12,12,7.5,7.5,0.0,True
+E1 votes (param2),40,tune_06_warm.jpg,warm,11,11,11,11,7.0,7.0,0.0,True
+E1 votes (param2),40,tune_07_plain.jpg,plain,7,7,7,7,3.75,3.75,0.0,True
+E1 votes (param2),40,tune_08_crowded.jpg,crowded,7,7,7,7,4.75,4.75,0.0,True
+E1 votes (param2),40,tune_09_tilted.jpg,tilted,8,8,8,8,5.25,5.25,0.0,True
+E1 votes (param2),40,tune_10_uneven.jpg,uneven,5,5,5,5,1.75,1.75,0.0,True
+E1 votes (param2),40,tune_11_textured.jpg,textured,12,12,12,12,7.0,7.0,0.0,True
+E1 votes (param2),40,tune_12_warm.jpg,warm,7,7,7,7,4.0,4.0,0.0,True
+E1 votes (param2),50,tune_01_plain.jpg,plain,11,11,11,11,5.75,5.75,0.0,True
+E1 votes (param2),50,tune_02_crowded.jpg,crowded,10,10,10,10,8.0,8.0,0.0,True
+E1 votes (param2),50,tune_03_tilted.jpg,tilted,8,8,8,8,4.25,4.25,0.0,True
+E1 votes (param2),50,tune_04_uneven.jpg,uneven,5,5,5,5,4.5,4.5,0.0,True
+E1 votes (param2),50,tune_05_textured.jpg,textured,12,12,12,12,7.5,7.5,0.0,True
+E1 votes (param2),50,tune_06_warm.jpg,warm,11,11,11,11,7.0,7.0,0.0,True
+E1 votes (param2),50,tune_07_plain.jpg,plain,7,7,7,7,3.75,3.75,0.0,True
+E1 votes (param2),50,tune_08_crowded.jpg,crowded,7,7,7,7,4.75,4.75,0.0,True
+E1 votes (param2),50,tune_09_tilted.jpg,tilted,8,8,8,8,5.25,5.25,0.0,True
+E1 votes (param2),50,tune_10_uneven.jpg,uneven,5,5,5,5,1.75,1.75,0.0,True
+E1 votes (param2),50,tune_11_textured.jpg,textured,12,12,12,12,7.0,7.0,0.0,True
+E1 votes (param2),50,tune_12_warm.jpg,warm,7,7,7,7,4.0,4.0,0.0,True
+E1 votes (param2),60,tune_01_plain.jpg,plain,11,11,11,11,5.75,5.75,0.0,True
+E1 votes (param2),60,tune_02_crowded.jpg,crowded,10,10,10,10,8.0,8.0,0.0,True
+E1 votes (param2),60,tune_03_tilted.jpg,tilted,8,8,8,8,4.25,4.25,0.0,True
+E1 votes (param2),60,tune_04_uneven.jpg,uneven,5,5,5,5,4.5,4.5,0.0,True
+E1 votes (param2),60,tune_05_textured.jpg,textured,12,12,12,12,7.5,7.5,0.0,True
+E1 votes (param2),60,tune_06_warm.jpg,warm,11,11,11,11,7.0,7.0,0.0,True
+E1 votes (param2),60,tune_07_plain.jpg,plain,7,7,7,7,3.75,3.75,0.0,True
+E1 votes (param2),60,tune_08_crowded.jpg,crowded,7,7,7,7,4.75,4.75,0.0,True
+E1 votes (param2),60,tune_09_tilted.jpg,tilted,8,8,8,8,5.25,5.25,0.0,True
+E1 votes (param2),60,tune_10_uneven.jpg,uneven,5,5,5,5,1.75,1.75,0.0,True
+E1 votes (param2),60,tune_11_textured.jpg,textured,12,12,12,12,7.0,7.0,0.0,True
+E1 votes (param2),60,tune_12_warm.jpg,warm,7,7,7,7,4.0,4.0,0.0,True
+E2 Gaussian kernel,3,tune_01_plain.jpg,plain,11,11,11,11,5.75,5.75,0.0,True
+E2 Gaussian kernel,3,tune_02_crowded.jpg,crowded,10,10,10,10,8.0,8.0,0.0,True
+E2 Gaussian kernel,3,tune_03_tilted.jpg,tilted,8,8,8,8,4.25,4.25,0.0,True
+E2 Gaussian kernel,3,tune_04_uneven.jpg,uneven,5,5,5,5,4.5,4.5,0.0,True
+E2 Gaussian kernel,3,tune_05_textured.jpg,textured,12,12,12,12,7.5,7.5,0.0,True
+E2 Gaussian kernel,3,tune_06_warm.jpg,warm,11,11,11,11,7.0,7.0,0.0,True
+E2 Gaussian kernel,3,tune_07_plain.jpg,plain,7,7,7,7,3.75,3.75,0.0,True
+E2 Gaussian kernel,3,tune_08_crowded.jpg,crowded,7,7,7,7,4.75,4.75,0.0,True
+E2 Gaussian kernel,3,tune_09_tilted.jpg,tilted,8,8,8,8,5.25,5.25,0.0,True
+E2 Gaussian kernel,3,tune_10_uneven.jpg,uneven,5,5,5,5,1.75,1.75,0.0,True
+E2 Gaussian kernel,3,tune_11_textured.jpg,textured,12,12,12,12,7.0,7.0,0.0,True
+E2 Gaussian kernel,3,tune_12_warm.jpg,warm,7,7,7,7,4.0,4.0,0.0,True
+E2 Gaussian kernel,5,tune_01_plain.jpg,plain,11,11,11,11,5.75,5.75,0.0,True
+E2 Gaussian kernel,5,tune_02_crowded.jpg,crowded,10,10,10,10,8.0,8.0,0.0,True
+E2 Gaussian kernel,5,tune_03_tilted.jpg,tilted,8,8,8,8,4.25,4.25,0.0,True
+E2 Gaussian kernel,5,tune_04_uneven.jpg,uneven,5,5,5,5,4.5,4.5,0.0,True
+E2 Gaussian kernel,5,tune_05_textured.jpg,textured,12,12,12,12,7.5,7.5,0.0,True
+E2 Gaussian kernel,5,tune_06_warm.jpg,warm,11,11,11,11,7.0,7.0,0.0,True
+E2 Gaussian kernel,5,tune_07_plain.jpg,plain,7,7,7,7,3.75,3.75,0.0,True
+E2 Gaussian kernel,5,tune_08_crowded.jpg,crowded,7,7,7,7,4.75,4.75,0.0,True
+E2 Gaussian kernel,5,tune_09_tilted.jpg,tilted,8,8,8,7,5.25,4.5,0.75,False
+E2 Gaussian kernel,5,tune_10_uneven.jpg,uneven,5,5,5,5,1.75,1.75,0.0,True
+E2 Gaussian kernel,5,tune_11_textured.jpg,textured,12,12,12,12,7.0,7.0,0.0,True
+E2 Gaussian kernel,5,tune_12_warm.jpg,warm,7,7,7,7,4.0,4.0,0.0,True
+E2 Gaussian kernel,7,tune_01_plain.jpg,plain,11,11,11,11,5.75,5.75,0.0,True
+E2 Gaussian kernel,7,tune_02_crowded.jpg,crowded,10,10,10,10,8.0,8.0,0.0,True
+E2 Gaussian kernel,7,tune_03_tilted.jpg,tilted,8,8,8,8,4.25,4.25,0.0,True
+E2 Gaussian kernel,7,tune_04_uneven.jpg,uneven,5,5,5,5,4.5,4.5,0.0,True
+E2 Gaussian kernel,7,tune_05_textured.jpg,textured,12,12,12,12,7.5,7.5,0.0,True
+E2 Gaussian kernel,7,tune_06_warm.jpg,warm,11,11,11,11,7.0,7.0,0.0,True
+E2 Gaussian kernel,7,tune_07_plain.jpg,plain,7,7,7,7,3.75,3.75,0.0,True
+E2 Gaussian kernel,7,tune_08_crowded.jpg,crowded,7,7,7,7,4.75,4.75,0.0,True
+E2 Gaussian kernel,7,tune_09_tilted.jpg,tilted,8,8,8,8,5.25,5.25,0.0,True
+E2 Gaussian kernel,7,tune_10_uneven.jpg,uneven,5,5,5,5,1.75,1.75,0.0,True
+E2 Gaussian kernel,7,tune_11_textured.jpg,textured,12,12,12,12,7.0,7.0,0.0,True
+E2 Gaussian kernel,7,tune_12_warm.jpg,warm,7,7,7,7,4.0,4.0,0.0,True
+E2 Gaussian kernel,11,tune_01_plain.jpg,plain,11,11,11,11,5.75,5.75,0.0,True
+E2 Gaussian kernel,11,tune_02_crowded.jpg,crowded,10,10,10,10,8.0,8.0,0.0,True
+E2 Gaussian kernel,11,tune_03_tilted.jpg,tilted,8,8,8,8,4.25,4.25,0.0,True
+E2 Gaussian kernel,11,tune_04_uneven.jpg,uneven,5,5,5,5,4.5,4.5,0.0,True
+E2 Gaussian kernel,11,tune_05_textured.jpg,textured,12,12,12,12,7.5,7.5,0.0,True
+E2 Gaussian kernel,11,tune_06_warm.jpg,warm,11,11,11,11,7.0,7.0,0.0,True
+E2 Gaussian kernel,11,tune_07_plain.jpg,plain,7,7,7,7,3.75,3.75,0.0,True
+E2 Gaussian kernel,11,tune_08_crowded.jpg,crowded,7,7,7,7,4.75,4.75,0.0,True
+E2 Gaussian kernel,11,tune_09_tilted.jpg,tilted,8,8,8,8,5.25,5.25,0.0,True
+E2 Gaussian kernel,11,tune_10_uneven.jpg,uneven,5,5,5,5,1.75,1.75,0.0,True
+E2 Gaussian kernel,11,tune_11_textured.jpg,textured,12,12,12,12,7.0,7.0,0.0,True
+E2 Gaussian kernel,11,tune_12_warm.jpg,warm,7,7,7,7,4.0,4.0,0.0,True
+E2 Gaussian kernel,15,tune_01_plain.jpg,plain,11,11,11,11,5.75,5.75,0.0,True
+E2 Gaussian kernel,15,tune_02_crowded.jpg,crowded,10,10,10,10,8.0,8.0,0.0,True
+E2 Gaussian kernel,15,tune_03_tilted.jpg,tilted,8,8,8,8,4.25,4.25,0.0,True
+E2 Gaussian kernel,15,tune_04_uneven.jpg,uneven,5,4,4,4,4.5,4.0,0.5,False
+E2 Gaussian kernel,15,tune_05_textured.jpg,textured,12,12,12,12,7.5,7.5,0.0,True
+E2 Gaussian kernel,15,tune_06_warm.jpg,warm,11,11,11,11,7.0,7.0,0.0,True
+E2 Gaussian kernel,15,tune_07_plain.jpg,plain,7,7,7,7,3.75,3.75,0.0,True
+E2 Gaussian kernel,15,tune_08_crowded.jpg,crowded,7,7,7,7,4.75,4.75,0.0,True
+E2 Gaussian kernel,15,tune_09_tilted.jpg,tilted,8,8,8,8,5.25,5.25,0.0,True
+E2 Gaussian kernel,15,tune_10_uneven.jpg,uneven,5,5,5,5,1.75,1.75,0.0,True
+E2 Gaussian kernel,15,tune_11_textured.jpg,textured,12,12,12,12,7.0,7.0,0.0,True
+E2 Gaussian kernel,15,tune_12_warm.jpg,warm,7,7,7,7,4.0,4.0,0.0,True
+E3 minimum distance,0.3,tune_01_plain.jpg,plain,11,12,11,11,5.75,6.25,0.5,False
+E3 minimum distance,0.3,tune_02_crowded.jpg,crowded,10,10,10,10,8.0,8.0,0.0,True
+E3 minimum distance,0.3,tune_03_tilted.jpg,tilted,8,8,8,8,4.25,4.25,0.0,True
+E3 minimum distance,0.3,tune_04_uneven.jpg,uneven,5,5,5,5,4.5,4.5,0.0,True
+E3 minimum distance,0.3,tune_05_textured.jpg,textured,12,12,12,12,7.5,7.5,0.0,True
+E3 minimum distance,0.3,tune_06_warm.jpg,warm,11,11,11,11,7.0,7.0,0.0,True
+E3 minimum distance,0.3,tune_07_plain.jpg,plain,7,7,7,7,3.75,3.75,0.0,True
+E3 minimum distance,0.3,tune_08_crowded.jpg,crowded,7,7,7,7,4.75,4.75,0.0,True
+E3 minimum distance,0.3,tune_09_tilted.jpg,tilted,8,8,8,8,5.25,5.25,0.0,True
+E3 minimum distance,0.3,tune_10_uneven.jpg,uneven,5,5,5,5,1.75,1.75,0.0,True
+E3 minimum distance,0.3,tune_11_textured.jpg,textured,12,12,12,12,7.0,7.0,0.0,True
+E3 minimum distance,0.3,tune_12_warm.jpg,warm,7,7,7,7,4.0,4.0,0.0,True
+E3 minimum distance,0.6,tune_01_plain.jpg,plain,11,11,11,11,5.75,5.75,0.0,True
+E3 minimum distance,0.6,tune_02_crowded.jpg,crowded,10,10,10,10,8.0,8.0,0.0,True
+E3 minimum distance,0.6,tune_03_tilted.jpg,tilted,8,8,8,8,4.25,4.25,0.0,True
+E3 minimum distance,0.6,tune_04_uneven.jpg,uneven,5,5,5,5,4.5,4.5,0.0,True
+E3 minimum distance,0.6,tune_05_textured.jpg,textured,12,12,12,12,7.5,7.5,0.0,True
+E3 minimum distance,0.6,tune_06_warm.jpg,warm,11,11,11,11,7.0,7.0,0.0,True
+E3 minimum distance,0.6,tune_07_plain.jpg,plain,7,7,7,7,3.75,3.75,0.0,True
+E3 minimum distance,0.6,tune_08_crowded.jpg,crowded,7,7,7,7,4.75,4.75,0.0,True
+E3 minimum distance,0.6,tune_09_tilted.jpg,tilted,8,8,8,8,5.25,5.25,0.0,True
+E3 minimum distance,0.6,tune_10_uneven.jpg,uneven,5,5,5,5,1.75,1.75,0.0,True
+E3 minimum distance,0.6,tune_11_textured.jpg,textured,12,12,12,12,7.0,7.0,0.0,True
+E3 minimum distance,0.6,tune_12_warm.jpg,warm,7,7,7,7,4.0,4.0,0.0,True
+E3 minimum distance,0.85,tune_01_plain.jpg,plain,11,11,11,11,5.75,5.75,0.0,True
+E3 minimum distance,0.85,tune_02_crowded.jpg,crowded,10,10,10,10,8.0,8.0,0.0,True
+E3 minimum distance,0.85,tune_03_tilted.jpg,tilted,8,8,8,8,4.25,4.25,0.0,True
+E3 minimum distance,0.85,tune_04_uneven.jpg,uneven,5,5,5,5,4.5,4.5,0.0,True
+E3 minimum distance,0.85,tune_05_textured.jpg,textured,12,12,12,12,7.5,7.5,0.0,True
+E3 minimum distance,0.85,tune_06_warm.jpg,warm,11,11,11,11,7.0,7.0,0.0,True
+E3 minimum distance,0.85,tune_07_plain.jpg,plain,7,7,7,7,3.75,3.75,0.0,True
+E3 minimum distance,0.85,tune_08_crowded.jpg,crowded,7,7,7,7,4.75,4.75,0.0,True
+E3 minimum distance,0.85,tune_09_tilted.jpg,tilted,8,8,8,8,5.25,5.25,0.0,True
+E3 minimum distance,0.85,tune_10_uneven.jpg,uneven,5,5,5,5,1.75,1.75,0.0,True
+E3 minimum distance,0.85,tune_11_textured.jpg,textured,12,12,12,12,7.0,7.0,0.0,True
+E3 minimum distance,0.85,tune_12_warm.jpg,warm,7,7,7,7,4.0,4.0,0.0,True
+E3 minimum distance,1.0,tune_01_plain.jpg,plain,11,11,11,11,5.75,5.75,0.0,True
+E3 minimum distance,1.0,tune_02_crowded.jpg,crowded,10,10,10,10,8.0,8.0,0.0,True
+E3 minimum distance,1.0,tune_03_tilted.jpg,tilted,8,8,8,8,4.25,4.25,0.0,True
+E3 minimum distance,1.0,tune_04_uneven.jpg,uneven,5,5,5,5,4.5,4.5,0.0,True
+E3 minimum distance,1.0,tune_05_textured.jpg,textured,12,12,12,12,7.5,7.5,0.0,True
+E3 minimum distance,1.0,tune_06_warm.jpg,warm,11,11,11,11,7.0,7.0,0.0,True
+E3 minimum distance,1.0,tune_07_plain.jpg,plain,7,7,7,7,3.75,3.75,0.0,True
+E3 minimum distance,1.0,tune_08_crowded.jpg,crowded,7,7,7,7,4.75,4.75,0.0,True
+E3 minimum distance,1.0,tune_09_tilted.jpg,tilted,8,8,8,8,5.25,5.25,0.0,True
+E3 minimum distance,1.0,tune_10_uneven.jpg,uneven,5,5,5,5,1.75,1.75,0.0,True
+E3 minimum distance,1.0,tune_11_textured.jpg,textured,12,12,12,12,7.0,7.0,0.0,True
+E3 minimum distance,1.0,tune_12_warm.jpg,warm,7,7,7,7,4.0,4.0,0.0,True
+E3 minimum distance,1.2,tune_01_plain.jpg,plain,11,11,11,11,5.75,5.75,0.0,True
+E3 minimum distance,1.2,tune_02_crowded.jpg,crowded,10,8,8,8,8.0,6.0,2.0,False
+E3 minimum distance,1.2,tune_03_tilted.jpg,tilted,8,8,8,8,4.25,4.25,0.0,True
+E3 minimum distance,1.2,tune_04_uneven.jpg,uneven,5,5,5,5,4.5,4.5,0.0,True
+E3 minimum distance,1.2,tune_05_textured.jpg,textured,12,12,12,12,7.5,7.5,0.0,True
+E3 minimum distance,1.2,tune_06_warm.jpg,warm,11,11,11,11,7.0,7.0,0.0,True
+E3 minimum distance,1.2,tune_07_plain.jpg,plain,7,7,7,7,3.75,3.75,0.0,True
+E3 minimum distance,1.2,tune_08_crowded.jpg,crowded,7,6,6,6,4.75,3.75,1.0,False
+E3 minimum distance,1.2,tune_09_tilted.jpg,tilted,8,8,8,8,5.25,5.25,0.0,True
+E3 minimum distance,1.2,tune_10_uneven.jpg,uneven,5,5,5,5,1.75,1.75,0.0,True
+E3 minimum distance,1.2,tune_11_textured.jpg,textured,12,12,12,12,7.0,7.0,0.0,True
+E3 minimum distance,1.2,tune_12_warm.jpg,warm,7,7,7,7,4.0,4.0,0.0,True
+E4 Canny (param1),60,tune_01_plain.jpg,plain,11,11,11,11,5.75,5.75,0.0,True
+E4 Canny (param1),60,tune_02_crowded.jpg,crowded,10,10,10,10,8.0,8.0,0.0,True
+E4 Canny (param1),60,tune_03_tilted.jpg,tilted,8,8,8,8,4.25,4.25,0.0,True
+E4 Canny (param1),60,tune_04_uneven.jpg,uneven,5,5,5,4,4.5,3.75,0.75,False
+E4 Canny (param1),60,tune_05_textured.jpg,textured,12,12,12,12,7.5,7.5,0.0,True
+E4 Canny (param1),60,tune_06_warm.jpg,warm,11,11,11,11,7.0,7.0,0.0,True
+E4 Canny (param1),60,tune_07_plain.jpg,plain,7,7,7,7,3.75,3.75,0.0,True
+E4 Canny (param1),60,tune_08_crowded.jpg,crowded,7,7,7,7,4.75,4.75,0.0,True
+E4 Canny (param1),60,tune_09_tilted.jpg,tilted,8,8,8,8,5.25,5.25,0.0,True
+E4 Canny (param1),60,tune_10_uneven.jpg,uneven,5,5,5,5,1.75,1.75,0.0,True
+E4 Canny (param1),60,tune_11_textured.jpg,textured,12,12,12,12,7.0,7.0,0.0,True
+E4 Canny (param1),60,tune_12_warm.jpg,warm,7,7,7,7,4.0,4.0,0.0,True
+E4 Canny (param1),120,tune_01_plain.jpg,plain,11,11,11,11,5.75,5.75,0.0,True
+E4 Canny (param1),120,tune_02_crowded.jpg,crowded,10,10,10,10,8.0,8.0,0.0,True
+E4 Canny (param1),120,tune_03_tilted.jpg,tilted,8,8,8,8,4.25,4.25,0.0,True
+E4 Canny (param1),120,tune_04_uneven.jpg,uneven,5,5,5,5,4.5,4.5,0.0,True
+E4 Canny (param1),120,tune_05_textured.jpg,textured,12,12,12,12,7.5,7.5,0.0,True
+E4 Canny (param1),120,tune_06_warm.jpg,warm,11,11,11,11,7.0,7.0,0.0,True
+E4 Canny (param1),120,tune_07_plain.jpg,plain,7,7,7,7,3.75,3.75,0.0,True
+E4 Canny (param1),120,tune_08_crowded.jpg,crowded,7,7,7,7,4.75,4.75,0.0,True
+E4 Canny (param1),120,tune_09_tilted.jpg,tilted,8,8,8,8,5.25,5.25,0.0,True
+E4 Canny (param1),120,tune_10_uneven.jpg,uneven,5,5,5,5,1.75,1.75,0.0,True
+E4 Canny (param1),120,tune_11_textured.jpg,textured,12,12,12,12,7.0,7.0,0.0,True
+E4 Canny (param1),120,tune_12_warm.jpg,warm,7,7,7,7,4.0,4.0,0.0,True
+E4 Canny (param1),200,tune_01_plain.jpg,plain,11,11,11,11,5.75,5.75,0.0,True
+E4 Canny (param1),200,tune_02_crowded.jpg,crowded,10,10,10,10,8.0,8.0,0.0,True
+E4 Canny (param1),200,tune_03_tilted.jpg,tilted,8,8,8,8,4.25,4.25,0.0,True
+E4 Canny (param1),200,tune_04_uneven.jpg,uneven,5,4,4,4,4.5,4.0,0.5,False
+E4 Canny (param1),200,tune_05_textured.jpg,textured,12,12,12,12,7.5,7.5,0.0,True
+E4 Canny (param1),200,tune_06_warm.jpg,warm,11,11,11,11,7.0,7.0,0.0,True
+E4 Canny (param1),200,tune_07_plain.jpg,plain,7,7,7,7,3.75,3.75,0.0,True
+E4 Canny (param1),200,tune_08_crowded.jpg,crowded,7,7,7,7,4.75,4.75,0.0,True
+E4 Canny (param1),200,tune_09_tilted.jpg,tilted,8,8,8,8,5.25,5.25,0.0,True
+E4 Canny (param1),200,tune_10_uneven.jpg,uneven,5,5,5,5,1.75,1.75,0.0,True
+E4 Canny (param1),200,tune_11_textured.jpg,textured,12,12,12,12,7.0,7.0,0.0,True
+E4 Canny (param1),200,tune_12_warm.jpg,warm,7,7,7,7,4.0,4.0,0.0,True
+E4 Canny (param1),300,tune_01_plain.jpg,plain,11,9,9,9,5.75,4.75,1.0,False
+E4 Canny (param1),300,tune_02_crowded.jpg,crowded,10,10,10,10,8.0,8.0,0.0,True
+E4 Canny (param1),300,tune_03_tilted.jpg,tilted,8,7,7,7,4.25,3.75,0.5,False
+E4 Canny (param1),300,tune_04_uneven.jpg,uneven,5,3,3,3,4.5,3.0,1.5,False
+E4 Canny (param1),300,tune_05_textured.jpg,textured,12,12,12,12,7.5,7.5,0.0,True
+E4 Canny (param1),300,tune_06_warm.jpg,warm,11,7,7,7,7.0,4.5,2.5,False
+E4 Canny (param1),300,tune_07_plain.jpg,plain,7,6,6,6,3.75,3.25,0.5,False
+E4 Canny (param1),300,tune_08_crowded.jpg,crowded,7,7,7,7,4.75,4.75,0.0,True
+E4 Canny (param1),300,tune_09_tilted.jpg,tilted,8,7,7,7,5.25,4.75,0.5,False
+E4 Canny (param1),300,tune_10_uneven.jpg,uneven,5,4,4,4,1.75,1.25,0.5,False
+E4 Canny (param1),300,tune_11_textured.jpg,textured,12,12,12,12,7.0,7.0,0.0,True
+E4 Canny (param1),300,tune_12_warm.jpg,warm,7,6,6,6,4.0,3.5,0.5,False
+E5 classification,A radius from Hough,tune_01_plain.jpg,plain,11,11,11,7,5.75,4.25,1.5,False
+E5 classification,A radius from Hough,tune_02_crowded.jpg,crowded,10,10,10,5,8.0,4.75,3.25,False
+E5 classification,A radius from Hough,tune_03_tilted.jpg,tilted,8,8,8,6,4.25,3.75,0.5,False
+E5 classification,A radius from Hough,tune_04_uneven.jpg,uneven,5,5,5,3,4.5,3.75,0.75,False
+E5 classification,A radius from Hough,tune_05_textured.jpg,textured,12,12,12,8,7.5,5.0,2.5,False
+E5 classification,A radius from Hough,tune_06_warm.jpg,warm,11,11,11,6,7.0,4.5,2.5,False
+E5 classification,A radius from Hough,tune_07_plain.jpg,plain,7,7,7,5,3.75,3.25,0.5,False
+E5 classification,A radius from Hough,tune_08_crowded.jpg,crowded,7,7,7,2,4.75,3.0,1.75,False
+E5 classification,A radius from Hough,tune_09_tilted.jpg,tilted,8,8,8,7,5.25,4.75,0.5,False
+E5 classification,A radius from Hough,tune_10_uneven.jpg,uneven,5,5,5,4,1.75,1.5,0.25,False
+E5 classification,A radius from Hough,tune_11_textured.jpg,textured,12,12,12,6,7.0,4.75,2.25,False
+E5 classification,A radius from Hough,tune_12_warm.jpg,warm,7,7,7,4,4.0,3.0,1.0,False
+E5 classification,B refined radius,tune_01_plain.jpg,plain,11,11,11,11,5.75,5.75,0.0,True
+E5 classification,B refined radius,tune_02_crowded.jpg,crowded,10,10,10,10,8.0,8.0,0.0,True
+E5 classification,B refined radius,tune_03_tilted.jpg,tilted,8,8,8,8,4.25,4.25,0.0,True
+E5 classification,B refined radius,tune_04_uneven.jpg,uneven,5,5,5,5,4.5,4.5,0.0,True
+E5 classification,B refined radius,tune_05_textured.jpg,textured,12,12,12,12,7.5,7.5,0.0,True
+E5 classification,B refined radius,tune_06_warm.jpg,warm,11,11,11,11,7.0,7.0,0.0,True
+E5 classification,B refined radius,tune_07_plain.jpg,plain,7,7,7,7,3.75,3.75,0.0,True
+E5 classification,B refined radius,tune_08_crowded.jpg,crowded,7,7,7,7,4.75,4.75,0.0,True
+E5 classification,B refined radius,tune_09_tilted.jpg,tilted,8,8,8,8,5.25,5.25,0.0,True
+E5 classification,B refined radius,tune_10_uneven.jpg,uneven,5,5,5,5,1.75,1.75,0.0,True
+E5 classification,B refined radius,tune_11_textured.jpg,textured,12,12,12,12,7.0,7.0,0.0,True
+E5 classification,B refined radius,tune_12_warm.jpg,warm,7,7,7,7,4.0,4.0,0.0,True
+E5 classification,C Hough radius + colour,tune_01_plain.jpg,plain,11,11,11,9,5.75,4.75,1.0,False
+E5 classification,C Hough radius + colour,tune_02_crowded.jpg,crowded,10,10,10,7,8.0,5.75,2.25,False
+E5 classification,C Hough radius + colour,tune_03_tilted.jpg,tilted,8,8,8,7,4.25,4.0,0.25,False
+E5 classification,C Hough radius + colour,tune_04_uneven.jpg,uneven,5,5,5,5,4.5,4.5,0.0,True
+E5 classification,C Hough radius + colour,tune_05_textured.jpg,textured,12,12,12,8,7.5,5.25,2.25,False
+E5 classification,C Hough radius + colour,tune_06_warm.jpg,warm,11,11,11,8,7.0,5.25,1.75,False
+E5 classification,C Hough radius + colour,tune_07_plain.jpg,plain,7,7,7,6,3.75,3.5,0.25,False
+E5 classification,C Hough radius + colour,tune_08_crowded.jpg,crowded,7,7,7,3,4.75,3.5,1.25,False
+E5 classification,C Hough radius + colour,tune_09_tilted.jpg,tilted,8,8,8,8,5.25,5.25,0.0,True
+E5 classification,C Hough radius + colour,tune_10_uneven.jpg,uneven,5,5,5,5,1.75,1.75,0.0,True
+E5 classification,C Hough radius + colour,tune_11_textured.jpg,textured,12,12,12,6,7.0,4.75,2.25,False
+E5 classification,C Hough radius + colour,tune_12_warm.jpg,warm,7,7,7,6,4.0,3.75,0.25,False
+E5 classification,D refined radius + colour,tune_01_plain.jpg,plain,11,11,11,11,5.75,5.75,0.0,True
+E5 classification,D refined radius + colour,tune_02_crowded.jpg,crowded,10,10,10,10,8.0,8.0,0.0,True
+E5 classification,D refined radius + colour,tune_03_tilted.jpg,tilted,8,8,8,8,4.25,4.25,0.0,True
+E5 classification,D refined radius + colour,tune_04_uneven.jpg,uneven,5,5,5,5,4.5,4.5,0.0,True
+E5 classification,D refined radius + colour,tune_05_textured.jpg,textured,12,12,12,12,7.5,7.5,0.0,True
+E5 classification,D refined radius + colour,tune_06_warm.jpg,warm,11,11,11,11,7.0,7.0,0.0,True
+E5 classification,D refined radius + colour,tune_07_plain.jpg,plain,7,7,7,7,3.75,3.75,0.0,True
+E5 classification,D refined radius + colour,tune_08_crowded.jpg,crowded,7,7,7,7,4.75,4.75,0.0,True
+E5 classification,D refined radius + colour,tune_09_tilted.jpg,tilted,8,8,8,8,5.25,5.25,0.0,True
+E5 classification,D refined radius + colour,tune_10_uneven.jpg,uneven,5,5,5,5,1.75,1.75,0.0,True
+E5 classification,D refined radius + colour,tune_11_textured.jpg,textured,12,12,12,12,7.0,7.0,0.0,True
+E5 classification,D refined radius + colour,tune_12_warm.jpg,warm,7,7,7,7,4.0,4.0,0.0,True
+E6 calibration error,-6% without colour,tune_01_plain.jpg,plain,11,11,11,3,5.75,3.25,2.5,False
+E6 calibration error,-6% without colour,tune_02_crowded.jpg,crowded,10,10,10,2,8.0,4.25,3.75,False
+E6 calibration error,-6% without colour,tune_03_tilted.jpg,tilted,8,8,8,3,4.25,2.5,1.75,False
+E6 calibration error,-6% without colour,tune_04_uneven.jpg,uneven,5,5,5,0,4.5,2.25,2.25,False
+E6 calibration error,-6% without colour,tune_05_textured.jpg,textured,12,12,12,4,7.5,4.25,3.25,False
+E6 calibration error,-6% without colour,tune_06_warm.jpg,warm,11,11,11,2,7.0,3.75,3.25,False
+E6 calibration error,-6% without colour,tune_07_plain.jpg,plain,7,7,7,3,3.75,2.25,1.5,False
+E6 calibration error,-6% without colour,tune_08_crowded.jpg,crowded,7,7,7,1,4.75,2.5,2.25,False
+E6 calibration error,-6% without colour,tune_09_tilted.jpg,tilted,8,8,8,3,5.25,3.0,2.25,False
+E6 calibration error,-6% without colour,tune_10_uneven.jpg,uneven,5,5,5,3,1.75,1.25,0.5,False
+E6 calibration error,-6% without colour,tune_11_textured.jpg,textured,12,12,12,2,7.0,3.75,3.25,False
+E6 calibration error,-6% without colour,tune_12_warm.jpg,warm,7,7,7,2,4.0,2.25,1.75,False
+E6 calibration error,-6% with colour,tune_01_plain.jpg,plain,11,11,11,9,5.75,4.75,1.0,False
+E6 calibration error,-6% with colour,tune_02_crowded.jpg,crowded,10,10,10,3,8.0,4.5,3.5,False
+E6 calibration error,-6% with colour,tune_03_tilted.jpg,tilted,8,8,8,6,4.25,3.25,1.0,False
+E6 calibration error,-6% with colour,tune_04_uneven.jpg,uneven,5,5,5,1,4.5,2.5,2.0,False
+E6 calibration error,-6% with colour,tune_05_textured.jpg,textured,12,12,12,7,7.5,5.0,2.5,False
+E6 calibration error,-6% with colour,tune_06_warm.jpg,warm,11,11,11,7,7.0,5.0,2.0,False
+E6 calibration error,-6% with colour,tune_07_plain.jpg,plain,7,7,7,5,3.75,2.75,1.0,False
+E6 calibration error,-6% with colour,tune_08_crowded.jpg,crowded,7,7,7,4,4.75,3.25,1.5,False
+E6 calibration error,-6% with colour,tune_09_tilted.jpg,tilted,8,8,8,4,5.25,3.25,2.0,False
+E6 calibration error,-6% with colour,tune_10_uneven.jpg,uneven,5,5,5,5,1.75,1.75,0.0,True
+E6 calibration error,-6% with colour,tune_11_textured.jpg,textured,12,12,12,9,7.0,5.5,1.5,False
+E6 calibration error,-6% with colour,tune_12_warm.jpg,warm,7,7,7,5,4.0,3.0,1.0,False
+E6 calibration error,-4% without colour,tune_01_plain.jpg,plain,11,11,11,3,5.75,3.25,2.5,False
+E6 calibration error,-4% without colour,tune_02_crowded.jpg,crowded,10,10,10,2,8.0,4.25,3.75,False
+E6 calibration error,-4% without colour,tune_03_tilted.jpg,tilted,8,8,8,3,4.25,2.5,1.75,False
+E6 calibration error,-4% without colour,tune_04_uneven.jpg,uneven,5,5,5,0,4.5,2.25,2.25,False
+E6 calibration error,-4% without colour,tune_05_textured.jpg,textured,12,12,12,4,7.5,4.25,3.25,False
+E6 calibration error,-4% without colour,tune_06_warm.jpg,warm,11,11,11,2,7.0,3.75,3.25,False
+E6 calibration error,-4% without colour,tune_07_plain.jpg,plain,7,7,7,3,3.75,2.25,1.5,False
+E6 calibration error,-4% without colour,tune_08_crowded.jpg,crowded,7,7,7,1,4.75,2.5,2.25,False
+E6 calibration error,-4% without colour,tune_09_tilted.jpg,tilted,8,8,8,3,5.25,3.0,2.25,False
+E6 calibration error,-4% without colour,tune_10_uneven.jpg,uneven,5,5,5,3,1.75,1.25,0.5,False
+E6 calibration error,-4% without colour,tune_11_textured.jpg,textured,12,12,12,2,7.0,3.75,3.25,False
+E6 calibration error,-4% without colour,tune_12_warm.jpg,warm,7,7,7,2,4.0,2.25,1.75,False
+E6 calibration error,-4% with colour,tune_01_plain.jpg,plain,11,11,11,11,5.75,5.75,0.0,True
+E6 calibration error,-4% with colour,tune_02_crowded.jpg,crowded,10,10,10,10,8.0,8.0,0.0,True
+E6 calibration error,-4% with colour,tune_03_tilted.jpg,tilted,8,8,8,8,4.25,4.25,0.0,True
+E6 calibration error,-4% with colour,tune_04_uneven.jpg,uneven,5,5,5,5,4.5,4.5,0.0,True
+E6 calibration error,-4% with colour,tune_05_textured.jpg,textured,12,12,12,12,7.5,7.5,0.0,True
+E6 calibration error,-4% with colour,tune_06_warm.jpg,warm,11,11,11,11,7.0,7.0,0.0,True
+E6 calibration error,-4% with colour,tune_07_plain.jpg,plain,7,7,7,7,3.75,3.75,0.0,True
+E6 calibration error,-4% with colour,tune_08_crowded.jpg,crowded,7,7,7,7,4.75,4.75,0.0,True
+E6 calibration error,-4% with colour,tune_09_tilted.jpg,tilted,8,8,8,8,5.25,5.25,0.0,True
+E6 calibration error,-4% with colour,tune_10_uneven.jpg,uneven,5,5,5,5,1.75,1.75,0.0,True
+E6 calibration error,-4% with colour,tune_11_textured.jpg,textured,12,12,12,12,7.0,7.0,0.0,True
+E6 calibration error,-4% with colour,tune_12_warm.jpg,warm,7,7,7,7,4.0,4.0,0.0,True
+E6 calibration error,+4% without colour,tune_01_plain.jpg,plain,11,11,11,11,5.75,5.75,0.0,True
+E6 calibration error,+4% without colour,tune_02_crowded.jpg,crowded,10,10,10,10,8.0,8.0,0.0,True
+E6 calibration error,+4% without colour,tune_03_tilted.jpg,tilted,8,8,8,8,4.25,4.25,0.0,True
+E6 calibration error,+4% without colour,tune_04_uneven.jpg,uneven,5,5,5,5,4.5,4.5,0.0,True
+E6 calibration error,+4% without colour,tune_05_textured.jpg,textured,12,12,12,12,7.5,7.5,0.0,True
+E6 calibration error,+4% without colour,tune_06_warm.jpg,warm,11,11,11,11,7.0,7.0,0.0,True
+E6 calibration error,+4% without colour,tune_07_plain.jpg,plain,7,7,7,7,3.75,3.75,0.0,True
+E6 calibration error,+4% without colour,tune_08_crowded.jpg,crowded,7,7,7,7,4.75,4.75,0.0,True
+E6 calibration error,+4% without colour,tune_09_tilted.jpg,tilted,8,8,8,8,5.25,5.25,0.0,True
+E6 calibration error,+4% without colour,tune_10_uneven.jpg,uneven,5,5,5,5,1.75,1.75,0.0,True
+E6 calibration error,+4% without colour,tune_11_textured.jpg,textured,12,12,12,12,7.0,7.0,0.0,True
+E6 calibration error,+4% without colour,tune_12_warm.jpg,warm,7,7,7,7,4.0,4.0,0.0,True
+E6 calibration error,+4% with colour,tune_01_plain.jpg,plain,11,11,11,11,5.75,5.75,0.0,True
+E6 calibration error,+4% with colour,tune_02_crowded.jpg,crowded,10,10,10,10,8.0,8.0,0.0,True
+E6 calibration error,+4% with colour,tune_03_tilted.jpg,tilted,8,8,8,8,4.25,4.25,0.0,True
+E6 calibration error,+4% with colour,tune_04_uneven.jpg,uneven,5,5,5,5,4.5,4.5,0.0,True
+E6 calibration error,+4% with colour,tune_05_textured.jpg,textured,12,12,12,12,7.5,7.5,0.0,True
+E6 calibration error,+4% with colour,tune_06_warm.jpg,warm,11,11,11,11,7.0,7.0,0.0,True
+E6 calibration error,+4% with colour,tune_07_plain.jpg,plain,7,7,7,7,3.75,3.75,0.0,True
+E6 calibration error,+4% with colour,tune_08_crowded.jpg,crowded,7,7,7,7,4.75,4.75,0.0,True
+E6 calibration error,+4% with colour,tune_09_tilted.jpg,tilted,8,8,8,8,5.25,5.25,0.0,True
+E6 calibration error,+4% with colour,tune_10_uneven.jpg,uneven,5,5,5,5,1.75,1.75,0.0,True
+E6 calibration error,+4% with colour,tune_11_textured.jpg,textured,12,12,12,12,7.0,7.0,0.0,True
+E6 calibration error,+4% with colour,tune_12_warm.jpg,warm,7,7,7,7,4.0,4.0,0.0,True
+E6 calibration error,+6% without colour,tune_01_plain.jpg,plain,11,11,11,11,5.75,5.75,0.0,True
+E6 calibration error,+6% without colour,tune_02_crowded.jpg,crowded,10,10,10,10,8.0,8.0,0.0,True
+E6 calibration error,+6% without colour,tune_03_tilted.jpg,tilted,8,8,8,8,4.25,4.25,0.0,True
+E6 calibration error,+6% without colour,tune_04_uneven.jpg,uneven,5,5,5,5,4.5,4.5,0.0,True
+E6 calibration error,+6% without colour,tune_05_textured.jpg,textured,12,12,12,12,7.5,7.5,0.0,True
+E6 calibration error,+6% without colour,tune_06_warm.jpg,warm,11,11,11,11,7.0,7.0,0.0,True
+E6 calibration error,+6% without colour,tune_07_plain.jpg,plain,7,7,7,7,3.75,3.75,0.0,True
+E6 calibration error,+6% without colour,tune_08_crowded.jpg,crowded,7,7,7,7,4.75,4.75,0.0,True
+E6 calibration error,+6% without colour,tune_09_tilted.jpg,tilted,8,8,8,8,5.25,5.25,0.0,True
+E6 calibration error,+6% without colour,tune_10_uneven.jpg,uneven,5,5,5,5,1.75,1.75,0.0,True
+E6 calibration error,+6% without colour,tune_11_textured.jpg,textured,12,12,12,12,7.0,7.0,0.0,True
+E6 calibration error,+6% without colour,tune_12_warm.jpg,warm,7,7,7,7,4.0,4.0,0.0,True
+E6 calibration error,+6% with colour,tune_01_plain.jpg,plain,11,11,11,11,5.75,5.75,0.0,True
+E6 calibration error,+6% with colour,tune_02_crowded.jpg,crowded,10,10,10,10,8.0,8.0,0.0,True
+E6 calibration error,+6% with colour,tune_03_tilted.jpg,tilted,8,8,8,8,4.25,4.25,0.0,True
+E6 calibration error,+6% with colour,tune_04_uneven.jpg,uneven,5,5,5,5,4.5,4.5,0.0,True
+E6 calibration error,+6% with colour,tune_05_textured.jpg,textured,12,12,12,12,7.5,7.5,0.0,True
+E6 calibration error,+6% with colour,tune_06_warm.jpg,warm,11,11,11,11,7.0,7.0,0.0,True
+E6 calibration error,+6% with colour,tune_07_plain.jpg,plain,7,7,7,7,3.75,3.75,0.0,True
+E6 calibration error,+6% with colour,tune_08_crowded.jpg,crowded,7,7,7,7,4.75,4.75,0.0,True
+E6 calibration error,+6% with colour,tune_09_tilted.jpg,tilted,8,8,8,8,5.25,5.25,0.0,True
+E6 calibration error,+6% with colour,tune_10_uneven.jpg,uneven,5,5,5,5,1.75,1.75,0.0,True
+E6 calibration error,+6% with colour,tune_11_textured.jpg,textured,12,12,12,12,7.0,7.0,0.0,True
+E6 calibration error,+6% with colour,tune_12_warm.jpg,warm,7,7,7,7,4.0,4.0,0.0,True
